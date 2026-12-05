@@ -75,7 +75,9 @@ A video-specific artifact may contain shot boundaries, frame geometry, text inte
 - `research/` — standards, primary sources, literature, tool documentation, and source assessments.
 - `schemas/` — machine-readable representation guidance and schema status.
 - `conformance/` — validation, audit, and comparison requirements.
-- `examples/` — synthetic, non-normative examples that demonstrate the model without storing actual reference-video captures.
+- `examples/` — synthetic, non-normative Markdown and JSON examples that demonstrate the model without storing actual reference-video captures.
+- `tools/` — repository integrity checks for schemas, examples, local links, property IDs and question traceability.
+- `.github/workflows/` — automated validation on pushes and pull requests.
 
 ## Scope and status
 
