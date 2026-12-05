@@ -73,7 +73,7 @@ The repository now contains the mission README, agent consultation guide, captur
 - [x] Timing preserves PTS/time base and handles variable-frame-rate sources.
 - [x] Validation includes negative, missing, ambiguous, and conflicting cases.
 - [x] Machine-readable v1 capture and constraint schema drafts are published with explicit proposed status, including scenario and optional semantic-graph structures.
-- [ ] Schemas pass Draft 2020-12 meta-validation and representative artifact conformance tests (JSON syntax and internal references have been checked; full meta-validation remains outstanding).
+- [ ] Schemas and synthetic examples pass the automated Draft 2020-12 validation workflow (workflow added; execution result still pending).
 - [x] All local Markdown links and repository navigation have been checked against the branch tree; no broken relative links were found.
 - [ ] An independent capture agent has completed a trial capture using only the repository and reported no undocumented assumptions.
 - [x] All 36 open questions have traceability entries and linked methodology documents.
