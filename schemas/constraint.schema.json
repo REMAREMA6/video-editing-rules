@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/REMAREMA6/video-editing-rules/blob/main/schemas/constraint.schema.json",
+  "title": "Video Property Constraint",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_id",
+    "schema_version",
+    "constraint_id",
+    "property_id",
+    "predicate",
+    "scope",
+    "criticality",
+    "evidence_strength",
+    "status"
+  ],
+  "properties": {
+    "schema_id": {
+      "const": "video-property-constraint"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "constraint_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string"
+    },
+    "property_id": {
+      "type": "string"
+    },
+    "predicate": {
+      "type": "string"
+    },
+    "trigger": {
+      "type": "object"
+    },
+    "target": {},
+    "scope": {
+      "type": "object",
+      "required": [
+        "type"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "global",
+            "conditional",
+            "segment_local",
+            "relational",
+            "asset_specific"
+          ]
+        },
+        "selector": {
+          "type": "object"
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "applicability": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "criticality": {
+      "enum": [
+        "mandatory",
+        "important",
+        "optional",
+        "diagnostic"
+      ]
+    },
+    "strength": {
+      "enum": [
+        "hard",
+        "soft"
+      ]
+    },
+    "evidence_strength": {
+      "enum": [
+        "direct_measurement",
+        "repeated_observation",
+        "inferred",
+        "declared_source",
+        "uncertain"
+      ]
+    },
+    "tolerance": {
+      "type": "object"
+    },
+    "metric": {
+      "type": "string"
+    },
+    "supporting_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "contrary_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "conflict_policy": {
+      "type": "string"
+    },
+    "verification_method": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "candidate",
+        "accepted",
+        "rejected",
+        "blocked",
+        "superseded"
+      ]
+    },
+    "specification_revision": {
+      "type": "string"
+    }
+  }
+}
