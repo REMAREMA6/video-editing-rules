@@ -521,6 +521,7 @@
         "property_id",
         "asset_id",
         "value",
+        "value_type",
         "evidence_class",
         "status",
         "method_ref",
@@ -628,6 +629,22 @@
           "items": {
             "type": "string"
           }
+        },
+        "value_type": {
+          "enum": [
+            "null",
+            "boolean",
+            "integer",
+            "number",
+            "string",
+            "object",
+            "array",
+            "interval",
+            "vector",
+            "distribution",
+            "series",
+            "categorical"
+          ]
         }
       },
       "additionalProperties": false
