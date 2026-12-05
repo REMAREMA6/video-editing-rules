@@ -43,6 +43,8 @@
 | R36 | [C2PA Technical Specification](https://spec.c2pa.org/specifications/specifications/2.5/specs/C2PA_Specification.html) | C2PA | Specification 2.5 reviewed 2026-12 | Media provenance | Verifiable provenance assertions when present; does not establish truth or creative intent |
 | R37 | [W3C Web Animations](https://www.w3.org/TR/web-animations-1/) | W3C | Recommendation | Continuous animation timing | Defines animation timing concepts; visual easing inference from flattened pixels remains approximate |
 | R38 | [W3C PROV-O](https://www.w3.org/TR/prov-o/) | W3C | Recommendation | Provenance | General provenance ontology; does not define video-specific extraction.
+| R39 | [Sakoe and Chiba (1978), Dynamic Programming Algorithm Optimization for Spoken Word Recognition](https://doi.org/10.1109/TASSP.1978.1163055) | IEEE | IEEE Transactions on Acoustics, Speech, and Signal Processing, 26(1), 43–49; DOI record reviewed | Sequence alignment | Foundational time-normalization/time-warping method in speech recognition; video use is an adaptation requiring task-appropriate features, distance and warping constraints |
+| R40 | [Wang et al. (2004), Image Quality Assessment: From Error Visibility to Structural Similarity](https://doi.org/10.1109/TIP.2003.819861) | IEEE | IEEE Transactions on Image Processing, 13(4), 600–612; DOI record and abstract reviewed | Objective image quality | Introduces SSIM for reference-based image quality; not a narrative, semantic or editing-style equivalence metric |
 
 ## Source access and interpretation notes
 
@@ -65,5 +67,3 @@ Further research is required before claiming mature capture methodologies for:
 
 These are explicit open research areas, not assumed solved capabilities.
 
-| R39 | [Sakoe and Chiba (1978), Dynamic Programming Algorithm Optimization for Spoken Word Recognition](https://doi.org/10.1109/TASSP.1978.1163055) | IEEE | IEEE Transactions on Acoustics, Speech, and Signal Processing, 26(1), 43–49; DOI record reviewed | Sequence alignment | Foundational time-normalization/time-warping method in speech recognition; video use is an adaptation requiring task-appropriate features, distance and warping constraints |
-| R40 | [Wang et al. (2004), Image Quality Assessment: From Error Visibility to Structural Similarity](https://doi.org/10.1109/TIP.2003.819861) | IEEE | IEEE Transactions on Image Processing, 13(4), 600–612; DOI record and abstract reviewed | Objective image quality | Introduces SSIM for reference-based image quality; not a narrative, semantic or editing-style equivalence metric |
