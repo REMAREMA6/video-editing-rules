@@ -28,7 +28,7 @@ Use the strongest valid alignment:
 4. structural sequence correspondence;
 5. global normalized progress for coarse description only.
 
-Record alignment method, anchor pairs, unmatched intervals, insertions/deletions, local warping and uncertainty. Dynamic Time Warping can align suitable unequal-length feature sequences only after feature representation and allowed warping constraints are defined. It cannot establish semantic equivalence between unrelated events.
+Record alignment method, anchor pairs, unmatched intervals, insertions/deletions, local warping and uncertainty. Dynamic Time Warping (DTW; see Sakoe and Chiba, 1978, R39) can align suitable unequal-length feature sequences only after feature representation, distance function and allowed warping constraints are defined. It cannot establish semantic equivalence between unrelated events.
 
 ## 3. Property-specific distance and tolerance
 
@@ -40,7 +40,7 @@ A threshold must come from an applicable standard/recommendation, task-specific 
 
 ## 4. Technical quality is not editorial similarity
 
-Reference-based metrics such as VMAF, SSIM and PSNR address signal-quality comparisons under specific alignment and viewing/model assumptions. They do not establish story, shot order, music, motion design, graphics or editing-style equivalence. Netflix VMAF documentation states model/viewing assumptions and limitations across resolution and content domains.
+Reference-based metrics such as VMAF, SSIM (Wang et al., 2004, R40) and PSNR address signal-quality comparisons under specific alignment and viewing/model assumptions. They do not establish story, shot order, music, motion design, graphics or editing-style equivalence. Netflix VMAF documentation states model/viewing assumptions and limitations across resolution and content domains.
 
 Use ITU-R BT.500 for controlled subjective assessment of television image quality where applicable. Use the current ITU-T P.910 edition for subjective video, audio and audiovisual quality in multimedia applications; check the current edition and protocol. These are not universal editing-style scores.
 
