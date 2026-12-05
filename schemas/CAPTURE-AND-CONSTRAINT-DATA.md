@@ -27,7 +27,7 @@ The top-level capture document contains:
 
 ## 3. Observation contract
 
-Each observation includes stable observation ID, property ID/revision, asset/stream, subject/track/region references, temporal selector with native PTS/timebase or sample index/rate, spatial selector and coordinate system when relevant, typed value/unit, derived values with source IDs and transformation, evidence references, method/execution, evidence class, status, uncertainty and limitations.
+Each observation includes stable observation ID, property ID/revision, asset/stream, subject/track/region references, temporal selector with native PTS/timebase or sample index/rate, spatial selector and coordinate system when relevant, typed value with explicit value_type and unit where applicable, derived values with source IDs and transformation, evidence references, method/execution, evidence class, status, uncertainty and limitations.
 
 Represent intervals consistently as half-open [start,end) for machine comparisons while retaining source-native boundary semantics. Store native coordinates and convenience seconds. Never replace integer PTS and rational timebase with floating-point seconds alone.
 
