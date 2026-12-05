@@ -1,97 +1,83 @@
 # Video Editing Rules — Capture Specifications
 
-**Status:** Research draft  
-**Purpose:** A specification and guidance repository for agents that inspect finished videos and capture their observable properties.
+> **An agent consults this repository to understand the specifications and methodologies for capturing video properties.**
 
-## What this repository is
+This repository is the reference manual for agents that inspect finished videos. It defines **what video properties can be captured, how to investigate and measure them, how to represent the findings, what evidence to retain, and how to validate the results**.
 
-This repository defines **how video properties should be investigated, captured, measured, represented, evidenced, and validated**.
+An agent should consult this repository before capturing a video so that its analysis follows documented, repeatable, evidence-backed methods rather than improvising measurements or turning visual impressions into unsupported claims.
 
-It is a reference specification for a capture agent. An agent consults these documents before analysing a reference video so that its inspection is systematic, evidence-backed, and repeatable.
+## The separation this repository protects
 
-## What this repository is not
-
-This repository is **not** the store of rules captured from individual videos. It does not aim to accumulate one video's measurements, shot timings, colour values, audio levels, or other per-video findings as its own specification content.
-
-Those findings are outputs of applying the specifications to a particular video. They belong in separate capture artifacts or datasets, outside this specification repository unless a clearly labelled, non-normative example is intentionally included.
-
-Likewise, this repository is not a video-generation workflow and does not prescribe how an editor or AI must create a video.
-
-## Intended relationship
+This repository contains **capture specifications and methodologies**. It is not a database of findings from individual videos, and it is not a guide to generating or editing a video.
 
 ```text
-Video Rules specification repository
-  └── tells an agent HOW TO CAPTURE
-        ├── what facets/properties to inspect
-        ├── what evidence to collect
-        ├── which measurement methods are appropriate
-        ├── how to record provenance and uncertainty
-        └── how to validate captured results
-                    |
-                    v
-           Capture agent examines a reference video
-                    |
-                    v
-          Separate per-video capture artifact
-                    |
-                    v
-       Another agent can use selected captured rules
-       as output constraints for a new video
-                    |
-                    v
-       New video is independently measured and checked
-       against the selected constraints
+This repository
+  └─ specifies WHAT and HOW to capture
+       └─ capture agent applies the specifications to a reference video
+            └─ separate video-specific capture artifact
+                 └─ another agent selects relevant captured constraints
+                      └─ generated video is independently captured and verified
 ```
 
-The specification repository defines the capture method and expected structure. A per-video capture is an instance produced by following that method. The two must not be conflated.
+A video-specific artifact may contain shot boundaries, frame geometry, text intervals, audio measurements, motion observations, evidence references, and inferred constraints. Those values belong to that artifact—not in this repository's normative specification documents.
 
-## Core design principle
+## What the capture agent learns here
 
-**Specify the capture; do not pre-populate the specification with video-specific findings.**
+- Which facets and properties are in scope.
+- What each property means and whether it is directly observable.
+- Which source material, media streams, frames, intervals, and conditions to inspect.
+- Which established standards, methods, algorithms, or tools are relevant.
+- How to measure and timestamp the property, including units and coordinate conventions.
+- Which raw evidence and provenance to retain.
+- How to report uncertainty, ambiguity, missing coverage, and conflicting evidence.
+- How to distinguish observation from inference and inferred editing behaviour from a known production operation.
+- How to validate a capture and compare a new output against declared constraints.
 
-For every proposed facet, the repository should establish:
+## Foundational rules
 
-1. What property or phenomenon can be observed in a rendered video?
-2. What exactly should the capture agent inspect?
-3. Which authoritative standards, established methods, or validated techniques support the inspection?
-4. What data should be measured or recorded, and in what units/representation?
-5. What evidence must be retained so another party can audit the finding?
-6. What sampling, conditions, and tools are required?
-7. What are the method's limitations, ambiguity, and uncertainty?
-8. How should the capture agent distinguish direct observation from inference?
-9. How can the captured result be verified on another video?
+1. **Observe the rendered result first.** A flattened video does not reveal every hidden production operation.
+2. **A detector proposes; evidence supports.** Tool output is not ground truth without task-specific validation.
+3. **Preserve original measurements.** Derived or normalized values must retain their transformation provenance.
+4. **Use a common media timeline.** Preserve stream timestamps and rational time bases; do not silently assume constant frame rate.
+5. **Make uncertainty explicit.** Unknown is a valid result. Missing evidence is not evidence of absence.
+6. **Keep capture and inference separate.** A measured property is not automatically a reusable rule.
+7. **Validate within declared scope.** Never claim whole-video equivalence from a small set of matching measurements.
+8. **Keep this repository video-agnostic.** Per-video measurements and findings belong in separate capture artifacts.
 
-A facet is not accepted merely because it sounds plausible. Its capture guidance must be supported by authoritative sources or clearly labelled research evidence, and its limitations must be explicit.
+## Start here
 
-## Repository contents
+1. [Capture protocol](specification/CAPTURE-PROTOCOL.md) — the end-to-end method an agent follows.
+2. [Shared observation model](specification/OBSERVATION-MODEL.md) — the entities and relationships used to record captures.
+3. [Facet catalogue](facets/README.md) — the properties the capture agent can investigate.
+4. [Research and standards review](research/STANDARDS-REVIEW.md) — what authoritative sources establish, and what they do not.
+5. [References register](research/REFERENCES.md) — traceable source inventory.
+6. [Conformance and validation](conformance/VALIDATION.md) — how to test whether a capture is complete and defensible.
 
-- `VIDEO-EDITING-FACET-SPECIFICATIONS.md` — initial research draft and candidate facet catalogue.
-- `research/STANDARDS-REVIEW.md` — evaluation of authoritative standards and prior art for capture guidance.
+## Repository map
 
-Further directories and documents should be added as research establishes their need. The repository structure is not frozen.
+- `specification/` — shared capture protocol, concepts, and record requirements.
+- `facets/` — facet-specific capture methodologies and measurement contracts.
+- `research/` — standards, primary sources, literature, tool documentation, and source assessments.
+- `schemas/` — machine-readable representation guidance and schema status.
+- `conformance/` — validation, audit, and comparison requirements.
+- `examples/` — synthetic, non-normative examples that demonstrate the model without storing actual reference-video captures.
 
-## Terminology
+## Scope and status
 
-- **Specification repository:** This repository; it defines capture requirements and guidance.
-- **Capture agent:** The agent applying those requirements to inspect a video.
-- **Capture procedure:** A documented method for examining a property.
-- **Observation:** A finding recorded by applying a capture procedure to a specific video.
-- **Capture artifact:** The separate, video-specific output containing observations and evidence references.
-- **Rule/constraint:** A reusable statement derived from captured observations, with its evidence and scope preserved.
-- **Verification:** Applying the relevant measurement procedure to a new output and checking it against a selected constraint.
+The repository defines a **general-purpose v1 capture framework** for observable technical, temporal, visual, textual, motion, and audio properties of finished audiovisual files. It does not claim that every semantic or creative quality can be fully automated or objectively measured.
 
-The terms observation, rule, and constraint may be refined as the research develops. Their separation must remain.
+Each facet document states its maturity, method class, evidence needs, limitations, and validation requirements. Where no universally accepted method exists, the document labels the approach as a project-defined procedure or research method—not as an international standard.
 
-## Research discipline
+A specification is considered ready for operational use only when its meaning, method, units, timing, evidence, uncertainty, failure cases, and validation procedure are documented.
 
-- Prefer primary standards bodies, official technical specifications, peer-reviewed research, and authoritative industry engineering publications.
-- Identify exactly what each source standardizes or recommends; do not overstate its scope.
-- Distinguish a standard, a measurement method, a software implementation, and an experimental technique.
-- Do not convert a detector's output into ground truth without validation.
-- Do not infer hidden production operations from a flattened rendered result.
-- Preserve unknowns and uncertainty instead of inventing values.
-- Record source links, publication/status information, relevance, limitations, and the project's treatment of each source.
+## Non-goals
 
-## Initial status
+- Reconstructing the original editing timeline, project file, software, plugins, or exact effect stack from a render.
+- Prescribing how a generation agent should create a video.
+- Treating a single model's semantic interpretation as objective ground truth.
+- Requiring one editor, codec, model, language, or implementation stack.
+- Claiming that one similarity score can establish equivalence across all video properties.
 
-The existing facet document is a research draft, not an approved final taxonomy or complete capture manual. Research must validate and expand it before schemas or implementation requirements are frozen.
+## Contribution principle
+
+**Specify the capture; do not pre-populate the specification with video-specific findings.** Any new property or method must explain its evidence basis, operational meaning, applicability, known failure modes, and validation strategy before it is promoted to an accepted requirement.
