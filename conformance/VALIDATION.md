@@ -109,3 +109,16 @@ Every method should be tested against:
 ## 7. Conformance report
 
 A report should include specification revision, asset IDs/hashes, scope, facet coverage, scenario executions, deviations, evidence integrity, unresolved issues, verification results, and overall status. Overall status must not conceal a failed or unknown required facet.
+
+
+## 8. Cross-content verification
+
+When comparing different footage, declare the alignment objective and use the strongest valid correspondence available: source, event, semantic role, structural sequence or coarse normalized progress. Record unmatched intervals, insertions/deletions, warping and uncertainty. Compare only properties with compatible semantics and measurement conditions.
+
+## 9. Overall decision
+
+Use mandatory gates plus separately reported soft criteria, coverage, comparability and uncertainty. Outcomes include pass, fail, partial, blocked, not_comparable and inconclusive. Missing or unknown required properties cannot count as pass. Do not average away a mandatory failure.
+
+## 10. Discrepancy diagnosis
+
+If all current constraints pass but perceptual review finds a difference, verify the test setup, localize the residual, inspect unmatched events and source-record detail, identify missing properties/relations or invalid tolerances, then propose a registry change and validate it on held-out material. Do not patch the specification with a one-off rule.
