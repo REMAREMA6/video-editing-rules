@@ -1,36 +1,40 @@
 # Machine-Readable Schemas
 
-**Status:** Conceptual schema policy — no frozen production schema yet.
+**Status:** Proposed v1 JSON Schema contracts; not yet accepted as a stable production release.
 
-## Why schemas are not frozen prematurely
+## 1. Schema files
 
-A machine-readable schema is downstream of the conceptual model and facet contracts. Freezing it before property definitions, timing semantics, evidence requirements, and uncertainty are reviewed would encode unstable assumptions into every capture artifact.
+- [Capture artifact schema](capture-artifact.schema.json) — manifest, assets, streams, executions, observations, evidence, inferences, constraints, coverage and validation.
+- [Constraint schema](constraint.schema.json) — standalone reusable constraint record.
 
-## Required schema families
+Both use JSON Schema Draft 2020-12 and declare schema version 1.0.0. The version is independent of the repository branch/commit. A capture must pin both schema version and specification revision.
 
-When promoted from draft, schemas should cover:
-- capture manifest and specification revision;
-- asset and stream inventory;
-- timeline and coordinate systems;
-- scenario definitions and executions;
-- observations and typed values;
-- evidence artifacts and provenance;
-- inferences and rules/constraints;
-- validation and comparison reports.
+## 2. Conceptual dependencies
 
-## Schema requirements
+The schemas implement the logical requirements in [Capture and Constraint Data Contracts](CAPTURE-AND-CONSTRAINT-DATA.md) and the shared [Observation Model](../specification/OBSERVATION-MODEL.md). The conceptual model remains authoritative for semantics; the schema validates structure, not truth.
+
+## 3. Required contract properties
 
 - explicit schema identifier and version;
 - stable property IDs and definitions;
 - typed values and units;
 - native timestamp/timebase fields;
 - source and derived values kept separate;
-- nullable/unknown states represented explicitly;
-- extensible metadata without redefining core fields;
+- explicit nullable/unknown states;
 - evidence references and integrity hashes;
+- extensibility without redefining core fields;
 - compatibility and migration policy;
-- validation examples and negative tests.
+- validation and negative tests.
 
-## Current status
+## 4. Validation before acceptance
 
-The conceptual requirements are in [OBSERVATION-MODEL.md](../specification/OBSERVATION-MODEL.md) and the facet documents. No JSON Schema is declared normative until those contracts have been reviewed and a representative synthetic capture passes validation. Do not invent or assume a final JSON schema from examples.
+Before these schemas become accepted:
+1. run a JSON Schema Draft 2020-12 validator against both schema files;
+2. validate full capture artifacts produced by each required facet;
+3. test missing, unknown, partial, conflicting and not-applicable values;
+4. test multiple streams, VFR timing, concurrency, spatial selectors and source/derived provenance;
+5. test constraints with different scopes, criticality, tolerances and conflicts;
+6. verify forward-compatible extension handling and migration behavior;
+7. retain validation results against the exact schema commit.
+
+No schema is accepted merely because it parses as JSON. JSON Schema cannot establish annotation truth, alignment correctness, inference validity or empirical threshold validity.
