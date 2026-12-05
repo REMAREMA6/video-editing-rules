@@ -4,7 +4,7 @@
 
 ## 1. Schema files
 
-- [Capture artifact schema](capture-artifact.schema.json) — manifest, assets, streams, executions, observations, evidence, inferences, constraints, coverage and validation.
+- [Capture artifact schema](capture-artifact.schema.json) — manifest, assets, streams, reusable scenarios, executions, observations, evidence, inferences, constraints, semantic event graph, coverage and validation.
 - [Constraint schema](constraint.schema.json) — standalone reusable constraint record.
 
 Both use JSON Schema Draft 2020-12 and declare schema version 1.0.0. The version is independent of the repository branch/commit. A capture must pin both schema version and specification revision.
