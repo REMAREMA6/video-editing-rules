@@ -33,7 +33,11 @@ The schemas implement the logical requirements in [Capture and Constraint Data C
 - compatibility and migration policy;
 - validation and negative tests.
 
-## 4. Validation before acceptance
+## 4. Automated checks
+
+Run `python tools/validate_repository.py` after installing `jsonschema==4.23.0`. The script performs Draft 2020-12 meta-validation, validates both synthetic JSON examples, checks local Markdown links, and checks the continuity/uniqueness of property, reference and question registries. The GitHub Actions workflow runs the same checks on pushes and pull requests.
+
+## 5. Validation before acceptance
 
 Before these schemas become accepted:
 1. run a JSON Schema Draft 2020-12 validator against both schema files;
