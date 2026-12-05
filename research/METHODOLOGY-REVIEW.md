@@ -52,7 +52,7 @@ The project therefore separates timed-text source data from raster appearance ca
 
 **ITU-R BT.500** provides controlled subjective image-quality assessment methods. **ITU-T P.910** is the current in-force/prepublished recommendation listing for subjective video, audio and audiovisual quality in multimedia applications as of this review; older P.910 editions are superseded. **ITU-T P.808** addresses crowdsourced speech-quality assessment.
 
-**Netflix VMAF** is a reference-based video-quality assessment model. Its documentation describes viewing-condition and model-domain assumptions and warns against inappropriate comparisons across resolutions or artifact types. It is not a measure of narrative, editing style or content equivalence.
+**SSIM** was introduced by Wang et al. (2004; R40) as a reference-based image-quality metric based on structural similarity. **Netflix VMAF** is a reference-based video-quality assessment model. Its documentation describes viewing-condition and model-domain assumptions and warns against inappropriate comparisons across resolutions or artifact types. It is not a measure of narrative, editing style or content equivalence.
 
 ## 7. Provenance
 
