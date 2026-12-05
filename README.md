@@ -46,6 +46,18 @@ A video-specific artifact may contain shot boundaries, frame geometry, text inte
 
 ## Start here
 
+1. [36-question traceability](specification/OPEN-QUESTIONS-TRACEABILITY.md) — every question mapped to a methodology and its limits.
+2. [Constraint derivation](specification/CONSTRAINT-DERIVATION.md) — how evidence becomes scoped, prioritized, conflict-checked constraints.
+3. [Semantic event graph](specification/SEMANTIC-EVENT-GRAPH.md) — meaning, order, simultaneous events and cross-modal relations.
+4. [Reference transfer](specification/REFERENCE-TRANSFER.md) — how to apply constraints to different footage and aspect ratios.
+5. [Cross-content verification](conformance/CROSS-CONTENT-VERIFICATION.md) — tolerances, acceptance and discrepancy diagnosis.
+6. [Property registry](specification/PROPERTY-REGISTRY.md) — how new properties are discovered and governed.
+7. [Tool capability register](research/TOOL-CAPABILITY-REGISTER.md) — tool/method mapping and known limitations.
+8. [Methodology research review](research/METHODOLOGY-REVIEW.md) — authoritative method families and their boundaries.
+9. [Data contracts](schemas/CAPTURE-AND-CONSTRAINT-DATA.md) — JSON representation and progressive disclosure.
+
+## Core agent workflow
+
 1. [Agent consultation guide](specification/AGENT-CONSULTATION.md) — what an agent must read and follow before capture.
 2. [Capture protocol](specification/CAPTURE-PROTOCOL.md) — the end-to-end method an agent follows.
 3. [Shared observation model](specification/OBSERVATION-MODEL.md) — the entities and relationships used to record captures.
@@ -63,11 +75,13 @@ A video-specific artifact may contain shot boundaries, frame geometry, text inte
 - `research/` — standards, primary sources, literature, tool documentation, and source assessments.
 - `schemas/` — machine-readable representation guidance and schema status.
 - `conformance/` — validation, audit, and comparison requirements.
-- `examples/` — synthetic, non-normative examples that demonstrate the model without storing actual reference-video captures.
+- `examples/` — synthetic, non-normative Markdown and JSON examples that demonstrate the model without storing actual reference-video captures.
+- `tools/` — repository integrity checks for schemas, examples, local links, property IDs and question traceability.
+- `.github/workflows/` — automated validation on pushes and pull requests.
 
 ## Scope and status
 
-The repository defines a **general-purpose v1 capture framework** for observable technical, temporal, visual, textual, motion, and audio properties of finished audiovisual files. It does not claim that every semantic or creative quality can be fully automated or objectively measured.
+The repository defines a **general-purpose v1 capture framework** for observable technical, temporal, semantic, visual, textual, motion, and audio properties of finished audiovisual files. It does not claim that every semantic or creative quality can be fully automated or objectively measured.
 
 Each facet document states its maturity, method class, evidence needs, limitations, and validation requirements. Where no universally accepted method exists, the document labels the approach as a project-defined procedure or research method—not as an international standard.
 

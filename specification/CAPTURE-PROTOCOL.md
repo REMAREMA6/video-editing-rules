@@ -88,7 +88,11 @@ Each observation must:
 - include status, uncertainty, and limitations;
 - distinguish measured facts from derived values and interpretation.
 
-### Step 8 — Derive candidate rules/constraints
+### Step 8 — Build semantic and temporal relationships
+
+When requested, construct the layered semantic event graph: entities, utterances, visual/audio events, segments, temporal relations, cross-modal links and qualified narrative interpretations. Preserve concurrent events and distinguish presentation order from narrative order. Use the relevant ontology/codebook and annotation review procedure.
+
+### Step 9 — Derive candidate rules/constraints
 A rule is a proposition about a repeatable property or relationship, not a raw measurement. Record:
 - the observations supporting it;
 - contrary or exceptional observations;
@@ -100,10 +104,10 @@ A rule is a proposition about a repeatable property or relationship, not a raw m
 
 One observation can support a local fact. It does not, by itself, establish a general editing rule unless the rule is explicitly scoped to that one observed instance.
 
-### Step 9 — Validate capture coverage
+### Step 10 — Validate capture coverage
 Compare the executed work with the declared scope and facet inventory. Mark each property captured, partial, not observed, unknown, unavailable, conflicting, inferred, not applicable, or excluded. Missing results must never be silently counted as successful capture.
 
-### Step 10 — Publish a separate capture artifact
+### Step 11 — Publish a separate capture artifact
 The capture artifact must be stored outside this specification repository. It must include:
 - specification version/commit;
 - asset and stream identities;
@@ -114,6 +118,8 @@ The capture artifact must be stored outside this specification repository. It mu
 - unresolved questions and limitations.
 
 ## 4. Sampling policy
+
+For semantic annotation, define unitization and sampling before coding. For music/speech, use continuous analysis or justified overlapping windows where transient or boundary events matter. For continuous visual changes, retain trajectories or sufficient temporal samples to estimate the change, not only endpoints. For cross-content matching, retain correspondence anchors and unmatched intervals.
 
 Sampling is chosen by property, not by convenience.
 

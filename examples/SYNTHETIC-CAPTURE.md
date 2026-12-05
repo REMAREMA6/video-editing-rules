@@ -35,6 +35,10 @@
 - alternative explanation: none identified in the inspected frames; this does not establish the original editing software or operation
 - status: `accepted_for_this_capture_scope`
 
+## Machine-readable companion
+
+The JSON examples are [synthetic capture artifact](SYNTHETIC-CAPTURE.json) and [standalone synthetic constraint](SYNTHETIC-CONSTRAINT.json). They are illustrative fixtures, not real video findings or a validated benchmark dataset.
+
 ## Why this example matters
 
 The observation records what was found and how it was supported. The inference interprets the observation. Neither record claims to know the hidden editor operation, and the example does not become a real capture dataset.

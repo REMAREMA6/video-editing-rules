@@ -10,14 +10,17 @@ Before analysing a new asset, the agent must:
 
 1. Read the repository [README](../README.md) to understand the mission and separation between specifications and video-specific capture data.
 2. Read the [Capture Protocol](CAPTURE-PROTOCOL.md) and [Shared Observation Model](OBSERVATION-MODEL.md).
-3. Read the [Facet Catalogue](../facets/README.md) and select facets required by the declared task.
-4. Read the full specification for every selected facet.
-5. Consult the linked source register and standards review for the methods being applied.
-6. Check the validation requirements before executing the capture.
+3. Read the [36-question traceability map](OPEN-QUESTIONS-TRACEABILITY.md) to understand the full capture/transfer/verification requirements.
+4. Read the [Facet Catalogue](../facets/README.md) and select facets required by the declared task.
+5. Read the full specification for every selected facet.
+6. Consult the linked source register and standards review for the methods being applied.
+7. Check the validation requirements before executing the capture.
 
 Do not assume that a previous capture's tool settings or assumptions apply to a new asset.
 
 ## 2. Before execution
+
+The agent must also identify whether the task requires semantic/narrative annotation, multi-track event relations, pattern/constraint derivation, reference-to-output transfer, and cross-content verification. These are separate stages; they must not be assumed to follow automatically from basic media probing.
 
 The agent must be able to answer:
 - What asset(s) am I analysing, and how is integrity established?

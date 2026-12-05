@@ -36,7 +36,7 @@
 ### Procedure
 1. Define each effect property operationally; avoid vague labels without measurable criteria.
 2. Use task-specific signal descriptors and representative frames.
-3. Record spatial and temporal extent, parameter settings, and preprocessing.
+3. Record spatial and temporal extent, measurement parameters, and preprocessing. Record source effect parameters only when supplied by project/source metadata; never invent them from the rendered appearance.
 4. Distinguish measured appearance from causal attribution.
 5. If multiple causes can produce the same appearance, preserve alternatives or mark cause unknown.
 
