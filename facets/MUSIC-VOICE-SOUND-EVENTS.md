@@ -1,4 +1,4 @@
-# F11–F12 — Music, Voice, and Sound-Event Capture
+# F11 — Music, Voice, and Sound-Event Capture
 
 **Status:** Proposed v1 methodology; automated analysis with human review  
 **Purpose:** Capture music, speech delivery, sound effects and their audiovisual relationships using established audio-analysis and annotation practices.
