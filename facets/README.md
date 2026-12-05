@@ -17,11 +17,16 @@
 | F08 | Text and captions | Visible text, subtitle tracks, cue intervals, placement and style | Timed-text parsing, OCR, region tracking |
 | F09 | Graphic overlays and compositing appearance | Visible graphic regions, layering clues, occlusion, picture-in-picture geometry | Region tracking, segmentation, alpha/edge analysis |
 | F10 | Audio signal and mix characteristics | Loudness, true peak, dynamics, silence, channels, spectral properties | Full-signal measurement and windowed analysis |
-| F11 | Audio events and synchronization | Speech/music/effect intervals, onsets, audiovisual offsets | Audio event analysis and shared-timeline measurement |
+| F11 | Audio events, music, voice and synchronization | Speech/music/effect intervals, beat/onset structure, voice prosody, sound-picture relations and A/V offsets | MIR, acoustic phonetics, event ontology, human annotation and shared-timeline measurement |
 | F12 | Speed and temporal effects | Freeze/repeat evidence, apparent motion-rate changes, temporal interpolation clues | Frame sequence analysis; paired-source comparison where available |
 | F13 | Visible effects | Observable blur, glow, distortion, vignette, sharpening, noise, other appearance changes | Signal/feature measurement and qualified visual review |
 | F14 | Perceptual quality and comparison | Technical impairments and human-rated visual/audio quality | Objective measures plus controlled subjective assessment |
 | F15 | Semantic and narrative annotation | People/objects/actions/events/scene meaning when requested | Model-assisted or human annotation with provenance |
+
+## Expanded facet methods
+
+- [Music, voice and sound-event capture](MUSIC-VOICE-SOUND-EVENTS.md) extends F11 with MIR, prosodic and sound-event methodologies.
+- [Semantic event graph](../specification/SEMANTIC-EVENT-GRAPH.md) provides shared event, meaning, sequence and concurrency semantics across facets.
 
 ## Boundaries and overlap
 
