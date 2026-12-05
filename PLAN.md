@@ -53,11 +53,15 @@ Completion is bounded by the v1 facet inventory. It does not mean every possible
 - Use versioned schemas and explicit migration policy.
 - Ensure examples are synthetic and clearly non-normative.
 
-## 3. Current baseline delivered
+## 3. Open questions integration
+
+The 36 questions on the open-questions branch are tracked in specification/OPEN-QUESTIONS-TRACEABILITY.md. The methodology expansion adds property discovery/governance, semantic event graphs, music/voice/sound-event analysis, constraint derivation, reference-to-new-footage transfer, cross-content verification, tool capability/limitation tracking, and versioned JSON data contracts. All 36 questions are mapped; this is not a claim that every method is universally automated or empirically validated for every content domain.
+
+## 4. Current baseline delivered
 
 The repository now contains the mission README, agent consultation guide, capture protocol, shared observation model, glossary, facet catalogue, facet methodology documents for the v1 inventory, standards review and source register, a separate capture-artifact checklist, conformance guidance, and a synthetic example. These documents form a proposed v1 framework; they do not claim every method is fully benchmarked or every facet universally automatable.
 
-## 4. Acceptance criteria
+## 5. Acceptance criteria
 
 - [x] README states the mission and slogan plainly.
 - [x] Repository is explicitly not a per-video capture database or video-generation manual.
@@ -72,7 +76,7 @@ The repository now contains the mission README, agent consultation guide, captur
 - [x] All links and repository navigation are checked.
 - [x] A new capture agent can follow the documents without needing undocumented assumptions.
 
-## 5. Versioning policy
+## 6. Versioning policy
 
 - **Draft:** concept or method still under investigation.
 - **Proposed:** complete method contract exists but needs empirical review.
@@ -81,7 +85,7 @@ The repository now contains the mission README, agent consultation guide, captur
 
 Every capture artifact must record the repository specification revision or commit it followed. A future change to a measurement definition must not silently reinterpret old captures.
 
-## 6. Research honesty
+## 7. Research honesty
 
 This repository cannot declare an algorithm universally reliable merely because it is published or widely used. For every method, document the task it addresses, the input assumptions, the outputs, known failure modes, and how a capture execution validates or flags its result.
 
