@@ -9,6 +9,13 @@
 
 Both use JSON Schema Draft 2020-12 and declare schema version 1.0.0. The version is independent of the repository branch/commit. A capture must pin both schema version and specification revision.
 
+## 2. Synthetic examples
+
+- [Synthetic capture artifact](../examples/SYNTHETIC-CAPTURE.json) — exercises the capture schema, including a scenario and semantic event graph.
+- [Synthetic standalone constraint](../examples/SYNTHETIC-CONSTRAINT.json) — exercises the standalone constraint schema.
+
+Both examples use invented placeholder values and are not observations from real media. They pass repository-side structural checks, but full Draft 2020-12 meta-validation and broader conformance tests remain outstanding.
+
 ## 2. Conceptual dependencies
 
 The schemas implement the logical requirements in [Capture and Constraint Data Contracts](CAPTURE-AND-CONSTRAINT-DATA.md) and the shared [Observation Model](../specification/OBSERVATION-MODEL.md). The conceptual model remains authoritative for semantics; the schema validates structure, not truth.
