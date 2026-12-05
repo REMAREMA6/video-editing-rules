@@ -46,12 +46,14 @@ A video-specific artifact may contain shot boundaries, frame geometry, text inte
 
 ## Start here
 
-1. [Agent consultation guide](specification/AGENT-CONSULTATION.md) — what an agent must read and follow before capture.\n2. [Capture protocol](specification/CAPTURE-PROTOCOL.md) — the end-to-end method an agent follows.
+1. [Agent consultation guide](specification/AGENT-CONSULTATION.md) — what an agent must read and follow before capture.
+2. [Capture protocol](specification/CAPTURE-PROTOCOL.md) — the end-to-end method an agent follows.
 3. [Shared observation model](specification/OBSERVATION-MODEL.md) — the entities and relationships used to record captures.
 4. [Facet catalogue](facets/README.md) — the properties the capture agent can investigate.
 5. [Research and standards review](research/STANDARDS-REVIEW.md) — what authoritative sources establish, and what they do not.
 6. [References register](research/REFERENCES.md) — traceable source inventory.
-7. [Capture artifact checklist](specification/CAPTURE-ARTIFACT-CHECKLIST.md) — a checklist for the separate per-video output.\n8. [Conformance and validation](conformance/VALIDATION.md) — how to test whether a capture is complete and defensible.
+7. [Capture artifact checklist](specification/CAPTURE-ARTIFACT-CHECKLIST.md) — a checklist for the separate per-video output.
+8. [Conformance and validation](conformance/VALIDATION.md) — how to test whether a capture is complete and defensible.
 
 ## Repository map
 
