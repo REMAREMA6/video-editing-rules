@@ -12,6 +12,10 @@ Potential annotations include:
 - speaker identity labels where lawful and necessary;
 - emotional or stylistic interpretation only when the task defines the label set and evidence protocol.
 
+## Unitization and sampling
+
+Choose units from the task: entity instance, action/event interval, utterance, shot/segment, scene, narrative beat or whole section. Units may be nested or overlapping. Declare boundary rules, inclusion/exclusion criteria, treatment of ambiguous and off-screen events, and whether the task requires exhaustive annotation or a documented sample. For sampled annotation, define the sampling frame and missed-event risk before coding; do not infer whole-video absence from sparse samples. Preserve native PTS/timebase and spatial selectors; categorical labels have no physical unit, while durations and geometry retain their declared units.
+
 ## Procedure
 1. Declare the ontology or label vocabulary before annotation.
 2. Define temporal/spatial scope for each label.
