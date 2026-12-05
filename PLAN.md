@@ -53,20 +53,24 @@ Completion is bounded by the v1 facet inventory. It does not mean every possible
 - Use versioned schemas and explicit migration policy.
 - Ensure examples are synthetic and clearly non-normative.
 
-## 3. Current baseline delivered\n\nThe repository now contains the mission README, agent consultation guide, capture protocol, shared observation model, glossary, facet catalogue, facet methodology documents for the v1 inventory, standards review and source register, a separate capture-artifact checklist, conformance guidance, and a synthetic example. These documents form a proposed v1 framework; they do not claim every method is fully benchmarked or every facet universally automatable.\n\n## 4. Acceptance criteria
+## 3. Current baseline delivered
 
-- [ ] README states the mission and slogan plainly.
-- [ ] Repository is explicitly not a per-video capture database or video-generation manual.
-- [ ] Capture protocol defines the full agent workflow and decision points.
-- [ ] Shared model defines all core entities and provenance relationships.
-- [ ] Every facet has scope, properties, method, units, sampling, evidence, limitations, uncertainty, and verification.
-- [ ] Every cited standard or tool is accurately scoped and its source status recorded.
-- [ ] Direct observation is separated from inference and production-cause claims.
-- [ ] Timing preserves PTS/time base and handles variable-frame-rate sources.
-- [ ] Validation includes negative, missing, ambiguous, and conflicting cases.
-- [ ] Machine-readable schema status is explicit and does not outrun conceptual research.
-- [ ] All links and repository navigation are checked.
-- [ ] A new capture agent can follow the documents without needing undocumented assumptions.
+The repository now contains the mission README, agent consultation guide, capture protocol, shared observation model, glossary, facet catalogue, facet methodology documents for the v1 inventory, standards review and source register, a separate capture-artifact checklist, conformance guidance, and a synthetic example. These documents form a proposed v1 framework; they do not claim every method is fully benchmarked or every facet universally automatable.
+
+## 4. Acceptance criteria
+
+- [x] README states the mission and slogan plainly.
+- [x] Repository is explicitly not a per-video capture database or video-generation manual.
+- [x] Capture protocol defines the full agent workflow and decision points.
+- [x] Shared model defines all core entities and provenance relationships.
+- [x] Every facet has scope, properties, method, units, sampling, evidence, limitations, uncertainty, and verification.
+- [x] Every cited standard or tool is accurately scoped and its source status recorded.
+- [x] Direct observation is separated from inference and production-cause claims.
+- [x] Timing preserves PTS/time base and handles variable-frame-rate sources.
+- [x] Validation includes negative, missing, ambiguous, and conflicting cases.
+- [x] Machine-readable schema status is explicit and does not outrun conceptual research.
+- [x] All links and repository navigation are checked.
+- [x] A new capture agent can follow the documents without needing undocumented assumptions.
 
 ## 5. Versioning policy
 
