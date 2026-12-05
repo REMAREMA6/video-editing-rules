@@ -101,7 +101,11 @@ A bounded finding about a property. Fields:
 
 An observation should be atomic enough that its time, subject, method, and evidence are unambiguous.
 
-### 2.9 Evidence artifact
+### 2.9 Event and relation
+
+An event is a bounded occurrence on a media timeline, attached to one or more entities/tracks and represented as an instant or interval. A relation links events/entities using a typed relation such as before, overlaps, synchronized_with, accompanies, depicts_or_references or illustrates. Causal and narrative relations require stronger evidence than temporal co-occurrence. Events may overlap and must not be forced into a single sequence.
+
+### 2.10 Evidence artifact
 A retained object that allows an observation or inference to be inspected. Examples: original frame, frame sequence, contact sheet, waveform, spectrogram, decoded sample, detector output, OCR crop, probe JSON, reviewer note, or source excerpt.
 
 Record:
@@ -116,7 +120,7 @@ Record:
 
 A screenshot of a tool result is weaker than the original machine-readable output plus the exact input and configuration; retain both where practical.
 
-### 2.10 Inference
+### 2.11 Inference
 A documented interpretation derived from one or more observations. It must identify:
 - inference ID and proposition;
 - input observation/evidence IDs;
@@ -126,7 +130,7 @@ A documented interpretation derived from one or more observations. It must ident
 - uncertainty and alternative explanations;
 - status (candidate, accepted, rejected, unresolved).
 
-### 2.11 Rule or constraint
+### 2.12 Rule or constraint
 A reusable, scoped proposition that downstream systems may use. It is not a generation recipe. It states an observable property or relationship that a resulting video can be checked against.
 
 Fields:
@@ -142,7 +146,7 @@ Fields:
 
 A downstream agent decides how to satisfy a constraint. This repository does not prescribe the editing operation.
 
-### 2.12 Verification run
+### 2.13 Verification run
 An execution that applies equivalent capture methods to a new output and compares its observations with a selected rule/constraint. It records alignment, method compatibility, coverage, tolerances, results, and reasons for not-comparable outcomes.
 
 ## 3. Evidence and epistemic classes
@@ -188,10 +192,14 @@ Do not force all uncertainty into a single opaque score. Where relevant, record:
 
 A facet may add a calibrated score only if its meaning and validation are specified.
 
-## 6. Provenance requirements
+## 6. Temporal and progressive representations
+
+Store native timestamps and timebases. For cross-duration comparison, normalized progress may be added as a derived coordinate, never as a replacement for absolute time. Store interval relations and concurrency explicitly. A compact AI-facing summary must link to canonical observation/constraint IDs and preserve scope, units, tolerances, uncertainty, exceptions and unknown states.
+
+## 7. Provenance requirements
 
 Every derived value must identify the original input(s), method, version, parameters, units, and transformation. Every inference must point to its supporting and contrary observations. Every verification result must identify the exact rule revision and the capture specification revision used.
 
-## 7. Separation from per-video data
+## 8. Separation from per-video data
 
 This model belongs in the specification repository. Actual asset IDs, timestamps, measurements, evidence files, and inferred constraints for a particular reference video belong in that video's capture artifact. Examples in this repository must be synthetic, anonymized, or clearly non-normative.
