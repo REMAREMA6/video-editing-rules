@@ -21,6 +21,7 @@
 
 ## Scenarios and executions
 - [ ] Scenario definitions and versions
+- [ ] Semantic graph entities/events/relations and annotation provenance, when semantic capture is in scope
 - [ ] Execution IDs and input hashes
 - [ ] Tool/model/library versions
 - [ ] Exact parameters and configuration
