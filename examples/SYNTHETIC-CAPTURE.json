@@ -118,7 +118,8 @@
       ],
       "limitations": [
         "Synthetic example; not a real media measurement."
-      ]
+      ],
+      "value_type": "object"
     }
   ],
   "evidence": [
