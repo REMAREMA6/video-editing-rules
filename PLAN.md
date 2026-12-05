@@ -68,13 +68,17 @@ The repository now contains the mission README, agent consultation guide, captur
 - [x] Capture protocol defines the full agent workflow and decision points.
 - [x] Shared model defines all core entities and provenance relationships.
 - [x] Every facet has scope, properties, method, units, sampling, evidence, limitations, uncertainty, and verification.
-- [x] Every cited standard or tool is accurately scoped and its source status recorded.
+- [x] The source register records issuer, edition/status, access level and limitations for the cited source families; inaccessible full text is not claimed as reviewed.
 - [x] Direct observation is separated from inference and production-cause claims.
 - [x] Timing preserves PTS/time base and handles variable-frame-rate sources.
 - [x] Validation includes negative, missing, ambiguous, and conflicting cases.
-- [x] Machine-readable v1 capture and constraint schema drafts are published with explicit proposed status.\n- [ ] Schemas pass Draft 2020-12 meta-validation and representative artifact conformance tests.
-- [x] All links and repository navigation are checked.
-- [x] A new capture agent can follow the documents without needing undocumented assumptions.\n- [x] All 36 open questions have traceability entries and linked methodology documents.\n- [x] Semantic, music/voice/sound-event, rule derivation, reference transfer and cross-content verification methodologies are documented.\n- [x] Tool capabilities and unsupported/paired-input-only properties are explicitly registered.
+- [x] Machine-readable v1 capture and constraint schema drafts are published with explicit proposed status, including scenario and optional semantic-graph structures.
+- [ ] Schemas pass Draft 2020-12 meta-validation and representative artifact conformance tests (JSON syntax and internal references have been checked; full meta-validation remains outstanding).
+- [ ] All local links and repository navigation have passed an automated or manual link audit.
+- [ ] An independent capture agent has completed a trial capture using only the repository and reported no undocumented assumptions.
+- [x] All 36 open questions have traceability entries and linked methodology documents.
+- [x] Semantic, music/voice/sound-event, rule derivation, reference transfer and cross-content verification methodologies are documented.
+- [x] Tool capabilities and unsupported/paired-input-only properties are explicitly registered.
 
 ## 6. Versioning policy
 
