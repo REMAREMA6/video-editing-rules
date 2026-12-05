@@ -28,7 +28,7 @@ A source that defines one layer does not automatically solve the others. A profe
 
 ## 3. Temporal order and concurrency
 
-**W3C OWL-Time** uses interval relations originating in Allen's interval algebra. This provides a principled way to represent before, meets, overlaps, during, starts, finishes and equality relations. The project applies interval relations to events and parallel media tracks rather than forcing every event into one serial list.
+**W3C OWL-Time** (the cited W3C page is a Candidate Recommendation Draft dated 15 November 2022) uses interval relations originating in Allen's interval algebra. This provides a principled way to represent before, meets, overlaps, during, starts, finishes and equality relations. The project applies interval relations to events and parallel media tracks rather than forcing every event into one serial list. Treat it as a published W3C technical model with the status shown on that page, not as a W3C Recommendation.
 
 **OpenTimelineIO**, developed under the Academy Software Foundation, provides a modern editorial interchange model for timelines, tracks, clips, gaps, transitions, markers and time ranges. It is relevant when project/timeline data exists. Its model must not be misrepresented as something recoverable from a flattened render.
 
