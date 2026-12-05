@@ -13,6 +13,7 @@
     "manifest",
     "assets",
     "streams",
+    "scenarios",
     "executions",
     "observations",
     "evidence",
@@ -234,6 +235,48 @@
               }
             },
             "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "scenarios": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/scenario"
+      }
+    },
+    "semantic_graph": {
+      "type": "object",
+      "required": [
+        "entities",
+        "events",
+        "relations",
+        "interpretations"
+      ],
+      "properties": {
+        "entities": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/semantic_entity"
+          }
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/semantic_event"
+          }
+        },
+        "relations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/semantic_relation"
+          }
+        },
+        "interpretations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/inference"
           }
         }
       },
@@ -863,6 +906,306 @@
             "blocked",
             "superseded"
           ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "scenario": {
+      "type": "object",
+      "required": [
+        "scenario_id",
+        "version",
+        "purpose",
+        "facet_ids",
+        "property_ids",
+        "required_inputs",
+        "sampling_plan",
+        "methods",
+        "stopping_criteria"
+      ],
+      "properties": {
+        "scenario_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "purpose": {
+          "type": "string"
+        },
+        "facet_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "property_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "required_inputs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "preconditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "sampling_plan": {
+          "type": "object"
+        },
+        "methods": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "expected_evidence": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "stopping_criteria": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "escalation_criteria": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "exclusions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "semantic_entity": {
+      "type": "object",
+      "required": [
+        "entity_id",
+        "entity_type",
+        "evidence_refs"
+      ],
+      "properties": {
+        "entity_id": {
+          "type": "string"
+        },
+        "entity_type": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "asset_id": {
+          "type": "string"
+        },
+        "stream_id": {
+          "type": "string"
+        },
+        "track_id": {
+          "type": "string"
+        },
+        "time": {
+          "$ref": "#/$defs/time"
+        },
+        "space": {
+          "$ref": "#/$defs/space"
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "annotation_source": {
+          "enum": [
+            "human",
+            "model",
+            "human_reviewed_model",
+            "declared_source",
+            "unknown"
+          ]
+        },
+        "uncertainty": {
+          "type": "object"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "semantic_event": {
+      "type": "object",
+      "required": [
+        "event_id",
+        "event_type",
+        "evidence_refs"
+      ],
+      "properties": {
+        "event_id": {
+          "type": "string"
+        },
+        "event_type": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "entity_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "track_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "asset_id": {
+          "type": "string"
+        },
+        "stream_id": {
+          "type": "string"
+        },
+        "time": {
+          "$ref": "#/$defs/time"
+        },
+        "space": {
+          "$ref": "#/$defs/space"
+        },
+        "sequence_index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "layer": {
+          "enum": [
+            "signal",
+            "entity",
+            "action_event",
+            "language",
+            "semantic",
+            "narrative_editorial",
+            "interpretation"
+          ]
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "annotation_source": {
+          "enum": [
+            "human",
+            "model",
+            "human_reviewed_model",
+            "declared_source",
+            "unknown"
+          ]
+        },
+        "uncertainty": {
+          "type": "object"
+        },
+        "status": {
+          "enum": [
+            "candidate",
+            "confirmed",
+            "rejected",
+            "uncertain",
+            "unresolved"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "semantic_relation": {
+      "type": "object",
+      "required": [
+        "relation_id",
+        "relation_type",
+        "source_refs",
+        "target_refs",
+        "evidence_refs"
+      ],
+      "properties": {
+        "relation_id": {
+          "type": "string"
+        },
+        "relation_type": {
+          "type": "string"
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "target_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "time": {
+          "$ref": "#/$defs/time"
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "method": {
+          "type": "string"
+        },
+        "reviewer_status": {
+          "enum": [
+            "unreviewed",
+            "confirmed",
+            "rejected",
+            "uncertain",
+            "unresolved"
+          ]
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "alternatives": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "string"
         }
       },
       "additionalProperties": false
