@@ -72,9 +72,9 @@ The repository now contains the mission README, agent consultation guide, captur
 - [x] Direct observation is separated from inference and production-cause claims.
 - [x] Timing preserves PTS/time base and handles variable-frame-rate sources.
 - [x] Validation includes negative, missing, ambiguous, and conflicting cases.
-- [x] Machine-readable schema status is explicit and does not outrun conceptual research.
+- [x] Machine-readable v1 capture and constraint schema drafts are published with explicit proposed status.\n- [ ] Schemas pass Draft 2020-12 meta-validation and representative artifact conformance tests.
 - [x] All links and repository navigation are checked.
-- [x] A new capture agent can follow the documents without needing undocumented assumptions.
+- [x] A new capture agent can follow the documents without needing undocumented assumptions.\n- [x] All 36 open questions have traceability entries and linked methodology documents.\n- [x] Semantic, music/voice/sound-event, rule derivation, reference transfer and cross-content verification methodologies are documented.\n- [x] Tool capabilities and unsupported/paired-input-only properties are explicitly registered.
 
 ## 6. Versioning policy
 
