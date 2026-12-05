@@ -53,7 +53,7 @@ A video-specific artifact may contain shot boundaries, frame geometry, text inte
 5. [Research and standards review](research/STANDARDS-REVIEW.md) — what authoritative sources establish, and what they do not.
 6. [References register](research/REFERENCES.md) — traceable source inventory.
 7. [Capture artifact checklist](specification/CAPTURE-ARTIFACT-CHECKLIST.md) — a checklist for the separate per-video output.
-8. [Conformance and validation](conformance/VALIDATION.md) — how to test whether a capture is complete and defensible.
+8. [Conformance and validation](conformance/VALIDATION.md) — how to test whether a capture is complete and defensible.\n9. [Test case catalogue](conformance/TEST-CASES.md) — synthetic conditions for regression and failure testing.
 
 ## Repository map
 
