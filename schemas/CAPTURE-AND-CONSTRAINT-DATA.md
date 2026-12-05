@@ -16,6 +16,7 @@ The top-level capture document contains:
 - assets: media and derivative inventory;
 - streams: stream IDs, formats, clocks and signal metadata;
 - scenarios: reusable scenario definitions;
+- semantic_graph (when semantic capture is in scope): entities, events, relations and qualified interpretations;
 - executions: actual method runs, tool versions, parameters and deviations;
 - observations: atomic findings;
 - evidence: retained source/derived evidence;
