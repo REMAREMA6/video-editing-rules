@@ -73,7 +73,7 @@ This is a project methodology assembled from established disciplines. There is n
 
 ## 9. Cross-content comparison
 
-Use task-specific sequence alignment, semantic-role correspondence, property-specific metrics and controlled human assessment. Dynamic Time Warping is a recognized method for aligning suitable sequences of different lengths; it requires a meaningful feature representation and distance function. It must not be used to force unrelated semantic events into correspondence.
+Use task-specific sequence alignment, semantic-role correspondence, property-specific metrics and controlled human assessment. Dynamic Time Warping (DTW), grounded in time-warping methods such as Sakoe and Chiba (1978; R39), can align suitable sequences of different lengths. Applying it to video is a task-specific adaptation: it requires a meaningful feature representation, distance function, and constrained warping path. It must not force unrelated semantic events into correspondence.
 
 A multi-criteria decision model is appropriate because technical, temporal, semantic, visual, typographic and audio dimensions have different metrics and criticality. Mandatory gates must not be hidden by averages. Residual differences after a pass should trigger evidence-led gap analysis and property-registry review.
 
