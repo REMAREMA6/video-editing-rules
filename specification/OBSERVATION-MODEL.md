@@ -93,7 +93,7 @@ A bounded finding about a property. Fields:
 - subject/object/track/region references where relevant;
 - temporal interval or point (native frame/PTS/timebase or sample index/rate);
 - spatial region and coordinate system where relevant;
-- raw typed value(s) and unit;
+- raw typed value(s), explicit value type, and unit where applicable;
 - derived value(s), with derivation provenance;
 - method and execution reference;
 - evidence references;
