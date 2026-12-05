@@ -71,7 +71,7 @@ def check_markdown_links() -> None:
 
 def check_registries() -> None:
     registry = read_text("specification/PROPERTY-REGISTRY.md")
-    property_ids = re.findall(r"^\|\s*(video\.f\d+\.[a-z0-9_]+)\s*\|", registry, re.M)
+    property_ids = re.findall(r"\|\s*(video\.f\d+\.[a-z0-9_]+)\s*\|", registry)
     if not property_ids:
         fail("no stable property IDs found")
     if len(property_ids) != len(set(property_ids)):
