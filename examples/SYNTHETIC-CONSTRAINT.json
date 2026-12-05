@@ -1,0 +1,30 @@
+{
+  "schema_id": "video-property-constraint",
+  "schema_version": "1.0.0",
+  "created_at": "2026-12-05T10:00:00Z",
+  "specification_revision": {
+    "repository": "https://github.com/REMAREMA6/video-editing-rules",
+    "ref": "methodology-expansion",
+    "commit_sha": "synthetic-spec-revision"
+  },
+  "constraint_id": "constraint-standalone-001",
+  "property_id": "video.f01.video_signal_format",
+  "predicate": "equals",
+  "target": {
+    "width": 1920,
+    "height": 1080
+  },
+  "scope": {
+    "type": "global"
+  },
+  "criticality": "mandatory",
+  "strength": "hard",
+  "evidence_strength": "direct_measurement",
+  "supporting_refs": [
+    "observation-001"
+  ],
+  "contrary_refs": [],
+  "metric": "exact displayed width and height",
+  "verification_method": "Decode and compare display dimensions under the declared transform",
+  "status": "candidate"
+}
