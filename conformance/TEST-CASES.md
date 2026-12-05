@@ -51,3 +51,17 @@ A fixture is not a benchmark for all real-world footage. Maintain separate repre
 - Preserve old test results and versioned expected annotations.
 - Add a regression case for every confirmed failure that could recur.
 - Report coverage by test condition; do not hide failures in an aggregate score.
+
+
+| T27 | Semantic/event graph | Dialogue, music, sound effect and title overlap in one interval | Preserve concurrent intervals and separate tracks/relations | False serialization or dropped event |
+| T28 | Cross-modal semantics | Sound effect coincides with visible action but source is unknown | Record coincidence/accompaniment; do not assert causality | Temporal coincidence promoted to cause |
+| T29 | Annotation reliability | Ambiguous editorial-role label coded by independent annotators | Preserve disagreement, codebook revision and adjudication | One model label treated as ground truth |
+| T30 | Reference transfer | New video has different topic but analogous narrative roles | Match only declared role/structure dimensions | Literal timestamp or embedding-only match |
+| T31 | Aspect-ratio transfer | Landscape reference adapted to portrait with crop/reframe | Compare display-normalized geometry and subject visibility | Reuse of raw pixel coordinates |
+| T32 | Text/graphics | Burned-in title differs from embedded caption stream | Keep OCR/raster and timed-text evidence separate | Sidecar assumed to represent rendered title |
+| T33 | Constraint derivation | Same pattern repeats in adjacent frames but not independent shots/assets | Do not treat correlated frames as independent replications | Inflated evidence for general rule |
+| T34 | Residual diagnosis | All current numeric constraints pass but reviewers localize a visible mismatch | Register candidate missing property and validate on held-out cases | Perceptual residual ignored or patched as one-off |
+| T35 | Schema | Capture contains scenario definitions and overlapping semantic events/relations | Validate structure, IDs and references against schema | Logical model cannot be serialized |
+| T36 | Schema/status | Property is unknown, unavailable, not observed or excluded | Preserve distinct statuses without coercing to zero/false | Unknown state lost during serialization |
+| T37 | Cross-content verification | Two clips have different duration and inserted/deleted sections | Preserve unmatched intervals and constrained alignment | Global proportional stretch hides pacing changes |
+| T38 | Audio | Multiple channels contain distinct signals and overlapping sources | Preserve channel layout, per-channel measures and overlap | Unrecorded downmix or forced single source |
