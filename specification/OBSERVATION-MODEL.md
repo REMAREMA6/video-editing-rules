@@ -157,6 +157,7 @@ Evidence class:
 - `direct_observation` — measured/detected from decoded output;
 - `paired_observation` — source and output both available with correspondence established;
 - `declared_source` — supplied project, edit list, brief, metadata, or human statement;
+- `human_annotation` — a human-coded label or judgement made under a declared annotation protocol; retain annotator/reviewer provenance and disagreement separately;
 - `inference` — explanation derived from other evidence;
 - `unknown` — available evidence cannot establish the claim.
 
