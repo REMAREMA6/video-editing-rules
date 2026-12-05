@@ -53,7 +53,7 @@ Completion is bounded by the v1 facet inventory. It does not mean every possible
 - Use versioned schemas and explicit migration policy.
 - Ensure examples are synthetic and clearly non-normative.
 
-## 3. Acceptance criteria
+## 3. Current baseline delivered\n\nThe repository now contains the mission README, agent consultation guide, capture protocol, shared observation model, glossary, facet catalogue, facet methodology documents for the v1 inventory, standards review and source register, a separate capture-artifact checklist, conformance guidance, and a synthetic example. These documents form a proposed v1 framework; they do not claim every method is fully benchmarked or every facet universally automatable.\n\n## 4. Acceptance criteria
 
 - [ ] README states the mission and slogan plainly.
 - [ ] Repository is explicitly not a per-video capture database or video-generation manual.
@@ -68,7 +68,7 @@ Completion is bounded by the v1 facet inventory. It does not mean every possible
 - [ ] All links and repository navigation are checked.
 - [ ] A new capture agent can follow the documents without needing undocumented assumptions.
 
-## 4. Versioning policy
+## 5. Versioning policy
 
 - **Draft:** concept or method still under investigation.
 - **Proposed:** complete method contract exists but needs empirical review.
@@ -77,7 +77,7 @@ Completion is bounded by the v1 facet inventory. It does not mean every possible
 
 Every capture artifact must record the repository specification revision or commit it followed. A future change to a measurement definition must not silently reinterpret old captures.
 
-## 5. Research honesty
+## 6. Research honesty
 
 This repository cannot declare an algorithm universally reliable merely because it is published or widely used. For every method, document the task it addresses, the input assumptions, the outputs, known failure modes, and how a capture execution validates or flags its result.
 
