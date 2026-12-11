@@ -8,18 +8,26 @@ An agent should consult this repository before capturing a video so that its ana
 
 ## The separation this repository protects
 
-This repository contains **capture specifications and methodologies**. It is not a database of findings from individual videos, and it is not a guide to generating or editing a video.
+This repository contains **capture specifications and methodologies for video properties**. It is not a database of findings from individual videos, and it does not prescribe how an AI agent or editor must edit, generate, or otherwise modify a video.
 
 ```text
 This repository
   └─ specifies WHAT and HOW to capture
        └─ capture agent applies the specifications to a reference video
             └─ separate video-specific capture artifact
-                 └─ another agent selects relevant captured constraints
-                      └─ generated video is independently captured and verified
+                 └─ downstream agent receives the captured properties
+                      └─ downstream agent independently decides how, or whether, to use them
 ```
 
-A video-specific artifact may contain shot boundaries, frame geometry, text intervals, audio measurements, motion observations, evidence references, and inferred constraints. Those values belong to that artifact—not in this repository's normative specification documents.
+A video-specific artifact may contain shot boundaries, frame geometry, text intervals, audio measurements, motion observations, evidence references, and supported descriptions or constraints about the reference video's properties. Those values belong to that artifact—not in this repository's normative specification documents.
+
+## Boundary between property capture and downstream editing
+
+The repository's responsibility is to define how an agent identifies, observes, measures, records, and validates properties of a reference video. The resulting capture artifact describes the properties found in that video; it is not an editing recipe.
+
+A downstream AI agent or human editor may use that artifact when working on another video. **How that agent chooses to edit the video, which tools or operations it uses, and how it attempts to achieve the captured properties are entirely its own decisions.** This repository does not prescribe an editing workflow, implementation strategy, sequence of editing operations, or generation method. It also does not guarantee that every captured property can be reproduced in every target video.
+
+This separation applies to every kind of video—animation, live action, documentary, music video, advertisement, and other audiovisual formats. The capture methodology is video-independent; the captured property values are specific to the inspected reference.
 
 ## What the capture agent learns here
 
@@ -90,7 +98,7 @@ A specification is considered ready for operational use only when its meaning, m
 ## Non-goals
 
 - Reconstructing the original editing timeline, project file, software, plugins, or exact effect stack from a render.
-- Prescribing how a generation agent should create a video.
+- Prescribing how a downstream agent or editor must edit, generate, or otherwise modify a video to achieve captured properties.
 - Treating a single model's semantic interpretation as objective ground truth.
 - Requiring one editor, codec, model, language, or implementation stack.
 - Claiming that one similarity score can establish equivalence across all video properties.

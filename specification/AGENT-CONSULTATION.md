@@ -18,7 +18,15 @@ Before analysing a new asset, the agent must:
 
 Do not assume that a previous capture's tool settings or assumptions apply to a new asset.
 
-## 2. Before execution
+## 2. Scope boundary: capture properties, do not prescribe editing
+
+The agent's task under this repository is to capture and document properties of the reference video. It must describe what is observable, how each property was established, the supporting evidence, uncertainty, and applicable limitations.
+
+The capture artifact is a description of the reference video's properties—not a set of editing instructions or a recipe for reproducing the video. The repository does not tell a downstream AI agent or human editor how to edit another video to achieve those properties. That downstream agent is free to choose its own reasoning, workflow, tools, and editing operations. Do not add such implementation prescriptions to a capture merely because they might be one possible way to obtain a property.
+
+This boundary is independent of video genre or production medium. Apply the same capture principles to animation, live action, documentary, music video, advertising, and other audiovisual material, selecting only the property methods relevant to the asset and task.
+
+## 3. Before execution
 
 The agent must also identify whether the task requires semantic/narrative annotation, multi-track event relations, pattern/constraint derivation, reference-to-output transfer, and cross-content verification. These are separate stages; they must not be assumed to follow automatically from basic media probing.
 
@@ -34,7 +42,7 @@ The agent must be able to answer:
 
 If a required method is missing or unsuitable, record the gap. Do not silently invent a replacement and present it as a repository-defined method.
 
-## 3. During execution
+## 4. During execution
 
 - Preserve raw tool outputs and exact configurations.
 - Keep discovery candidates separate from reviewed observations.
@@ -44,7 +52,7 @@ If a required method is missing or unsuitable, record the gap. Do not silently i
 - Preserve contradictory or alternative evidence.
 - Never overwrite an observation with an inference.
 
-## 4. After execution
+## 5. After execution
 
 - Validate all required properties and evidence references.
 - Report partial, unknown, unavailable, conflicting, and excluded coverage explicitly.
@@ -52,7 +60,7 @@ If a required method is missing or unsuitable, record the gap. Do not silently i
 - Record the exact repository commit and method/tool versions.
 - Store the resulting video-specific artifact outside this repository.
 
-## 5. Prohibited shortcuts
+## 6. Prohibited shortcuts
 
 The agent must not:
 - treat this repository as a destination for per-video measurements;
@@ -61,9 +69,10 @@ The agent must not:
 - infer a specific editor, plugin, preset, camera operation, hidden layer, or source asset from appearance alone;
 - claim a property was absent when it was merely not detected in sampled frames;
 - compare outputs using an undefined universal similarity score;
+- prescribe downstream editing operations, tools, or workflows as though they were part of the captured properties;
 - claim successful capture when required evidence is missing.
 
-## 6. Repository gaps
+## 7. Repository gaps
 
 If the agent discovers that a needed property has no adequate specification:
 1. finish only the parts that can be captured defensibly;
