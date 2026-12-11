@@ -1,0 +1,10 @@
+{
+ "ffmpeg": "6.1.1-3ubuntu5",
+ "ffprobe": "6.1.1-3ubuntu5",
+ "opencv": "5.0.0 (cv2.__version__)",
+ "numpy": "2.5.4",
+ "scipy": "1.18.1",
+ "pytesseract": "0.3.13",
+ "tesseract": "5.3.4",
+ "librosa": "1.0.1"
+}
