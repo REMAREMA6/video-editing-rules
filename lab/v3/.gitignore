@@ -1,0 +1,5 @@
+*.mp4
+st/
+*.log
+*.b64
+sanity.json
