@@ -1,0 +1,3136 @@
+{
+ "format": "lab-edit-project/0.1",
+ "note": "Source file of a test edit. Keyframes are [time_in_segment_s, value, ease_to_next]; ease is linear|in|out|inout|hold.",
+ "canvas": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "audio": {
+  "file": "Volatile_Reaction.mp3",
+  "song_in": 118.1431,
+  "duration": 26.5172,
+  "tempo_bpm": 152.0
+ },
+ "properties": {
+  "scale": "zoom factor of the source inside the 9:16 frame (1 = source height fills frame)",
+  "crop_x": "horizontal centre of the 9:16 window across the 16:9 source, 0..1",
+  "speed": "playback rate of the source (1 = normal)",
+  "shake": "shake amplitude in output pixels",
+  "flash": "white overlay opacity 0..1",
+  "rgb_split": "red/blue channel offset in output pixels",
+  "fade": "black overlay opacity 0..1"
+ },
+ "tracks": [
+  {
+   "type": "video",
+   "segments": [
+    {
+     "id": "s00",
+     "start": 0.0,
+     "duration": 0.7663,
+     "section": "low",
+     "on_beat": 0,
+     "downbeat": true,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 367.885,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.0,
+        "linear"
+       ],
+       [
+        0.7663,
+        1.08,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.65,
+        "inout"
+       ],
+       [
+        0.7663,
+        0.35,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s01",
+     "start": 0.7663,
+     "duration": 0.7662,
+     "section": "low",
+     "on_beat": 2,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 138.362,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.0,
+        "linear"
+       ],
+       [
+        0.7662,
+        1.08,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.35,
+        "inout"
+       ],
+       [
+        0.7662,
+        0.65,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s02",
+     "start": 1.5325,
+     "duration": 0.7663,
+     "section": "low",
+     "on_beat": 4,
+     "downbeat": true,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 83.248,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.0,
+        "linear"
+       ],
+       [
+        0.7663,
+        1.08,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.35,
+        "inout"
+       ],
+       [
+        0.7663,
+        0.65,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s03",
+     "start": 2.2988,
+     "duration": 0.7895,
+     "section": "low",
+     "on_beat": 6,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 328.589,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.0,
+        "linear"
+       ],
+       [
+        0.7895,
+        1.08,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.35,
+        "inout"
+       ],
+       [
+        0.7895,
+        0.65,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s04",
+     "start": 3.0883,
+     "duration": 0.7662,
+     "section": "low",
+     "on_beat": 8,
+     "downbeat": true,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 19.843,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.0,
+        "linear"
+       ],
+       [
+        0.7662,
+        1.08,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.65,
+        "inout"
+       ],
+       [
+        0.7662,
+        0.35,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s05",
+     "start": 3.8545,
+     "duration": 0.7663,
+     "section": "low",
+     "on_beat": 10,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 118.66,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.0,
+        "linear"
+       ],
+       [
+        0.7663,
+        1.08,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.65,
+        "inout"
+       ],
+       [
+        0.7663,
+        0.35,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s06",
+     "start": 4.6208,
+     "duration": 0.7895,
+     "section": "low",
+     "on_beat": 12,
+     "downbeat": true,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 43.806,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.0,
+        "linear"
+       ],
+       [
+        0.7895,
+        1.08,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.35,
+        "inout"
+       ],
+       [
+        0.7895,
+        0.65,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s07",
+     "start": 5.4103,
+     "duration": 0.7662,
+     "section": "low",
+     "on_beat": 14,
+     "downbeat": false,
+     "source": "sintel_trailer-720p.mp4",
+     "source_in": 7.692,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.0,
+        "linear"
+       ],
+       [
+        0.7662,
+        1.08,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.35,
+        "inout"
+       ],
+       [
+        0.7662,
+        0.65,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s08",
+     "start": 6.1765,
+     "duration": 0.7895,
+     "section": "low",
+     "on_beat": 16,
+     "downbeat": true,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 98.413,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.0,
+        "linear"
+       ],
+       [
+        0.7895,
+        1.08,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.35,
+        "inout"
+       ],
+       [
+        0.7895,
+        0.65,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s09",
+     "start": 6.966,
+     "duration": 0.7663,
+     "section": "low",
+     "on_beat": 18,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 141.018,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.0,
+        "linear"
+       ],
+       [
+        0.7663,
+        1.08,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.35,
+        "inout"
+       ],
+       [
+        0.7663,
+        0.65,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s10",
+     "start": 7.7323,
+     "duration": 0.3715,
+     "section": "mid",
+     "on_beat": 20,
+     "downbeat": true,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 280.126,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ],
+      "flash": [
+       [
+        0,
+        0.85,
+        "out"
+       ],
+       [
+        0.13,
+        0.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s11",
+     "start": 8.1038,
+     "duration": 0.3947,
+     "section": "mid",
+     "on_beat": 21,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 276.321,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s12",
+     "start": 8.4985,
+     "duration": 0.3948,
+     "section": "mid",
+     "on_beat": 22,
+     "downbeat": false,
+     "source": "sintel_trailer-720p.mp4",
+     "source_in": 26.114,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s13",
+     "start": 8.8933,
+     "duration": 0.3715,
+     "section": "mid",
+     "on_beat": 23,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 210.31,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s14",
+     "start": 9.2648,
+     "duration": 0.3947,
+     "section": "mid",
+     "on_beat": 24,
+     "downbeat": true,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 492.1,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ],
+      "flash": [
+       [
+        0,
+        0.85,
+        "out"
+       ],
+       [
+        0.13,
+        0.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s15",
+     "start": 9.6595,
+     "duration": 0.3948,
+     "section": "mid",
+     "on_beat": 25,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 503.022,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s16",
+     "start": 10.0543,
+     "duration": 0.5572,
+     "section": "mid",
+     "on_beat": 26,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 295.218,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s17",
+     "start": 10.6115,
+     "duration": 0.418,
+     "section": "mid",
+     "on_beat": 27,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 47.476,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s18",
+     "start": 11.0295,
+     "duration": 0.3715,
+     "section": "mid",
+     "on_beat": 28,
+     "downbeat": true,
+     "source": "sintel_trailer-720p.mp4",
+     "source_in": 16.776,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ],
+      "flash": [
+       [
+        0,
+        0.85,
+        "out"
+       ],
+       [
+        0.13,
+        0.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s19",
+     "start": 11.401,
+     "duration": 0.3948,
+     "section": "mid",
+     "on_beat": 29,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 499.857,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s20",
+     "start": 11.7958,
+     "duration": 0.3947,
+     "section": "mid",
+     "on_beat": 30,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 50.145,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s21",
+     "start": 12.1905,
+     "duration": 0.3947,
+     "section": "mid",
+     "on_beat": 31,
+     "downbeat": false,
+     "source": "sintel_trailer-720p.mp4",
+     "source_in": 31.336,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s22",
+     "start": 12.5852,
+     "duration": 0.3716,
+     "section": "mid",
+     "on_beat": 32,
+     "downbeat": true,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 437.935,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ],
+      "flash": [
+       [
+        0,
+        0.85,
+        "out"
+       ],
+       [
+        0.13,
+        0.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s23",
+     "start": 12.9568,
+     "duration": 0.3715,
+     "section": "mid",
+     "on_beat": 33,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 484.393,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s24",
+     "start": 13.3283,
+     "duration": 0.3947,
+     "section": "mid",
+     "on_beat": 34,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 488.528,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s25",
+     "start": 13.723,
+     "duration": 0.3715,
+     "section": "mid",
+     "on_beat": 35,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 525.387,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s26",
+     "start": 14.0945,
+     "duration": 0.3948,
+     "section": "high",
+     "on_beat": 36,
+     "downbeat": true,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 498.436,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.3948,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        2.4,
+        "hold"
+       ],
+       [
+        0.13818,
+        2.4,
+        "inout"
+       ],
+       [
+        0.23687999999999998,
+        0.35,
+        "hold"
+       ]
+      ],
+      "flash": [
+       [
+        0,
+        0.85,
+        "out"
+       ],
+       [
+        0.13,
+        0.0,
+        "hold"
+       ]
+      ],
+      "rgb_split": [
+       [
+        0,
+        10.0,
+        "out"
+       ],
+       [
+        0.18,
+        0.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s27",
+     "start": 14.4893,
+     "duration": 0.1974,
+     "section": "high",
+     "on_beat": 37,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 495.818,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1974,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s28",
+     "start": 14.6866,
+     "duration": 0.1974,
+     "section": "high",
+     "on_beat": 37,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 479.138,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1974,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s29",
+     "start": 14.884,
+     "duration": 0.3948,
+     "section": "high",
+     "on_beat": 38,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 598.176,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.3948,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        2.4,
+        "hold"
+       ],
+       [
+        0.13818,
+        2.4,
+        "inout"
+       ],
+       [
+        0.23687999999999998,
+        0.35,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s30",
+     "start": 15.2788,
+     "duration": 0.1974,
+     "section": "high",
+     "on_beat": 39,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 378.768,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1974,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s31",
+     "start": 15.4761,
+     "duration": 0.1974,
+     "section": "high",
+     "on_beat": 39,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 441.52,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1974,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s32",
+     "start": 15.6735,
+     "duration": 0.3715,
+     "section": "high",
+     "on_beat": 40,
+     "downbeat": true,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 48.862,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.3715,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        2.4,
+        "hold"
+       ],
+       [
+        0.130025,
+        2.4,
+        "inout"
+       ],
+       [
+        0.2229,
+        0.35,
+        "hold"
+       ]
+      ],
+      "flash": [
+       [
+        0,
+        0.85,
+        "out"
+       ],
+       [
+        0.13,
+        0.0,
+        "hold"
+       ]
+      ],
+      "rgb_split": [
+       [
+        0,
+        10.0,
+        "out"
+       ],
+       [
+        0.18,
+        0.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s33",
+     "start": 16.045,
+     "duration": 0.1974,
+     "section": "high",
+     "on_beat": 41,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 686.408,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1974,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s34",
+     "start": 16.2423,
+     "duration": 0.1975,
+     "section": "high",
+     "on_beat": 41,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 454.803,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1975,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s35",
+     "start": 16.4398,
+     "duration": 0.3947,
+     "section": "high",
+     "on_beat": 42,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 477.327,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.3947,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        2.4,
+        "hold"
+       ],
+       [
+        0.138145,
+        2.4,
+        "inout"
+       ],
+       [
+        0.23681999999999997,
+        0.35,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s36",
+     "start": 16.8345,
+     "duration": 0.1974,
+     "section": "high",
+     "on_beat": 43,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 571.774,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1974,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s37",
+     "start": 17.0318,
+     "duration": 0.1741,
+     "section": "high",
+     "on_beat": 43,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 646.214,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1741,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s38",
+     "start": 17.206,
+     "duration": 0.3948,
+     "section": "high",
+     "on_beat": 44,
+     "downbeat": true,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 206.807,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.3948,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        2.4,
+        "hold"
+       ],
+       [
+        0.13818,
+        2.4,
+        "inout"
+       ],
+       [
+        0.23687999999999998,
+        0.35,
+        "hold"
+       ]
+      ],
+      "flash": [
+       [
+        0,
+        0.85,
+        "out"
+       ],
+       [
+        0.13,
+        0.0,
+        "hold"
+       ]
+      ],
+      "rgb_split": [
+       [
+        0,
+        10.0,
+        "out"
+       ],
+       [
+        0.18,
+        0.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s39",
+     "start": 17.6008,
+     "duration": 0.1974,
+     "section": "high",
+     "on_beat": 45,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 168.029,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1974,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s40",
+     "start": 17.7981,
+     "duration": 0.1974,
+     "section": "high",
+     "on_beat": 45,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 482.75,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1974,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s41",
+     "start": 17.9955,
+     "duration": 0.3947,
+     "section": "high",
+     "on_beat": 46,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 376.531,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.3947,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        2.4,
+        "hold"
+       ],
+       [
+        0.138145,
+        2.4,
+        "inout"
+       ],
+       [
+        0.23681999999999997,
+        0.35,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s42",
+     "start": 18.3902,
+     "duration": 0.1974,
+     "section": "high",
+     "on_beat": 47,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 300.169,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1974,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s43",
+     "start": 18.5875,
+     "duration": 0.1743,
+     "section": "high",
+     "on_beat": 47,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 309.178,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1743,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s44",
+     "start": 18.7618,
+     "duration": 0.3947,
+     "section": "mid",
+     "on_beat": 48,
+     "downbeat": true,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 435.078,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ],
+      "flash": [
+       [
+        0,
+        0.85,
+        "out"
+       ],
+       [
+        0.13,
+        0.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s45",
+     "start": 19.1565,
+     "duration": 0.3947,
+     "section": "mid",
+     "on_beat": 49,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 341.815,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s46",
+     "start": 19.5512,
+     "duration": 0.3716,
+     "section": "mid",
+     "on_beat": 50,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 466.589,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s47",
+     "start": 19.9228,
+     "duration": 0.3947,
+     "section": "mid",
+     "on_beat": 51,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 216.417,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s48",
+     "start": 20.3175,
+     "duration": 0.3947,
+     "section": "mid",
+     "on_beat": 52,
+     "downbeat": true,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 501.626,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ],
+      "flash": [
+       [
+        0,
+        0.85,
+        "out"
+       ],
+       [
+        0.13,
+        0.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s49",
+     "start": 20.7122,
+     "duration": 0.3948,
+     "section": "mid",
+     "on_beat": 53,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 601.794,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s50",
+     "start": 21.107,
+     "duration": 0.3715,
+     "section": "mid",
+     "on_beat": 54,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 387.622,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s51",
+     "start": 21.4785,
+     "duration": 0.3947,
+     "section": "mid",
+     "on_beat": 55,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 294.087,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s52",
+     "start": 21.8732,
+     "duration": 0.3715,
+     "section": "high",
+     "on_beat": 56,
+     "downbeat": true,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 424.126,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.3715,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        2.4,
+        "hold"
+       ],
+       [
+        0.130025,
+        2.4,
+        "inout"
+       ],
+       [
+        0.2229,
+        0.35,
+        "hold"
+       ]
+      ],
+      "flash": [
+       [
+        0,
+        0.85,
+        "out"
+       ],
+       [
+        0.13,
+        0.0,
+        "hold"
+       ]
+      ],
+      "rgb_split": [
+       [
+        0,
+        10.0,
+        "out"
+       ],
+       [
+        0.18,
+        0.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s53",
+     "start": 22.2447,
+     "duration": 0.1974,
+     "section": "high",
+     "on_beat": 57,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 417.91,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1974,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s54",
+     "start": 22.442,
+     "duration": 0.1975,
+     "section": "high",
+     "on_beat": 57,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 433.154,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1975,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s55",
+     "start": 22.6395,
+     "duration": 0.3947,
+     "section": "high",
+     "on_beat": 58,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 306.95,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.3947,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        2.4,
+        "hold"
+       ],
+       [
+        0.138145,
+        2.4,
+        "inout"
+       ],
+       [
+        0.23681999999999997,
+        0.35,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s56",
+     "start": 23.0342,
+     "duration": 0.1974,
+     "section": "high",
+     "on_beat": 59,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 489.622,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1974,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s57",
+     "start": 23.2315,
+     "duration": 0.1741,
+     "section": "high",
+     "on_beat": 59,
+     "downbeat": false,
+     "source": "sintel_trailer-720p.mp4",
+     "source_in": 28.441,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1741,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s58",
+     "start": 23.4057,
+     "duration": 0.3948,
+     "section": "mid",
+     "on_beat": 60,
+     "downbeat": true,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 438.659,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ],
+      "flash": [
+       [
+        0,
+        0.85,
+        "out"
+       ],
+       [
+        0.13,
+        0.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s59",
+     "start": 23.8005,
+     "duration": 0.3947,
+     "section": "mid",
+     "on_beat": 61,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 577.16,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s60",
+     "start": 24.1952,
+     "duration": 0.3948,
+     "section": "mid",
+     "on_beat": 62,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 213.972,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s61",
+     "start": 24.59,
+     "duration": 0.3715,
+     "section": "mid",
+     "on_beat": 63,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 573.659,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.14,
+        "out"
+       ],
+       [
+        0.22,
+        1.0,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s62",
+     "start": 24.9615,
+     "duration": 0.3947,
+     "section": "high",
+     "on_beat": 64,
+     "downbeat": true,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 384.121,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.3947,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        2.4,
+        "hold"
+       ],
+       [
+        0.138145,
+        2.4,
+        "inout"
+       ],
+       [
+        0.23681999999999997,
+        0.35,
+        "hold"
+       ]
+      ],
+      "flash": [
+       [
+        0,
+        0.85,
+        "out"
+       ],
+       [
+        0.13,
+        0.0,
+        "hold"
+       ]
+      ],
+      "rgb_split": [
+       [
+        0,
+        10.0,
+        "out"
+       ],
+       [
+        0.18,
+        0.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s63",
+     "start": 25.3562,
+     "duration": 0.1974,
+     "section": "high",
+     "on_beat": 65,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 619.334,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1974,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s64",
+     "start": 25.5536,
+     "duration": 0.1975,
+     "section": "high",
+     "on_beat": 65,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 392.151,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1975,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s65",
+     "start": 25.751,
+     "duration": 0.3947,
+     "section": "high",
+     "on_beat": 66,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 298.115,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.3947,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        2.4,
+        "hold"
+       ],
+       [
+        0.138145,
+        2.4,
+        "inout"
+       ],
+       [
+        0.23681999999999997,
+        0.35,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s66",
+     "start": 26.1457,
+     "duration": 0.1974,
+     "section": "high",
+     "on_beat": 67,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 480.907,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1974,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s67",
+     "start": 26.3431,
+     "duration": 0.1741,
+     "section": "high",
+     "on_beat": 67,
+     "downbeat": false,
+     "source": "tears_of_steel_720p.mov",
+     "source_in": 508.964,
+     "keyframes": {
+      "scale": [
+       [
+        0,
+        1.24,
+        "out"
+       ],
+       [
+        0.16,
+        1.04,
+        "linear"
+       ],
+       [
+        0.1741,
+        1.1,
+        "hold"
+       ]
+      ],
+      "crop_x": [
+       [
+        0,
+        0.5,
+        "hold"
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        1.0,
+        "hold"
+       ]
+      ],
+      "fade": [
+       [
+        0,
+        0.0,
+        "hold"
+       ],
+       [
+        0,
+        0.0,
+        "linear"
+       ],
+       [
+        0.1741,
+        1.0,
+        "hold"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

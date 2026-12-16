@@ -1,0 +1,1306 @@
+[
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 0.0,
+  "end": 8.917,
+  "motion": 0.123,
+  "luma": 16.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 8.917,
+  "end": 13.458,
+  "motion": 13.272,
+  "luma": 143.3
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 13.458,
+  "end": 18.417,
+  "motion": 11.867,
+  "luma": 177.4
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 18.417,
+  "end": 25.0,
+  "motion": 3.251,
+  "luma": 129.9
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 25.0,
+  "end": 40.25,
+  "motion": 5.151,
+  "luma": 117.4
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 40.25,
+  "end": 42.083,
+  "motion": 9.857,
+  "luma": 77.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 42.083,
+  "end": 45.625,
+  "motion": 4.071,
+  "luma": 39.9
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 45.625,
+  "end": 47.083,
+  "motion": 13.574,
+  "luma": 68.4
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 47.083,
+  "end": 48.292,
+  "motion": 38.145,
+  "luma": 78.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 48.292,
+  "end": 49.792,
+  "motion": 20.618,
+  "luma": 74.5
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 49.792,
+  "end": 51.125,
+  "motion": 26.578,
+  "luma": 93.3
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 51.125,
+  "end": 53.667,
+  "motion": 12.007,
+  "luma": 130.5
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 53.667,
+  "end": 56.667,
+  "motion": 8.097,
+  "luma": 94.9
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 56.667,
+  "end": 64.458,
+  "motion": 10.699,
+  "luma": 112.9
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 64.458,
+  "end": 69.917,
+  "motion": 0.159,
+  "luma": 16.1
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 69.917,
+  "end": 74.083,
+  "motion": 3.438,
+  "luma": 91.4
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 74.083,
+  "end": 79.375,
+  "motion": 10.171,
+  "luma": 44.5
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 79.375,
+  "end": 82.125,
+  "motion": 9.107,
+  "luma": 87.3
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 82.125,
+  "end": 84.833,
+  "motion": 3.995,
+  "luma": 95.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 84.833,
+  "end": 92.417,
+  "motion": 9.895,
+  "luma": 57.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 92.417,
+  "end": 95.417,
+  "motion": 5.095,
+  "luma": 67.6
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 95.417,
+  "end": 98.208,
+  "motion": 3.96,
+  "luma": 77.1
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 98.208,
+  "end": 102.417,
+  "motion": 4.169,
+  "luma": 78.1
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 102.417,
+  "end": 116.708,
+  "motion": 6.172,
+  "luma": 74.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 116.708,
+  "end": 119.875,
+  "motion": 3.246,
+  "luma": 87.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 119.875,
+  "end": 134.917,
+  "motion": 9.22,
+  "luma": 77.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 134.917,
+  "end": 139.917,
+  "motion": 2.634,
+  "luma": 58.9
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 139.917,
+  "end": 143.292,
+  "motion": 5.082,
+  "luma": 96.8
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 143.292,
+  "end": 145.792,
+  "motion": 5.653,
+  "luma": 79.8
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 145.792,
+  "end": 152.875,
+  "motion": 4.719,
+  "luma": 52.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 152.875,
+  "end": 158.542,
+  "motion": 8.959,
+  "luma": 48.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 158.542,
+  "end": 172.292,
+  "motion": 17.796,
+  "luma": 65.6
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 172.292,
+  "end": 183.25,
+  "motion": 11.908,
+  "luma": 74.9
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 183.25,
+  "end": 189.5,
+  "motion": 7.752,
+  "luma": 64.3
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 189.5,
+  "end": 193.083,
+  "motion": 11.727,
+  "luma": 73.2
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 193.083,
+  "end": 198.5,
+  "motion": 10.642,
+  "luma": 80.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 198.5,
+  "end": 201.167,
+  "motion": 7.541,
+  "luma": 114.8
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 201.167,
+  "end": 206.667,
+  "motion": 14.495,
+  "luma": 82.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 206.667,
+  "end": 208.667,
+  "motion": 18.643,
+  "luma": 72.3
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 208.667,
+  "end": 209.625,
+  "motion": 26.315,
+  "luma": 76.3
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 209.625,
+  "end": 211.208,
+  "motion": 31.031,
+  "luma": 78.5
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 211.208,
+  "end": 212.458,
+  "motion": 15.487,
+  "luma": 60.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 212.458,
+  "end": 213.917,
+  "motion": 7.674,
+  "luma": 97.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 213.917,
+  "end": 215.542,
+  "motion": 15.571,
+  "luma": 87.3
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 215.542,
+  "end": 222.417,
+  "motion": 19.585,
+  "luma": 143.8
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 222.417,
+  "end": 225.083,
+  "motion": 15.695,
+  "luma": 119.2
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 225.083,
+  "end": 234.583,
+  "motion": 11.959,
+  "luma": 83.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 234.583,
+  "end": 238.667,
+  "motion": 9.429,
+  "luma": 115.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 238.667,
+  "end": 253.417,
+  "motion": 8.472,
+  "luma": 87.1
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 253.417,
+  "end": 257.917,
+  "motion": 8.608,
+  "luma": 127.1
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 257.917,
+  "end": 273.583,
+  "motion": 25.496,
+  "luma": 103.2
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 273.583,
+  "end": 278.875,
+  "motion": 41.445,
+  "luma": 116.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 278.875,
+  "end": 289.542,
+  "motion": 35.404,
+  "luma": 88.2
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 289.542,
+  "end": 295.125,
+  "motion": 18.734,
+  "luma": 76.6
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 295.125,
+  "end": 296.5,
+  "motion": 28.859,
+  "luma": 111.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 296.5,
+  "end": 297.5,
+  "motion": 6.806,
+  "luma": 122.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 297.5,
+  "end": 298.958,
+  "motion": 13.576,
+  "luma": 96.6
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 298.958,
+  "end": 300.875,
+  "motion": 20.568,
+  "luma": 97.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 300.875,
+  "end": 302.708,
+  "motion": 15.275,
+  "luma": 102.5
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 302.708,
+  "end": 307.708,
+  "motion": 15.814,
+  "luma": 112.2
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 308.5,
+  "end": 310.583,
+  "motion": 17.734,
+  "luma": 118.8
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 310.583,
+  "end": 312.375,
+  "motion": 14.363,
+  "luma": 99.2
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 312.375,
+  "end": 315.375,
+  "motion": 9.6,
+  "luma": 101.8
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 315.375,
+  "end": 319.958,
+  "motion": 5.914,
+  "luma": 109.4
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 319.958,
+  "end": 322.208,
+  "motion": 5.26,
+  "luma": 91.5
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 322.208,
+  "end": 324.083,
+  "motion": 8.911,
+  "luma": 98.1
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 324.083,
+  "end": 328.458,
+  "motion": 6.41,
+  "luma": 108.9
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 328.458,
+  "end": 330.292,
+  "motion": 1.705,
+  "luma": 139.5
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 330.292,
+  "end": 338.917,
+  "motion": 12.717,
+  "luma": 55.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 338.917,
+  "end": 341.208,
+  "motion": 5.868,
+  "luma": 116.6
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 341.208,
+  "end": 346.458,
+  "motion": 17.369,
+  "luma": 90.2
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 346.458,
+  "end": 348.417,
+  "motion": 7.892,
+  "luma": 103.8
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 348.417,
+  "end": 350.208,
+  "motion": 8.563,
+  "luma": 113.1
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 350.208,
+  "end": 352.708,
+  "motion": 5.66,
+  "luma": 95.1
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 352.708,
+  "end": 356.333,
+  "motion": 6.603,
+  "luma": 112.1
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 356.333,
+  "end": 362.125,
+  "motion": 9.009,
+  "luma": 100.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 362.125,
+  "end": 364.5,
+  "motion": 6.402,
+  "luma": 86.9
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 364.5,
+  "end": 367.667,
+  "motion": 5.555,
+  "luma": 89.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 367.667,
+  "end": 368.958,
+  "motion": 3.069,
+  "luma": 66.4
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 369.583,
+  "end": 371.625,
+  "motion": 10.467,
+  "luma": 112.4
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 371.625,
+  "end": 373.875,
+  "motion": 9.121,
+  "luma": 78.5
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 373.875,
+  "end": 376.0,
+  "motion": 5.807,
+  "luma": 122.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 376.0,
+  "end": 377.208,
+  "motion": 17.781,
+  "luma": 100.5
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 378.0,
+  "end": 380.0,
+  "motion": 21.667,
+  "luma": 113.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 380.0,
+  "end": 383.125,
+  "motion": 10.553,
+  "luma": 129.1
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 383.125,
+  "end": 385.417,
+  "motion": 14.209,
+  "luma": 75.4
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 385.417,
+  "end": 386.958,
+  "motion": 9.89,
+  "luma": 103.6
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 386.958,
+  "end": 388.958,
+  "motion": 16.539,
+  "luma": 84.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 388.958,
+  "end": 390.167,
+  "motion": 10.614,
+  "luma": 106.2
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 390.167,
+  "end": 392.5,
+  "motion": 13.902,
+  "luma": 73.8
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 392.5,
+  "end": 399.0,
+  "motion": 13.9,
+  "luma": 103.1
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 399.0,
+  "end": 400.417,
+  "motion": 4.049,
+  "luma": 105.6
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 400.417,
+  "end": 404.042,
+  "motion": 12.417,
+  "luma": 81.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 404.042,
+  "end": 409.083,
+  "motion": 8.34,
+  "luma": 105.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 409.083,
+  "end": 411.875,
+  "motion": 6.993,
+  "luma": 72.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 411.875,
+  "end": 415.0,
+  "motion": 10.213,
+  "luma": 79.3
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 415.0,
+  "end": 416.333,
+  "motion": 12.371,
+  "luma": 108.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 416.333,
+  "end": 418.792,
+  "motion": 17.745,
+  "luma": 115.5
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 418.792,
+  "end": 425.5,
+  "motion": 16.512,
+  "luma": 101.3
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 425.5,
+  "end": 427.792,
+  "motion": 7.011,
+  "luma": 62.9
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 427.792,
+  "end": 431.458,
+  "motion": 6.725,
+  "luma": 87.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 431.458,
+  "end": 434.167,
+  "motion": 16.23,
+  "luma": 86.3
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 434.167,
+  "end": 437.083,
+  "motion": 19.26,
+  "luma": 96.6
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 437.083,
+  "end": 438.583,
+  "motion": 23.195,
+  "luma": 89.8
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 438.583,
+  "end": 441.208,
+  "motion": 16.163,
+  "luma": 158.6
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 441.208,
+  "end": 444.875,
+  "motion": 19.848,
+  "luma": 91.6
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 444.875,
+  "end": 461.792,
+  "motion": 21.997,
+  "luma": 71.2
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 461.792,
+  "end": 464.833,
+  "motion": 5.966,
+  "luma": 97.9
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 464.833,
+  "end": 473.125,
+  "motion": 47.076,
+  "luma": 103.3
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 473.125,
+  "end": 478.958,
+  "motion": 19.518,
+  "luma": 100.8
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 478.958,
+  "end": 480.042,
+  "motion": 22.644,
+  "luma": 55.1
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 480.042,
+  "end": 482.125,
+  "motion": 31.674,
+  "luma": 55.3
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 482.125,
+  "end": 483.417,
+  "motion": 18.197,
+  "luma": 127.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 483.417,
+  "end": 485.5,
+  "motion": 46.731,
+  "luma": 96.8
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 485.5,
+  "end": 488.042,
+  "motion": 10.305,
+  "luma": 41.5
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 488.042,
+  "end": 489.417,
+  "motion": 24.447,
+  "luma": 142.1
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 489.417,
+  "end": 491.583,
+  "motion": 24.484,
+  "luma": 69.8
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 491.583,
+  "end": 493.333,
+  "motion": 42.114,
+  "luma": 105.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 494.125,
+  "end": 494.958,
+  "motion": 36.653,
+  "luma": 91.6
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 495.542,
+  "end": 497.75,
+  "motion": 43.165,
+  "luma": 98.2
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 497.75,
+  "end": 499.417,
+  "motion": 29.262,
+  "luma": 99.5
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 499.417,
+  "end": 500.75,
+  "motion": 35.362,
+  "luma": 94.8
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 501.375,
+  "end": 502.375,
+  "motion": 19.767,
+  "luma": 92.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 502.375,
+  "end": 503.708,
+  "motion": 29.286,
+  "luma": 106.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 503.708,
+  "end": 505.875,
+  "motion": 5.618,
+  "luma": 121.5
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 505.875,
+  "end": 509.958,
+  "motion": 13.343,
+  "luma": 83.8
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 509.958,
+  "end": 517.875,
+  "motion": 8.741,
+  "luma": 104.4
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 517.875,
+  "end": 521.0,
+  "motion": 11.899,
+  "luma": 116.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 521.0,
+  "end": 527.417,
+  "motion": 25.962,
+  "luma": 116.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 527.417,
+  "end": 531.208,
+  "motion": 9.133,
+  "luma": 43.6
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 531.208,
+  "end": 537.708,
+  "motion": 9.746,
+  "luma": 66.5
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 537.708,
+  "end": 539.208,
+  "motion": 12.907,
+  "luma": 108.4
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 539.208,
+  "end": 543.167,
+  "motion": 13.804,
+  "luma": 116.6
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 543.167,
+  "end": 552.833,
+  "motion": 7.738,
+  "luma": 65.2
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 552.833,
+  "end": 556.833,
+  "motion": 8.156,
+  "luma": 67.5
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 556.833,
+  "end": 564.292,
+  "motion": 9.731,
+  "luma": 88.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 564.292,
+  "end": 570.958,
+  "motion": 12.311,
+  "luma": 80.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 570.958,
+  "end": 572.167,
+  "motion": 35.739,
+  "luma": 64.1
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 572.792,
+  "end": 574.792,
+  "motion": 15.434,
+  "luma": 55.9
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 574.792,
+  "end": 588.0,
+  "motion": 15.039,
+  "luma": 75.8
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 588.0,
+  "end": 589.083,
+  "motion": 0.0,
+  "luma": 15.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 589.083,
+  "end": 594.5,
+  "motion": 9.57,
+  "luma": 54.6
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 594.5,
+  "end": 597.625,
+  "motion": 8.768,
+  "luma": 78.4
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 597.625,
+  "end": 601.542,
+  "motion": 23.753,
+  "luma": 57.0
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 601.542,
+  "end": 604.542,
+  "motion": 16.586,
+  "luma": 57.3
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 604.542,
+  "end": 610.958,
+  "motion": 11.885,
+  "luma": 41.3
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 610.958,
+  "end": 616.583,
+  "motion": 7.484,
+  "luma": 50.5
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 616.583,
+  "end": 620.792,
+  "motion": 16.938,
+  "luma": 54.1
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 620.792,
+  "end": 674.583,
+  "motion": 20.905,
+  "luma": 39.7
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 674.583,
+  "end": 709.5,
+  "motion": 22.459,
+  "luma": 39.6
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 709.5,
+  "end": 730.333,
+  "motion": 15.435,
+  "luma": 72.8
+ },
+ {
+  "source": "tears_of_steel_720p.mov",
+  "fps": 24.0,
+  "start": 730.333,
+  "end": 734.167,
+  "motion": 0.0,
+  "luma": 15.0
+ },
+ {
+  "source": "sintel_trailer-720p.mp4",
+  "fps": 24.0,
+  "start": 0.0,
+  "end": 13.917,
+  "motion": 5.364,
+  "luma": 44.4
+ },
+ {
+  "source": "sintel_trailer-720p.mp4",
+  "fps": 24.0,
+  "start": 13.917,
+  "end": 16.5,
+  "motion": 1.495,
+  "luma": 8.2
+ },
+ {
+  "source": "sintel_trailer-720p.mp4",
+  "fps": 24.0,
+  "start": 16.5,
+  "end": 17.5,
+  "motion": 28.245,
+  "luma": 79.6
+ },
+ {
+  "source": "sintel_trailer-720p.mp4",
+  "fps": 24.0,
+  "start": 17.5,
+  "end": 21.5,
+  "motion": 4.849,
+  "luma": 22.1
+ },
+ {
+  "source": "sintel_trailer-720p.mp4",
+  "fps": 24.0,
+  "start": 21.5,
+  "end": 23.792,
+  "motion": 12.207,
+  "luma": 25.5
+ },
+ {
+  "source": "sintel_trailer-720p.mp4",
+  "fps": 24.0,
+  "start": 23.792,
+  "end": 25.875,
+  "motion": 10.513,
+  "luma": 60.2
+ },
+ {
+  "source": "sintel_trailer-720p.mp4",
+  "fps": 24.0,
+  "start": 25.875,
+  "end": 27.417,
+  "motion": 30.424,
+  "luma": 116.8
+ },
+ {
+  "source": "sintel_trailer-720p.mp4",
+  "fps": 24.0,
+  "start": 28.0,
+  "end": 29.958,
+  "motion": 19.501,
+  "luma": 70.8
+ },
+ {
+  "source": "sintel_trailer-720p.mp4",
+  "fps": 24.0,
+  "start": 29.958,
+  "end": 32.125,
+  "motion": 36.78,
+  "luma": 83.6
+ },
+ {
+  "source": "sintel_trailer-720p.mp4",
+  "fps": 24.0,
+  "start": 32.125,
+  "end": 42.208,
+  "motion": 7.849,
+  "luma": 87.9
+ },
+ {
+  "source": "sintel_trailer-720p.mp4",
+  "fps": 24.0,
+  "start": 42.208,
+  "end": 52.208,
+  "motion": 0.509,
+  "luma": 3.4
+ }
+]
