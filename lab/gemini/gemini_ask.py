@@ -36,7 +36,13 @@ async def main():
         before = await pg.evaluate(ANSWER_JS)
         box = pg.locator('div.ql-editor[contenteditable="true"], rich-textarea div[contenteditable="true"]').first
         await box.wait_for(state="visible", timeout=30000)
-        await box.click()
+        for _ in range(2):
+            await pg.keyboard.press("Escape"); await asyncio.sleep(0.5)
+        try:
+            await box.click(timeout=5000)
+        except Exception:
+            await pg.keyboard.press("Escape"); await asyncio.sleep(1)
+            await box.click(force=True)
         await pg.keyboard.insert_text(prompt)
         await asyncio.sleep(1.5)
         sent = False
