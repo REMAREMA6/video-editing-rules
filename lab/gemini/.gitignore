@@ -1,0 +1,4 @@
+out/frames/
+out/*.jpg
+out/*.png
+out/run.log
