@@ -186,8 +186,8 @@
  },
  "audio": {
   "file": "../media/Volatile_Reaction.mp3",
-  "offset": 24.031,
+  "offset": 23.993,
   "tempo": 0.91941,
-  "note": "song 152.0 bpm stretched x0.9194 to 139.75; beat at 29.88s placed 0.1s after the 6.266s cut"
+  "note": "song 152 bpm stretched x0.91941 to 139.75; measured: beats sound ~+100 ms after the cut grid (picture leads)"
  }
 }

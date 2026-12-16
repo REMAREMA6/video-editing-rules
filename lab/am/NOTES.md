@@ -37,8 +37,8 @@ Not done: colorhot, layer shadows/borders, the PNG cut-out overlay (asset not av
 ## Substitutions in the first render
 
 - Footage: Blender open movies (Tears of Steel, Sintel trailer, CC-BY) in all 17 video and picture slots.
-- Song: Kevin MacLeod "Volatile Reaction" (CC-BY), 152 BPM slowed to 139.75. Its strongest drop is placed **0.1 s after** the first main-section cut, so the picture leads the beat.
+- Song: Kevin MacLeod "Volatile Reaction" (CC-BY), 152 BPM slowed to 139.75. Measured on the final render: beats sound +98 ms after the cut grid (+89 first half, +109 second), so the picture leads the beat. A comb-fit tempo estimate (154.95) was tested and rejected: it drifted -157 ms by the second half.
 - "Texture plasma" and "Overlay 8" are generated. The creator's "ROBO" tag text is replaced with "CR7".
 
-Render: Sanity project `gjyaqzhk` (Video Editing Rules), dataset `production`, file `cr7_template_cc_footage_v1.mp4`.
+Render: Sanity project `gjyaqzhk` (Video Editing Rules), dataset `production`, files `cr7_template_cc_footage_v1.mp4` (beat +59 ms) and `cr7_template_cc_footage_v2_beatlead.mp4` (beat +98 ms, current).
 Per-frame resolved values: `out/cr7_cc.mp4.resolved.jsonl` (one line per frame, every visible layer).
