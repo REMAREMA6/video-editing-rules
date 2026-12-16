@@ -1,0 +1,48 @@
+name: measure-edit
+# Measures finished edits (picture + sound) and commits the results.
+# Runs when a job file under lab/measure/jobs/ is pushed to edit-lab. Free on this public repo.
+on:
+  push:
+    branches: [edit-lab]
+    paths: ["lab/measure/jobs/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: measure-edit
+  cancel-in-progress: false
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: edit-lab
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/panns_data
+            ~/.cache/huggingface
+            ~/.cache/torch
+          key: measure-models-v1
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg wget > /dev/null
+      - name: Install Python packages
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q opencv-python-headless numpy librosa soundfile panns-inference faster-whisper demucs
+      - name: Measure
+        run: |
+          for f in lab/measure/jobs/*.json; do python lab/measure/run.py "$f"; done
+      - name: Commit results
+        run: |
+          git config user.name "measure-edit bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add lab/measure/results
+          git commit -m "measure-edit: results" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin edit-lab && git push -q origin HEAD:edit-lab && break; sleep 5; done
