@@ -1,5 +1,6 @@
 *.mp4
 *.wav
 *.jpg
-full.log
-sanity.json
+*.b64
+full*.log
+sanity*.json
