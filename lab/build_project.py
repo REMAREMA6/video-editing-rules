@@ -34,7 +34,9 @@ win = list(range(start_i, start_i + n + 1))
 t0 = float(beats[start_i])
 
 # usable shots: not too dark, not credits
-pool = [s for s in shots if s["luma"] > 35 and s["end"] - s["start"] >= 1.0]
+# credits: Tears of Steel from ~600 s, Sintel trailer title cards from ~44 s
+CREDITS = {"tears_of_steel_720p.mov": 595.0, "sintel_trailer-720p.mp4": 44.0}
+pool = [s for s in shots if s["luma"] > 35 and s["end"] - s["start"] >= 1.0 and s["end"] <= CREDITS[s["source"]]]
 calm = sorted(pool, key=lambda s: s["motion"])[: len(pool) // 2]
 busy = sorted(pool, key=lambda s: -s["motion"])[: len(pool) // 2]
 used = set()

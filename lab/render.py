@@ -13,7 +13,8 @@ LAB = Path(__file__).resolve().parent
 WORK = LAB / "work"; MEDIA = LAB / "media"
 P = json.loads((WORK / "project.json").read_text())
 W, H, FPS = P["canvas"]["width"], P["canvas"]["height"], P["canvas"]["fps"]
-SRC_W, SRC_H = 1280, 720
+# picture area of each source (width, height, x, y): crops away letterbox bars
+CONTENT = {"tears_of_steel_720p.mov": (1280, 534, 0, 0), "sintel_trailer-720p.mp4": (1280, 544, 0, 88)}
 DEFAULTS = {"scale": 1.0, "crop_x": 0.5, "speed": 1.0, "shake": 0.0, "flash": 0.0, "rgb_split": 0.0, "fade": 0.0}
 
 def ease(kind, u):
@@ -45,10 +46,11 @@ def source_times(seg, nframes):
     return out
 
 def load_range(src, t_a, t_b):
+    cw_, ch_, cx_, cy_ = CONTENT[src]
     cmd = ["ffmpeg", "-v", "error", "-ss", f"{t_a:.3f}", "-i", str(MEDIA / src), "-t", f"{t_b - t_a + 0.1:.3f}",
-           "-vf", f"scale={SRC_W}:{SRC_H}", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"]
+           "-vf", f"crop={cw_}:{ch_}:{cx_}:{cy_}", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"]
     raw = subprocess.run(cmd, capture_output=True, check=True).stdout
-    fr = np.frombuffer(raw, np.uint8).reshape(-1, SRC_H, SRC_W, 3)
+    fr = np.frombuffer(raw, np.uint8).reshape(-1, ch_, cw_, 3)
     fps = cv2.VideoCapture(str(MEDIA / src)).get(cv2.CAP_PROP_FPS)
     return fr, fps
 
@@ -74,6 +76,7 @@ for si, seg in enumerate(segs):
         r = {k: prop(seg, k, lt) for k in DEFAULTS}
         idx = min(len(frames) - 1, max(0, int(round((sts[i] - min(sts)) * sfps))))
         src = frames[idx]
+        SRC_H, SRC_W = src.shape[:2]
         # 9:16 window inside the 16:9 source, shrunk by the zoom factor
         ch = SRC_H / r["scale"]; cw = ch * W / H
         cx = r["crop_x"] * SRC_W; cx = min(max(cx, cw / 2), SRC_W - cw / 2)
