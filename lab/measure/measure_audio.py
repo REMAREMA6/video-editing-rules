@@ -56,6 +56,9 @@ WANT = ["Speech", "Male speech, man speaking", "Female speech, woman speaking", 
         "Television", "Radio", "Music", "Singing", "Rapping", "Drum", "Bass drum", "Snare drum", "Cymbal", "Synthesizer",
         "Heart sounds, heartbeat", "Gunshot, gunfire", "Air horn, truck horn", "Vehicle horn, car horn, honking", "Glitch"]
 try:
+    import torch
+    _load = torch.load   # PANNs checkpoint (official Zenodo release) predates the zip format; torch>=2.6 refuses it by default
+    torch.load = lambda *a, **k: _load(*a, **{**k, "weights_only": False})
     from panns_inference import SoundEventDetection, labels
     sed = SoundEventDetection(checkpoint_path=None, device="cpu")
     idx = {name: labels.index(name) for name in WANT if name in labels}
