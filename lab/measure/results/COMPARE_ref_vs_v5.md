@@ -38,20 +38,15 @@ ref: a run of 12 transitions starting at 10.4 s repeats at 20.233 s.
 | measure | ref | v5 |
 |---|---|---|
 | tempo_bpm | 99.4 | 129.2 |
-| sound events found | 0 | 0 |
-| speech segments | 2 | 1 |
+| sound events found | 15 | 15 |
+| speech segments | 1 | 1 |
 
-Non-music sounds in ref: {}
+Non-music sounds in ref: {'Speech': 4}
 
-Non-music sounds in v5: {}
+Non-music sounds in v5: {'Speech': 2}
 
 ### Speech in ref
-- 5.25–7.39 s: Someones they don't like me but
-- 30.43–30.67 s: I
-
-(errors: ['panns'])
+- 5.37–7.46 s: Someones, they don't like me, but...
 
 ### Speech in v5
-- 2.8–6.78 s: Maybe someone don't like me, but because maybe I'm too good.
-
-(errors: ['panns'])
+- 2.62–6.78 s: Maybe someone doesn't like me, but maybe I'm too good.
