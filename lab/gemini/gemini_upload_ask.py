@@ -27,7 +27,7 @@ async def main():
         await plus.click(timeout=10000)
         await asyncio.sleep(1.5)
         await pg.screenshot(path=out + ".menu.png")
-        items = pg.get_by_text(re.compile(r"upload files|upload file|^files$", re.I))
+        items = pg.get_by_text(re.compile(r"upload files|upload file|^files$", re.I)).locator("visible=true")  # only the item shown in the open menu
         n = await items.count()
         print("upload items:", n)
         async with pg.expect_file_chooser(timeout=15000) as fc:
