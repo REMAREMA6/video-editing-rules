@@ -1,5 +1,5 @@
 """Collect real sound effects from Mixkit (free licence) on GitHub Actions.
-  python collect.py index            -> writes sfx_index.json: every (title, id, url) found on the category pages
+  python collect.py index            -> writes sfx_list.json: every sound found on the category pages as id|title|duration
   python collect.py fetch ID:name .. -> downloads those previews, checks each (duration, loudness, speech via whisper tiny), writes sfx_report.json
 Every sound is checked before use (we transcribe everything we use).
 """
@@ -23,13 +23,16 @@ def index():
             print("skip", pg, e); continue
         if raw is None and URL.search(t):
             i = URL.search(t).start(); raw = t[max(0, i - 700):i + 300]
-        for m in URL.finditer(t):
-            i = m.start()
-            seg = t[max(0, i - 900):i + 200]
-            tm = re.findall(r'(?:title-value|data-title|aria-label|alt)="([^"]{4,80})"', seg)
-            out.setdefault(m.group(1), {"id": m.group(1), "url": m.group(0), "title": html.unescape(tm[-1]) if tm else "", "page": pg})
+        ms = list(URL.finditer(t))
+        for j, m in enumerate(ms):
+            end = ms[j + 1].start() if j + 1 < len(ms) else m.start() + 3000
+            seg = t[m.end():min(end, m.start() + 3500)]
+            texts = [html.unescape(x).strip() for x in re.findall(r">\s*([^<>]{3,90}?)\s*<", seg)]
+            texts = [x for x in texts if not re.fullmatch(r"[\d:]+", x) and "Download" not in x and "Free SFX" not in x]
+            dur = re.findall(r">\s*(\d+:\d\d)\s*<", seg)
+            out.setdefault(m.group(1), {"id": m.group(1), "url": m.group(0), "title": texts[0] if texts else "", "dur": dur[0] if dur else "", "page": pg})
         print(pg, len(out), flush=True)
-    json.dump(list(out.values()), open("sfx_index.json", "w"), indent=1)
+    json.dump([f"{v['id']}|{v['title']}|{v['dur']}" for v in out.values()], open("sfx_list.json", "w"), indent=0)
     open("sfx_raw_sample.txt", "w").write(raw or "no preview url found")
     print("found", len(out))
 
