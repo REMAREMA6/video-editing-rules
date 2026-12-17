@@ -1,0 +1,5 @@
+{
+ "videos": [{"name": "v8", "url": "https://github.com/REMAREMA6/video-editing-rules/releases/download/lab-media/v8_edit.mp4"}],
+ "compare": [["ref", "v8"]],
+ "note": "ref already measured; v8 = story-first edit, 15 slots, per-slot SFX, limiter + loudnorm"
+}
