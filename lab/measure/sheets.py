@@ -21,7 +21,7 @@ def frames(path):
     while True:
         ok, f = cap.read()
         if not ok: break
-        out.append(f)
+        out.append(cv2.resize(f, (320, 180), interpolation=cv2.INTER_AREA))  # small copies only, to save memory
     return fps, out
 
 def label(img, text):
@@ -43,7 +43,7 @@ for name in sys.argv[1:]:
     tiles = []
     for k in range(int(n / fps / 0.5) + 1):
         i = min(int(round(k * 0.5 * fps)), n - 1)
-        tiles.append(label(cv2.resize(fr[i], (320, 180)), f"{k*0.5:.1f}s"))
+        tiles.append(label(fr[i].copy(), f"{k*0.5:.1f}s"))
     cv2.imwrite(os.path.join(OUT, f"{name}_overview.jpg"), grid(tiles, 6), [cv2.IMWRITE_JPEG_QUALITY, 82])
     tr = json.load(open(os.path.join(HERE, "results", name + "_video.json")))["transitions"]
     pick = [t for t in tr if t["kind"] in ("zoom_blur", "zoom_move", "spin_blur") and t["frames"] >= 4][:6]
