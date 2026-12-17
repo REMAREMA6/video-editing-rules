@@ -1,0 +1,5 @@
+{
+ "videos": [{"name": "v9", "url": "https://github.com/REMAREMA6/video-editing-rules/releases/download/lab-media/v9_edit.mp4"}],
+ "compare": [["ref", "v9"]],
+ "note": "ref already measured; v9 = v8 picture, sound pass changed (sweeps lead the cut, heavy hits in 2nd half, closing hit)"
+}
