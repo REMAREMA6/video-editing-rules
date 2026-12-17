@@ -1,24 +1,25 @@
 name: xfer
 # Puts one release file from lab-media on a temporary branch (tmp-xfer) so the Codespace can fetch it with plain git.
-# Delete the branch when the Codespace has the file.
+# Runs when lab/xfer/job.txt is pushed to edit-lab; the file holds the asset name. Delete the branch when done.
 on:
-  workflow_dispatch:
-    inputs:
-      asset:
-        description: file name in the lab-media release
-        required: true
+  push:
+    branches: [edit-lab]
+    paths: ["lab/xfer/job.txt"]
 permissions:
   contents: write
 jobs:
   xfer:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: edit-lab
       - name: Download and push
         env:
-          ASSET: ${{ github.event.inputs.asset }}
           REPO: ${{ github.repository }}
         run: |
-          mkdir x && cd x
+          ASSET=$(head -1 lab/xfer/job.txt | tr -d '[:space:]')
+          mkdir ../x && cd ../x
           curl -sfL -o "$ASSET" "https://github.com/$REPO/releases/download/lab-media/$ASSET"
           ls -la
           git init -q && git checkout -q -b tmp-xfer
