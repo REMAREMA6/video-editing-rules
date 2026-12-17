@@ -1,0 +1,46 @@
+name: collect-sfx
+# Collects real sound effects (Mixkit, free licence) on Actions. mode=index lists what is on the site;
+# mode=fetch downloads the chosen ids, checks each one (length, loudness, speech with whisper tiny) and uploads them to the lab-media release.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "index or fetch"
+        default: "index"
+      items:
+        description: "fetch only: space separated id:name"
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: collect-sfx
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: edit-lab
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q faster-whisper numpy
+      - name: Run
+        working-directory: lab/sfx
+        run: python collect.py "${{ inputs.mode }}" ${{ inputs.items }}
+      - name: Commit results
+        run: |
+          mkdir -p lab/sfx/results
+          cp lab/sfx/sfx_*.json lab/sfx/sfx_raw_sample.txt lab/sfx/results/ 2>/dev/null || true
+          if [ -d lab/sfx/sfx_files ]; then tar cf sfx_v8.tar -C lab/sfx sfx_files && gh release upload lab-media sfx_v8.tar --clobber; fi
+          git config user.name "collect-sfx bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f lab/sfx/results
+          git commit -m "collect-sfx: ${{ inputs.mode }}" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin edit-lab && git push -q origin HEAD:edit-lab && break; sleep 5; done
