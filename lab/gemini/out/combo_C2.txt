@@ -1,0 +1,10 @@
+10.5 | Cristiano Ronaldo strikes the ball in front of the goal net | zoom in, fire overlay, glow, camera shake, colour split
+12.0 | Ronaldo celebrates with his arms raised | glow, text ("CR7"), zoom in, camera shake
+12.5 | Ronaldo executes an overhead kick on the pitch | speed up into the hit, light streaks, glow, colour split, camera shake
+15.8 | Ronaldo places his hand over his chest in celebration | glow, smoke/light overlay, zoom in, white flash
+16.2 | Ronaldo shouts on the pitch in his Portugal kit | white flash, glow, camera shake, fire overlay
+18.0 | Ronaldo spreads his arms wide on the field | zoom in, fire overlay, glow, camera shake, white flash
+20.5 | Ronaldo shoots toward the goal in front of the net | fire overlay, glow, camera shake, colour split
+22.5 | Ronaldo performs an overhead kick mid-air | speed up into the hit, light streaks, glow, colour split, camera shake
+23.5 | Ronaldo is airborne during an overhead kick | zoom in, light streaks, glow, radial ring effect, colour split
+25.0 | Ronaldo strikes the ball into the goal net | glow, light streaks, zoom in, camera shake, white flash
