@@ -418,6 +418,7 @@ c_in, c_end = CALL_WORD - 1.2, 9.7                    # the call from 1.2 s befo
 ca0 = call_t + c_in; ca1 = ca0 + (c_end - c_in)
 # real sound effects (Mixkit, free licence), one set per slot; each was checked on Actions (length, loudness, Whisper) before use
 SFXD = ROOT / "sfx_files"
+SFX_GAIN = 0.55                                       # the effects sit under the song; the mix is then limited and normalised so it cannot clip
 RUNS = []                                             # (slot, start t, end t) for each run of shots in the same slot
 for sg in segments:
     if RUNS and RUNS[-1][0] == sg["slot"]: RUNS[-1][2] = sg["t"] + sg["dur"]
@@ -459,7 +460,7 @@ parts = []
 for n_, (name, t, frm, ln, vol) in enumerate(SFX_USED):
     ii = 3 + SFX_FILES.index(name)
     parts.append(f"[{ii}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=start={frm:.3f}:end={frm + ln:.3f},asetpts=PTS-STARTPTS,"
-                 f"afade=t=in:d=0.02,afade=t=out:st={max(0.0, ln - 0.35):.3f}:d=0.35,volume={vol},adelay={int(t * 1000)}:all=1[x{n_}]")
+                 f"afade=t=in:d=0.02,afade=t=out:st={max(0.0, ln - 0.35):.3f}:d=0.35,volume={vol * SFX_GAIN:.3f},adelay={int(t * 1000)}:all=1[x{n_}]")
 labels = "".join(f"[x{n_}]" for n_ in range(len(SFX_USED)))
 fc = (f"[0:a]asetrate=48000*{SLOW},aresample=48000,atrim=start={AUDIO_START:.3f}:duration={TOTAL:.3f},asetpts=PTS-STARTPTS,"
       f"volume='if(between(t,{qa - 0.1:.2f},{qb + 1.5:.2f}),0.4,if(between(t,{ca0:.2f},{ca1:.2f}),0.3,1))':eval=frame[m];"
@@ -468,7 +469,7 @@ fc = (f"[0:a]asetrate=48000*{SLOW},aresample=48000,atrim=start={AUDIO_START:.3f}
       f"[2:a]aresample=48000,atrim=start={c_in:.3f}:end={c_end},asetpts=PTS-STARTPTS,afade=t=in:d=0.15,"
       f"afade=t=out:st={c_end - c_in - 0.5:.2f}:d=0.5,volume=2.2,adelay={int(ca0 * 1000)}:all=1[c];"
       + ";".join(parts) + (";" if parts else "") +
-      f"[m][q1][q2][c]{labels}amix=inputs={4 + len(SFX_USED)}:normalize=0:duration=first,alimiter=limit=0.95,afade=t=out:st={TOTAL - 0.7:.2f}:d=0.7[a]")
+      f"[m][q1][q2][c]{labels}amix=inputs={4 + len(SFX_USED)}:normalize=0:duration=first,alimiter=limit=0.9:level=disabled,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,afade=t=out:st={TOTAL - 0.7:.2f}:d=0.7[a]")
 cmd = ["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(SONG), "-i", QUO, "-i", str(CALL)]
 for n in SFX_FILES: cmd += ["-i", str(SFXD / (n + ".mp3"))]
 subprocess.run(cmd + ["-filter_complex", fc, "-map", "[a]", "-c:a", "pcm_s16le", str(HERE / "v8_audio.wav")], check=True)
