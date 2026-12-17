@@ -1,0 +1,178 @@
+[
+ {
+  "name": "amb_wind",
+  "id": "1177",
+  "seconds": 54.0,
+  "max_db": -0.3,
+  "mean_db": -13.6,
+  "speech": ""
+ },
+ {
+  "name": "riser_B",
+  "id": "790",
+  "seconds": 2.57,
+  "max_db": -6.3,
+  "mean_db": -24.7,
+  "speech": ""
+ },
+ {
+  "name": "whoosh_B",
+  "id": "1492",
+  "seconds": 1.33,
+  "max_db": -0.6,
+  "mean_db": -20.9,
+  "speech": ""
+ },
+ {
+  "name": "riser_C",
+  "id": "645",
+  "seconds": 9.34,
+  "max_db": -1.0,
+  "mean_db": -14.7,
+  "speech": "."
+ },
+ {
+  "name": "impact_E",
+  "id": "1143",
+  "seconds": 4.06,
+  "max_db": -0.4,
+  "mean_db": -19.9,
+  "speech": ""
+ },
+ {
+  "name": "zoom_E",
+  "id": "772",
+  "seconds": 1.22,
+  "max_db": -1.0,
+  "mean_db": -17.6,
+  "speech": "Yeah!"
+ },
+ {
+  "name": "bigimpact_E",
+  "id": "788",
+  "seconds": 7.93,
+  "max_db": -0.4,
+  "mean_db": -21.1,
+  "speech": "."
+ },
+ {
+  "name": "whip_F",
+  "id": "1509",
+  "seconds": 8.18,
+  "max_db": -0.3,
+  "mean_db": -21.3,
+  "speech": ""
+ },
+ {
+  "name": "fastwhoosh_F",
+  "id": "1490",
+  "seconds": 1.76,
+  "max_db": -1.3,
+  "mean_db": -25.9,
+  "speech": ""
+ },
+ {
+  "name": "electric_F",
+  "id": "2596",
+  "seconds": 3.11,
+  "max_db": -1.4,
+  "mean_db": -20.5,
+  "speech": "."
+ },
+ {
+  "name": "tunnel_G",
+  "id": "1486",
+  "seconds": 6.75,
+  "max_db": -1.0,
+  "mean_db": -16.6,
+  "speech": "."
+ },
+ {
+  "name": "bass_G",
+  "id": "2299",
+  "seconds": 1.1,
+  "max_db": -0.3,
+  "mean_db": -13.0,
+  "speech": ""
+ },
+ {
+  "name": "bassfx_G",
+  "id": "2303",
+  "seconds": 2.75,
+  "max_db": -1.6,
+  "mean_db": -17.1,
+  "speech": "Thank you."
+ },
+ {
+  "name": "crowd_win_H",
+  "id": "462",
+  "seconds": 10.06,
+  "max_db": -1.3,
+  "mean_db": -12.9,
+  "speech": "Aaaaahhhhhh"
+ },
+ {
+  "name": "stadium_H",
+  "id": "3022",
+  "seconds": 15.77,
+  "max_db": -0.1,
+  "mean_db": -18.9,
+  "speech": "Walking around, walking around, walking around, walking around"
+ },
+ {
+  "name": "chant_H",
+  "id": "438",
+  "seconds": 11.07,
+  "max_db": -0.1,
+  "mean_db": -15.5,
+  "speech": "Thank you, thank you, thank you, thank you."
+ },
+ {
+  "name": "bell_J",
+  "id": "619",
+  "seconds": 7.24,
+  "max_db": -0.3,
+  "mean_db": -16.2,
+  "speech": "."
+ },
+ {
+  "name": "logo_J",
+  "id": "2900",
+  "seconds": 8.97,
+  "max_db": -0.8,
+  "mean_db": -15.3,
+  "speech": ""
+ },
+ {
+  "name": "shock_E",
+  "id": "2599",
+  "seconds": 6.65,
+  "max_db": -1.6,
+  "mean_db": -19.3,
+  "speech": ""
+ },
+ {
+  "name": "bass_trans",
+  "id": "2296",
+  "seconds": 6.57,
+  "max_db": -0.8,
+  "mean_db": -14.9,
+  "speech": ""
+ },
+ {
+  "name": "kick",
+  "id": "2108",
+  "seconds": 0.93,
+  "max_db": -0.1,
+  "mean_db": -22.9,
+  "speech": ""
+ },
+ {
+  "name": "rumble_I",
+  "id": "2297",
+  "seconds": 7.0,
+  "max_db": -0.3,
+  "mean_db": -11.7,
+  "speech": ""
+ }
+]
