@@ -1,0 +1,5 @@
+{
+ "videos": [{"name": "v6", "url": "https://github.com/REMAREMA6/video-editing-rules/releases/download/lab-media/cr7_v6_commentator_720p.mp4"}],
+ "compare": [["ref", "v6"]],
+ "note": "ref already measured; v6 = v5 picture + real commentator call"
+}
