@@ -31,7 +31,8 @@ def index():
             texts = [x for x in texts if not re.fullmatch(r"[\d:]+", x) and "Download" not in x and "Free SFX" not in x]
             dur = re.findall(r">\s*(\d+:\d\d)\s*<", seg)
             hrefs = [h for h in re.findall(r'href="(/free-sound-effects/[^"?#]+)"', seg) if re.search(r"\d/?$", h)]
-            title = hrefs[0].strip("/").split("/")[-1] if hrefs else (texts[0] if texts else "")
+            h2 = re.search(r'item-grid-card__title">\s*([^<]+?)\s*<', seg)
+            title = html.unescape(h2.group(1)) if h2 else ""
             out.setdefault(m.group(1), {"id": m.group(1), "url": m.group(0), "title": title, "dur": dur[0] if dur else "", "page": pg})
             if j == 1 and not pathlib.Path("sfx_card_sample.json").exists(): json.dump(seg[:3000], open("sfx_card_sample.json", "w"))
         print(pg, len(out), flush=True)
