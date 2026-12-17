@@ -1,0 +1,46 @@
+name: render-v8
+# Renders v8 on GitHub Actions from the media kept in the lab-media release, then uploads the
+# video back to that release. Runs by hand, or when lab/v4/v8_edit.py changes.
+on:
+  push:
+    branches: [edit-lab]
+    paths: ["lab/v4/v8_edit.py", ".github/workflows/render-v8.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: render-v8
+  cancel-in-progress: true
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: edit-lab
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q opencv-python-headless numpy pillow
+      - name: Get media from the release
+        run: |
+          gh release download lab-media -p edit_media_v4.tar -p overlays_v1.tar -p sfx_v8.tar -D /tmp/m
+          for t in /tmp/m/*.tar; do tar xf "$t" -C lab; done
+          ls -R lab/media | head -30
+          ls lab/sfx_files | head -40
+      - name: Render
+        run: python lab/v4/v8_edit.py
+      - name: Upload the video
+        run: |
+          gh release upload lab-media lab/v4/v8_edit.mp4 --clobber
+          git config user.name "render-v8 bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f lab/v4/v8_plan.json
+          git commit -m "render-v8: v8 plan" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin edit-lab && git push -q origin HEAD:edit-lab && break; sleep 5; done
