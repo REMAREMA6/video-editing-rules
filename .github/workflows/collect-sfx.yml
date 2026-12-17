@@ -2,6 +2,9 @@ name: collect-sfx
 # Collects real sound effects (Mixkit, free licence) on Actions. mode=index lists what is on the site;
 # mode=fetch downloads the chosen ids, checks each one (length, loudness, speech with whisper tiny) and uploads them to the lab-media release.
 on:
+  push:
+    branches: [edit-lab]
+    paths: [".github/workflows/collect-sfx.yml"]
   workflow_dispatch:
     inputs:
       mode:
@@ -20,6 +23,8 @@ jobs:
     timeout-minutes: 30
     env:
       GH_TOKEN: ${{ github.token }}
+      MODE: ${{ inputs.mode || 'index' }}
+      ITEMS: ${{ inputs.items }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,7 +38,7 @@ jobs:
           pip install -q faster-whisper numpy
       - name: Run
         working-directory: lab/sfx
-        run: python collect.py "${{ inputs.mode }}" ${{ inputs.items }}
+        run: python collect.py "$MODE" $ITEMS
       - name: Commit results
         run: |
           mkdir -p lab/sfx/results
@@ -42,5 +47,5 @@ jobs:
           git config user.name "collect-sfx bot"
           git config user.email "actions@users.noreply.github.com"
           git add -f lab/sfx/results
-          git commit -m "collect-sfx: ${{ inputs.mode }}" || exit 0
+          git commit -m "collect-sfx: $MODE" || exit 0
           for i in 1 2 3; do git pull --rebase -q origin edit-lab && git push -q origin HEAD:edit-lab && break; sleep 5; done
