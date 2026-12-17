@@ -1,0 +1,28 @@
+name: frame-sheets
+# Builds frame sheets (overview + transitions) for edits, to check by eye. Commits to lab/measure/results/sheets/.
+on:
+  push:
+    branches: [edit-lab]
+    paths: ["lab/measure/sheets.py", ".github/workflows/sheets.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sheets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: edit-lab
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q opencv-python-headless numpy
+      - run: python lab/measure/sheets.py ref v6
+      - run: |
+          git config user.name "frame-sheets bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add lab/measure/results/sheets
+          git commit -m "frame-sheets: ref and v6" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin edit-lab && git push -q origin HEAD:edit-lab && break; sleep 5; done
