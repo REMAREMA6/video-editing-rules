@@ -1,0 +1,29 @@
+0.0-1.25 | dark vignette, subtle film grain/glow, and Spanish vocal ("La vida es un carrusel") with soft music intro | to set a mood and open the edit | Ronaldo walking out on the pitch holding a ball
+1.25-3.0 | zoom/flash transition, distressed title text ("LUKHA PRESENTS"), match date stamp ("4/2/07"), and rising music/synth | to introduce the edit/creator and build energy | Ronaldo holding the ball before kickoff
+3.0-5.0 | rapid multi-clip cut/overlay, chromatic shift, glowing/speed lines, and music swell | to build energy before the drop/story section | Ronaldo match and trophy celebration clips
+5.0-9.5 | dark/monochrome vignette framing, animated/highlighted subtitles ("Someone's don't like me, but... because I'm maybe I'm too good?"), and interview voiceover over music | to tell the story and set attitude | Ronaldo speaking during an interview
+9.5-11.75 | zoom/impact cut, fiery/glowing outline and blur, and heavy beat drop/bass hit | to highlight the action and mark the drop | Ronaldo walkout and striking/scoring a goal
+11.75-13.5 | whip/zoom transition, glowing neon/electric outlines and motion blur, and bass/synth rhythm | to highlight an acrobatic action | Ronaldo executing a bicycle kick in blue kit
+13.5-15.25 | radial/ripple/tunnel warp transition, blue glow and flash, and beat/bass punch | to highlight a goal/key play | Ronaldo shooting/scoring in blue Real Madrid kit
+15.25-17.25 | flash/zoom cut, blue/orange aura and smoke/glow, and music groove | to highlight celebration and set swagger/mood | Ronaldo chest-thump celebration and Portugal jersey celebration
+17.25-19.5 | flash/blur cut, golden/fire glow and monochrome contrast, and beat/energy tapering | to highlight triumph then contrast/wind down the sequence | Ronaldo arms-out celebration and bent-over Man Utd shot
+19.5-21.75 | zoom/impact cut, fiery/glowing outline and blur, and heavy beat drop/bass hit | to highlight the action and reinforce the drop | Ronaldo walkout and goal/free-kick clip
+21.75-23.5 | whip/zoom transition, glowing neon/electric outlines and motion blur, and bass/synth rhythm | to highlight an acrobatic action | Ronaldo bicycle kick in blue kit
+23.5-25.25 | radial/ripple/tunnel warp transition, blue glow and flash, and beat/bass punch | to highlight a goal/key play | Ronaldo in blue Real Madrid kit
+25.25-27.25 | flash/zoom cut, blue/orange aura and smoke/glow, and music groove | to highlight celebration and mood | Ronaldo celebrations in blue and red/orange kits
+27.25-29.5 | flash/blur cut, golden/fire glow and monochrome contrast, and beat/energy tapering | to highlight triumph and wrap the highlight cycle | Ronaldo arms-out celebration and bent-over Man Utd shot
+29.5-32.666 | circular/iris reveal, "THANKS FOR WATCHING" text and fade to black, and music/sound fading out (specific sound effect unsure) | to close the video/outro | Anime character frame and outro text
+
+Repeated Combinations
+
+The five highlight/sequence combinations from the middle section are each used 2 times (once in 9.5–19.5 seconds and repeated in 19.5–29.5 seconds):
+
+Zoom/impact cut + fiery/glowing outline & blur + heavy beat drop/bass hit (9.5-11.75 and 19.5-21.75) — 2 times
+
+Whip/zoom transition + glowing neon/electric outlines & motion blur + bass/synth rhythm (11.75-13.5 and 21.75-23.5) — 2 times
+
+Radial/ripple/tunnel warp transition + blue glow & flash + beat/bass punch (13.5-15.25 and 23.5-25.25) — 2 times
+
+Flash/zoom cut + blue/orange aura & smoke/glow + music groove (15.25-17.25 and 25.25-27.25) — 2 times
+
+Flash/blur cut + golden/fire glow & monochrome contrast + beat/energy tapering (17.25-19.5 and 27.25-29.5) — 2 times
