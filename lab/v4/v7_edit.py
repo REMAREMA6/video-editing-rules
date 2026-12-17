@@ -46,7 +46,7 @@ PLAN = [
     (F42, 8.8, 11.8, [10.0], 2, None, "intro", "cold"),
     (QUO, 10.95, 13.75, None, 5, None, "quote", "plain"),   # "maybe some ones, they don't like me, but"
     (QUO, 14.55, 16.9, None, 3, None, "quote", "plain"),    # "maybe I'm too good"
-    (F42, 27.8, 33.8, [31.4, 32.4], 4, [1, 3], "goal", "fire"),
+    (F42, 27.8, 33.8, [31.4, 32.4], 4, [1, 3], "goal", "cold"),   # fire comes from the real fire burst overlay
     (F42, 16.6, 22.8, [19.9], 2, [1], "big", "cold"),
     (F42, 34.8, 38.7, [35.5], 2, [1], "big", "cold"),
     (MBF, 24.5, 32.0, [27.1], 2, [1], "big", "fire"),
@@ -130,18 +130,18 @@ def load_overlay(name, w=480, h=270):
 
 # --- looks -------------------------------------------------------------------------------------
 x = np.arange(256) / 255
-curve = np.clip((x - 0.5) * 1.35 + 0.5, 0, 1) ** 1.5           # contrast, then darker mids (crushed blacks)
+curve = np.clip((x - 0.5) * 1.3 + 0.5, 0, 1) ** 1.2            # contrast, then darker mids (crushed blacks)
 LUT = (curve * 255).astype(np.uint8)
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
 r2 = ((xx / W - .5) ** 2) * 1.7 + ((yy / H - .5) ** 2) * 2.4
-VIG = (1 - 1.05 * r2).clip(0.22, 1)[..., None]                    # strong vignette (ref corner/centre ~0.38)
+VIG = (1 - 0.72 * r2).clip(0.36, 1)[..., None]                    # strong vignette (ref corner/centre ~0.38)
 BAR = int(H * 0.115)                                              # black bars in the drop (2.35:1-ish)
 GLOWC = {"cold": np.array([1.35, 1.1, 0.85], np.float32), "fire": np.array([0.6, 0.9, 1.4], np.float32),
          "plain": np.array([1.1, 1.0, 0.95], np.float32)}
 
 MONO = {"cold": np.array([1.1, 0.85, 0.62], np.float32),   # BGR colour of the monotone each look is built on
         "fire": np.array([0.5, 0.75, 1.12], np.float32),
-        "plain": np.array([0.8, 0.7, 0.66], np.float32)}
+        "plain": np.array([0.72, 0.62, 0.58], np.float32)}
 
 def grade(img, look, sat):
     """contrast curve, then a monotone made from each pixel's brightness (cold blue / fire orange),
@@ -258,11 +258,11 @@ for si, (p, seg) in enumerate(zip(PLAN, segments)):
         # transition around the nearest cut
         ci = int(np.argmin(abs(CUT_FR - fr))); d = fr - CUT_FR[ci]
         tw, tkind, tdir = 0.0, CUTS[ci][1], CUTS[ci][2]
-        if -TR_HALF <= d < TR_HALF: tw = 1 - (abs(d + 0.5) - 0.5) / TR_HALF
+        if -TR_HALF <= d < TR_HALF: tw = min(1.0, 1.7 * (1 - (abs(d + 0.5) - 0.5) / TR_HALF))   # strong over the whole window
         ang = 0.0
         if tw > 0:
             z += 0.22 * tw * (1 if d < 0 else 0.6)          # punch in to the cut, settle after it
-            ang = tdir * 12 * tw * (1 if tkind.startswith("spin") else 0.45)
+            ang = tdir * 16 * tw * (1 if tkind.startswith("spin") else 0.7)
         sx = sy = 0.0
         if in_drop:
             kb = int(np.searchsorted(bt, t + LEAD, side="right") - 1)
@@ -272,11 +272,11 @@ for si, (p, seg) in enumerate(zip(PLAN, segments)):
             sx, sy = amp * math.cos(a2 + since * 40) * W / 1920, amp * math.sin(a2 + since * 33) * W / 1920
         Mx = cv2.getRotationMatrix2D((W / 2, H / 2), ang, z); Mx[0, 2] += sx; Mx[1, 2] += sy
         img = cv2.warpAffine(src, Mx, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
-        sat = 0.42 if role == "quote" else (0.65 if look == "fire" else (0.32 if role in ("intro", "outro") else 0.4))
+        sat = 0.45 if role == "quote" else (0.68 if look == "fire" else (0.42 if role in ("intro", "outro") else 0.5))
         f = grade(img, look, sat)
         f = glow(f, look, 0.5 if role == "quote" else (1.9 if role in ("big", "goal", "peak") else 1.3))
         if tw > 0:
-            f = f * (1 - tw) + motion_blur(f, "spin" if tkind.startswith("spin") else "zoom", 1.6 * tw) * tw
+            f = f * (1 - tw) + motion_blur(f, "spin" if tkind.startswith("spin") else "zoom", 2.2 * tw) * tw
             f = chroma(f, 3 * tw)
         # real overlays, screen blend
         if in_drop:
@@ -299,6 +299,7 @@ for si, (p, seg) in enumerate(zip(PLAN, segments)):
                 for dd in (0.16, 0.32):
                     if 0 <= dt_ - dd < 2 / FPS: flash = max(flash, 0.85)
         if tw > 0 and tkind.endswith("white") and abs(d + 0.5) < 2: flash = max(flash, 0.9 * (1 - abs(d + 0.5) / 2))
+        elif tw > 0 and not tkind.endswith("black") and abs(d + 0.5) < 1: flash = max(flash, 0.55)   # a short flash on every cut
         if "--noflash" in sys.argv: flash = 0.0
         if flash > 0: f = f * (1 - flash) + 255 * flash
         if tw > 0 and tkind.endswith("black") and abs(d + 0.5) < 2.5: f = f * (0.08 + 0.92 * abs(d + 0.5) / 2.5)
@@ -315,7 +316,7 @@ for si, (p, seg) in enumerate(zip(PLAN, segments)):
             if ca > 0:
                 a, sh = text_layer("CR7", 200, 0.5)
                 f = f * (1 - sh * 0.6 * ca); f = f * (1 - a * ca) + 255 * a * ca
-        if t >= drop_t - 1e-6:
+        if drop_t - 1e-6 <= t < float(bt[48]):    # black bars for the first part of the drop (~half the frames, like the ref)
             f[:BAR] = 0; f[H - BAR:] = 0
         if t < 0.4: f = f * (t / 0.4)
         out = np.clip(f, 0, 255).astype(np.uint8)
