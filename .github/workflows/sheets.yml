@@ -3,8 +3,12 @@ name: frame-sheets
 on:
   push:
     branches: [edit-lab]
-    paths: ["lab/measure/sheets.py", ".github/workflows/sheets.yml"]
+    paths: ["lab/measure/sheets.py"]
   workflow_dispatch:
+    inputs:
+      names:
+        description: "videos to sheet (names from lab/measure/jobs)"
+        default: "ref v7"
 permissions:
   contents: write
 jobs:
@@ -19,10 +23,10 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -q opencv-python-headless numpy
-      - run: python lab/measure/sheets.py ref v6
+      - run: python lab/measure/sheets.py ${{ github.event.inputs.names || 'ref v7' }}
       - run: |
           git config user.name "frame-sheets bot"
           git config user.email "actions@users.noreply.github.com"
           git add lab/measure/results/sheets
-          git commit -m "frame-sheets: ref and v6" || exit 0
+          git commit -m "frame-sheets: ${{ github.event.inputs.names || 'ref v7' }}" || exit 0
           for i in 1 2 3; do git pull --rebase -q origin edit-lab && git push -q origin HEAD:edit-lab && break; sleep 5; done
