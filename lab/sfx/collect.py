@@ -1,5 +1,5 @@
 """Collect real sound effects from Mixkit (free licence) on GitHub Actions.
-  python collect.py index            -> writes sfx_list.json: every sound found on the category pages as id|title|duration
+  python collect.py index            -> writes sfx_list.json: every sound as id|title|duration found on the category pages
   python collect.py fetch ID:name .. -> downloads those previews, checks each (duration, loudness, speech via whisper tiny), writes sfx_report.json
 Every sound is checked before use (we transcribe everything we use).
 """
@@ -30,7 +30,10 @@ def index():
             texts = [html.unescape(x).strip() for x in re.findall(r">\s*([^<>]{3,90}?)\s*<", seg)]
             texts = [x for x in texts if not re.fullmatch(r"[\d:]+", x) and "Download" not in x and "Free SFX" not in x]
             dur = re.findall(r">\s*(\d+:\d\d)\s*<", seg)
-            out.setdefault(m.group(1), {"id": m.group(1), "url": m.group(0), "title": texts[0] if texts else "", "dur": dur[0] if dur else "", "page": pg})
+            hrefs = [h for h in re.findall(r'href="(/free-sound-effects/[^"?#]+)"', seg) if re.search(r"\d/?$", h)]
+            title = hrefs[0].strip("/").split("/")[-1] if hrefs else (texts[0] if texts else "")
+            out.setdefault(m.group(1), {"id": m.group(1), "url": m.group(0), "title": title, "dur": dur[0] if dur else "", "page": pg})
+            if j == 1 and not pathlib.Path("sfx_card_sample.json").exists(): json.dump(seg[:3000], open("sfx_card_sample.json", "w"))
         print(pg, len(out), flush=True)
     json.dump([f"{v['id']}|{v['title']}|{v['dur']}" for v in out.values()], open("sfx_list.json", "w"), indent=0)
     open("sfx_raw_sample.txt", "w").write(raw or "no preview url found")
