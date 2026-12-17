@@ -36,5 +36,5 @@ What v8 still needs on sound: a proper study of the reference's sound and of our
 
 ## Status
 
-- The mental model files are being copied into `mental-model/`. So far `index.md` and `README.md`. Still to copy: priorities, tradeoffs, technique-choice, validation-thinking and the two build records.
+- Mental model: all 8 files are copied into `mental-model/` (README, index, priorities, tradeoffs, technique-choice, validation-thinking, implementation-report, build-artifacts/source-map). Each one was checked by hash against the source in the private agent repo (`payload/mental-model/`) and they match exactly.
 - Sound study: not started yet.
