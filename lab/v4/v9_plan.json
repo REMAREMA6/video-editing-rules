@@ -1,0 +1,609 @@
+{
+ "format": "lab-v8-edit/0.2",
+ "song_speed": 0.76,
+ "hits_on_timeline_s": [
+  10.733,
+  11.955,
+  13.758,
+  15.591,
+  17.424,
+  19.226,
+  21.151,
+  25.612,
+  27.445,
+  29.278
+ ],
+ "call_word_on_timeline_s": 13.758,
+ "reference": "YouTube P1Gh6u0MUzo",
+ "drop_beat_index": 95,
+ "first_beat_index": 79,
+ "slots": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I",
+  "E",
+  "F",
+  "F",
+  "F",
+  "G",
+  "H",
+  "I",
+  "J"
+ ],
+ "audio_start_s": 48.264,
+ "lead_s": 0.1,
+ "fps": 30,
+ "size": [
+  1280,
+  720
+ ],
+ "transition_frames_each_side": 7,
+ "slot_transitions": {
+  "B": "zoom_white",
+  "C": "chroma",
+  "D": "dip",
+  "E": "impact",
+  "F": "whip",
+  "G": "tunnel",
+  "H": "flashzoom",
+  "I": "flashblur",
+  "J": "dip"
+ },
+ "sfx": [
+  [
+   "amb_wind",
+   0.0,
+   0.0,
+   10.021052631578947,
+   0.3
+  ],
+  [
+   "riser_B",
+   0.0,
+   1.178,
+   1.222,
+   0.55
+  ],
+  [
+   "whoosh_B",
+   0.32199999999999995,
+   0.0,
+   1.3,
+   0.8
+  ],
+  [
+   "whoosh_B",
+   2.1550000000000002,
+   0.0,
+   1.3,
+   0.5
+  ],
+  [
+   "riser_C",
+   1.8579999999999997,
+   6.300000000000001,
+   3.0,
+   0.5
+  ],
+  [
+   "impact_E",
+   9.971,
+   0.0,
+   3.2,
+   0.95
+  ],
+  [
+   "bass_trans",
+   10.021,
+   0.0,
+   2.0,
+   0.55
+  ],
+  [
+   "fastwhoosh_F",
+   11.336,
+   0.0,
+   1.7,
+   0.85
+  ],
+  [
+   "electric_F",
+   12.436,
+   0.0,
+   1.4,
+   0.35
+  ],
+  [
+   "tunnel_G",
+   13.429,
+   0.0,
+   2.4,
+   0.7
+  ],
+  [
+   "bass_G",
+   14.879,
+   0.0,
+   1.1,
+   0.85
+  ],
+  [
+   "crowd_win_H",
+   16.513,
+   0.0,
+   3.6,
+   0.8
+  ],
+  [
+   "bass_G",
+   16.713,
+   0.0,
+   1.1,
+   0.8
+  ],
+  [
+   "rumble_I",
+   18.546,
+   0.0,
+   2.303000000000001,
+   0.45
+  ],
+  [
+   "bass_trans",
+   18.546,
+   0.0,
+   1.6,
+   0.6
+  ],
+  [
+   "shock_E",
+   20.299,
+   0.0,
+   3.2,
+   0.8
+  ],
+  [
+   "bass_trans",
+   20.349,
+   0.0,
+   2.0,
+   0.55
+  ],
+  [
+   "fastwhoosh_F",
+   21.967,
+   0.0,
+   1.7,
+   0.85
+  ],
+  [
+   "electric_F",
+   23.067,
+   0.0,
+   1.4,
+   0.35
+  ],
+  [
+   "tunnel_G",
+   23.482,
+   0.0,
+   2.4,
+   0.7
+  ],
+  [
+   "bass_G",
+   24.932,
+   0.0,
+   1.1,
+   0.85
+  ],
+  [
+   "chant_H",
+   26.534000000000002,
+   0.0,
+   3.6,
+   0.8
+  ],
+  [
+   "bass_G",
+   26.734,
+   0.0,
+   1.1,
+   0.8
+  ],
+  [
+   "rumble_I",
+   28.537,
+   0.0,
+   2.3329999999999984,
+   0.45
+  ],
+  [
+   "bass_trans",
+   28.537,
+   0.0,
+   1.6,
+   0.6
+  ],
+  [
+   "bell_J",
+   31.17,
+   0.0,
+   5.0,
+   0.7
+  ],
+  [
+   "impact_E",
+   31.79473684210526,
+   0.0,
+   1.5,
+   0.75
+  ]
+ ],
+ "segments": [
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    22.8,
+    27.8
+   ],
+   "hits_src": [
+    25.0
+   ],
+   "beat": 0,
+   "beats": 2,
+   "hit_beats": [],
+   "role": "intro",
+   "look": "cold",
+   "t": 0.0,
+   "dur": 1.222,
+   "slot": "A"
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    0.3,
+    3.8
+   ],
+   "hits_src": [
+    2.0
+   ],
+   "beat": 2,
+   "beats": 3,
+   "hit_beats": [],
+   "role": "intro",
+   "look": "cold",
+   "t": 1.222,
+   "dur": 1.833,
+   "slot": "B"
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    8.8,
+    11.8
+   ],
+   "hits_src": [
+    10.0
+   ],
+   "beat": 5,
+   "beats": 3,
+   "hit_beats": [],
+   "role": "intro",
+   "look": "cold",
+   "t": 3.055,
+   "dur": 1.803,
+   "slot": "C"
+  },
+  {
+   "src": "src_AEKqqaRb1CI",
+   "clip": [
+    10.95,
+    13.75
+   ],
+   "hits_src": null,
+   "beat": 8,
+   "beats": 5,
+   "hit_beats": [],
+   "role": "quote",
+   "look": "plain",
+   "t": 4.858,
+   "dur": 3.178,
+   "slot": "D"
+  },
+  {
+   "src": "src_AEKqqaRb1CI",
+   "clip": [
+    14.55,
+    16.9
+   ],
+   "hits_src": null,
+   "beat": 13,
+   "beats": 3,
+   "hit_beats": [],
+   "role": "quote",
+   "look": "plain",
+   "t": 8.036,
+   "dur": 1.986,
+   "slot": "D"
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    27.8,
+    33.8
+   ],
+   "hits_src": [
+    31.4,
+    32.4
+   ],
+   "beat": 16,
+   "beats": 4,
+   "hit_beats": [
+    17,
+    19
+   ],
+   "role": "goal",
+   "look": "cold",
+   "t": 10.021,
+   "dur": 2.414,
+   "slot": "E"
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    60.75,
+    62.75
+   ],
+   "hits_src": [
+    62.07
+   ],
+   "beat": 20,
+   "beats": 4,
+   "hit_beats": [
+    22
+   ],
+   "role": "peak",
+   "look": "cold",
+   "t": 12.436,
+   "dur": 2.443,
+   "slot": "F"
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    55.8,
+    60.5
+   ],
+   "hits_src": [
+    57.0
+   ],
+   "beat": 24,
+   "beats": 3,
+   "hit_beats": [
+    25
+   ],
+   "role": "big",
+   "look": "cold",
+   "t": 14.879,
+   "dur": 1.834,
+   "slot": "G"
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    16.6,
+    22.8
+   ],
+   "hits_src": [
+    19.9
+   ],
+   "beat": 27,
+   "beats": 3,
+   "hit_beats": [
+    28
+   ],
+   "role": "big",
+   "look": "cold",
+   "t": 16.713,
+   "dur": 1.833,
+   "slot": "H"
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    62.8,
+    65.8
+   ],
+   "hits_src": [
+    64.0
+   ],
+   "beat": 30,
+   "beats": 3,
+   "hit_beats": [
+    31
+   ],
+   "role": "react",
+   "look": "gold",
+   "t": 18.546,
+   "dur": 1.803,
+   "slot": "I"
+  },
+  {
+   "src": "src_mbfxxhPYHAE",
+   "clip": [
+    24.5,
+    32.0
+   ],
+   "hits_src": [
+    27.1
+   ],
+   "beat": 33,
+   "beats": 4,
+   "hit_beats": [
+    34
+   ],
+   "role": "big",
+   "look": "fire",
+   "t": 20.349,
+   "dur": 2.718,
+   "slot": "E"
+  },
+  {
+   "src": "src_mbfxxhPYHAE",
+   "clip": [
+    35.6,
+    37.5
+   ],
+   "hits_src": [
+    36.0
+   ],
+   "beat": 37,
+   "beats": 1,
+   "hit_beats": [],
+   "role": "mid",
+   "look": "cold",
+   "t": 23.067,
+   "dur": 0.612,
+   "slot": "F"
+  },
+  {
+   "src": "src_mbfxxhPYHAE",
+   "clip": [
+    43.4,
+    48.5
+   ],
+   "hits_src": [
+    46.2
+   ],
+   "beat": 38,
+   "beats": 1,
+   "hit_beats": [],
+   "role": "mid",
+   "look": "fire",
+   "t": 23.679,
+   "dur": 0.611,
+   "slot": "F"
+  },
+  {
+   "src": "src_mbfxxhPYHAE",
+   "clip": [
+    32.0,
+    35.6
+   ],
+   "hits_src": [
+    33.0
+   ],
+   "beat": 39,
+   "beats": 1,
+   "hit_beats": [],
+   "role": "mid",
+   "look": "cold",
+   "t": 24.289,
+   "dur": 0.642,
+   "slot": "F"
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    34.8,
+    38.7
+   ],
+   "hits_src": [
+    35.5
+   ],
+   "beat": 40,
+   "beats": 3,
+   "hit_beats": [
+    41
+   ],
+   "role": "big",
+   "look": "cold",
+   "t": 24.932,
+   "dur": 1.803,
+   "slot": "G"
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    49.25,
+    52.8
+   ],
+   "hits_src": [
+    49.6
+   ],
+   "beat": 43,
+   "beats": 3,
+   "hit_beats": [
+    44
+   ],
+   "role": "big",
+   "look": "cold",
+   "t": 26.734,
+   "dur": 1.803,
+   "slot": "H"
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    67.8,
+    71.0
+   ],
+   "hits_src": [
+    69.0
+   ],
+   "beat": 46,
+   "beats": 3,
+   "hit_beats": [
+    47
+   ],
+   "role": "react",
+   "look": "gold",
+   "t": 28.537,
+   "dur": 1.833,
+   "slot": "I"
+  },
+  {
+   "src": "src_mbfxxhPYHAE",
+   "clip": [
+    176.5,
+    189.5
+   ],
+   "hits_src": [
+    180.9
+   ],
+   "beat": 49,
+   "beats": 5,
+   "hit_beats": [],
+   "role": "outro",
+   "look": "cold",
+   "t": 30.37,
+   "dur": 3.025,
+   "slot": "J"
+  }
+ ],
+ "subtitles": [
+  [
+   0.05,
+   1.15,
+   "MAYBE SOME ONES"
+  ],
+  [
+   1.45,
+   3.17763157894737,
+   "THEY DON'T LIKE ME, BUT"
+  ],
+  [
+   3.2276315789473697,
+   4.77763157894737,
+   "MAYBE I'M TOO GOOD"
+  ]
+ ]
+}
