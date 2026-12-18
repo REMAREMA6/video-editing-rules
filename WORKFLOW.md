@@ -1,43 +1,49 @@
-# Workflow: from reference video to edited video
+# Workflow: from a reference video to our finished video
 
-Written 2026-12-18. This is how the owner wants reference videos studied and rules gathered. Follow it step by step.
+Corrected 2026-12-18 from what the owner said. This replaces the earlier version of this file. It belongs to issue #7.
 
-## The process
+## The idea in one paragraph
 
-1. The owner gives a link to the reference video.
-2. Download the video and save it to Sanity (see "Getting the video" below).
-3. Study the video through Gemini, using the mental model (`mental-model/`): the picture and the sound, and the story of the video.
-4. Compile the rules from what Gemini says and from our own analysis of the same video.
-5. Ask the owner if he has materials (clips, sound).
-6. If he has materials, use them.
-7. If he has none, ask Gemini to find materials on YouTube (Gemini can read YouTube). Also search ourselves. Never trust only Gemini's result.
-8. With the materials gathered, start editing and apply the rules, so the owner's videos follow the same rules as the reference videos.
+We take a reference video and study it with the mental model (`mental-model/`) until we understand its **story**. The story, written in a fixed structured format, **is the video editing rules**: it is the specification for that video. Then we find materials that fit the story, build our own video so it tells the same story, and finally study our finished video with the same lens to check that its story matches the reference's story.
+
+## The workflow
+
+1. **Get the reference video.** The owner gives a link.
+2. **Study it through the mental model.** Look at the video with the lens of the mental model and find out everything that makes the story stand out. That is not only picture and sound. It includes the edits, the edit combinations (picture and sound together), the materials and the clips used, and the moments in the story. Sound is always included. Both Gemini (it can watch video) and the agent do the study. The agent also takes screenshots and compares them, so it is not only Gemini's word.
+3. **Write the story as the rules.** The result of the study is the video editing rules for that video. They are written in a structured format that holds every facet: the edit combinations, the moments, the sound, the materials and the clips, and all the other information. The format itself is still to be decided with the owner (see Open decisions). Do not invent it alone.
+4. **Say what materials the story needs.** Do not ask the owner what materials he has. Tell him what the story needs. Good materials matter as much as the edits: if the story has a moment, our clips must have that kind of moment, and weak materials ruin a good edit.
+5. **Check materials against the story.** If the owner provides materials, check whether they fit the story and tell him plainly whether they do. If they do not fit, say so.
+6. **Find materials when they do not fit or there are none.** Either the owner looks, or the agent looks. The agent can ask Gemini, which is connected to YouTube and can give videos, timestamps and moments. The agent also searches YouTube itself and never trusts Gemini alone.
+7. **Build the video with the story in mind.** The video has to tell the story. Apply the rules.
+8. **Study our finished video with the same lens.** Use the mental model, ask Gemini, do our own research, and take screenshots to compare side by side with the reference.
+9. **Compare the stories.** Does the story our video tells match the story the reference tells? If not, fix the video and check again. This is the end of the workflow.
+
+Sanity is only the place where a downloaded video is kept. It is not part of the workflow.
 
 ## Rules that always apply
 
 - An example the owner gives is never a definition and never a fallback. The definition is the definition.
 - The video is the video and the story is the story. Two different videos can tell the same story.
-- Never copy a reference by its timings.
+- Never copy a reference by its timings. Replicate the story, not the video.
 - Read edits as combinations (picture and sound together), each with a job. Do not read single effects.
-- Do not repeat the same combination across a video. Vary the combinations to fit each moment of the story.
+- Vary the combinations to fit each moment of the story. Whether a combination fits the story is what counts.
+- Do exactly what the owner asks, in the form he asks. Do not add extra scope.
+
+## Open decisions
+
+- **The format of the story/rules.** The owner wants it structured. It must hold all facets. Not defined yet.
+- **Downloading the reference video.** If a video is needed as a file, it is stored in Sanity. How the download is done is not proven yet (see the browser section).
 
 ## The browser (set up 2026-12-18)
 
-A cloud machine from Uppcoder (free Spark stack, Debian, 3 GB RAM, no root, no Docker) runs a real Firefox that is signed in to a throwaway Google account (Gemini and YouTube both work). There is no VNC app and no GitHub Actions run. The agent works with it directly and can see what is wrong while it runs.
+The agent needs to sign in to YouTube and Gemini and drive them itself. This is done with a cloud machine, not a VNC app and not GitHub Actions, so the agent can see what goes wrong while it runs.
 
-- **Reaching the machine:** over SSH, through the token proxy's SSH automation service (the key stays on the proxy). Each command runs in a new connection, so long jobs are started in the background and checked later. A command is limited to 10 minutes and 512 KiB of output.
-- **Firefox:** installed with pixi in `~/app` on the machine. It runs on a virtual screen (Xvfb display :99, phone-shaped), with WebDriver BiDi listening on port 9222 on the machine itself. The agent drives it with a small Node script using `puppeteer-core` in `~/pp` (see `check.mjs` there). The Google sign-in is kept in the Firefox profile, so it survives restarts.
-- **Signing in again:** if Google logs the account out, the owner signs in once through a screen page served from the machine (noVNC with a text box and buttons for pasting). The page and its password are not stored in this repo.
-- **Limits:** only 3 GB of memory; some commands that contain web addresses are refused by the proxy; the machine's address may be blocked by some sites.
+- **The machine:** an Uppcoder stack (free Spark plan, Debian, 3 GB RAM, no root, no Docker). The agent reaches it over SSH through the token proxy's SSH automation service, which keeps the SSH key. Each command is a new connection, so long jobs are started in the background and checked later. A command is limited to 10 minutes and 512 KiB of output.
+- **Firefox:** installed with pixi in `~/app` on that machine, on a virtual phone-shaped screen (Xvfb display :99). Its profile is `~/.config/mozilla/firefox/` and holds the Google sign-in, so it survives restarts. WebDriver BiDi listens on port 9222 on the machine only. The agent drives Firefox with a small Node script using `puppeteer-core` in `~/pp` (`check.mjs`).
+- **Signed-in account:** a throwaway Google account. Proven on 2026-12-18: Google account page, Gemini and YouTube all open while signed in.
+- **Signing in again:** if Google logs the account out, the owner signs in through a screen page served from the machine (noVNC with a text box and Paste, Send, Enter, Tab buttons). The page needs port 8000, which the machine's default Express app also uses. The Express app was stopped on 2026-12-18 to free the port. Restart it with the supervisor program named `framework` when the screen page is no longer needed. The screen password is not stored in this repo.
+- **Limits:** only 3 GB of memory. Some commands that contain web addresses are refused by the proxy.
 
-## Getting the video (plan, not yet proven)
+## Downloading a video (plan, not yet proven)
 
-The owner wants to use the signed-in YouTube session of the browser, and stream the download straight into Sanity so the file is not kept on the machine.
-
-Not yet tested:
-- Installing a downloader (yt-dlp) on the machine.
-- Whether YouTube accepts the download from this machine's address, even when signed in.
-- Streaming from the machine to Sanity through the proxy (the proxy's limit is 1 GiB per file).
-- Risk: the throwaway account can be flagged for downloading.
-
-If the download is blocked, say so plainly and find another way. Do not guess.
+Use the signed-in YouTube session of the browser, and stream the download straight into Sanity so the file is not kept on the machine. Not yet tested: installing yt-dlp there; whether YouTube accepts the download from this machine's address; streaming to Sanity through the proxy (limits: 1 GiB per transfer through the proxy, 100 MB per upload to Sanity). Risk: the throwaway account can be flagged. If it is blocked, say so plainly and find another way.
