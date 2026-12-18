@@ -15,7 +15,7 @@ We take a reference video and study it with the mental model (`mental-model/`) u
 5. **Check materials against the story.** If the owner provides materials, check whether they fit the story and tell him plainly whether they do. If they do not fit, say so.
 6. **Find materials when they do not fit or there are none.** Either the owner looks, or the agent looks. The agent can ask Gemini, which is connected to YouTube and can give videos, timestamps and moments. The agent also searches YouTube itself and never trusts Gemini alone.
 7. **Build the video with the story in mind.** The video has to tell the story. Apply the rules.
-8. **Study our finished video with the same lens.** Use the mental model, ask Gemini, do our own research, and take screenshots to compare side by side with the reference.
+8. **Study our finished video with the same lens, with the raw materials in view.** Gemini cannot understand a finished video if it does not see what it was made from. So it always gets all three together: the reference video, the raw materials of our finished video (the individual clips we gathered), and the finished video. Use the mental model, ask Gemini, do our own research, and take screenshots to compare side by side with the reference. Then check what Gemini says against what we see ourselves.
 9. **Compare the stories.** Does the story our video tells match the story the reference tells? If not, fix the video and check again. This is the end of the workflow.
 
 Sanity is only the place where a downloaded video is kept. It is not part of the workflow.
