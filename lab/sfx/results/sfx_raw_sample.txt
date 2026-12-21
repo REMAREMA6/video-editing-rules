@@ -1,0 +1,34 @@
+ms__inner">
+        <div class="elements-loader">
+    <div class="elements-loader__audio ">
+        <div class="elements-loader__spinner"></div>
+</div></div>
+  </div>
+</div>
+
+
+
+</turbo-frame>
+    </div>
+
+  <div class="item-grid__wrapper">
+    <div
+      class="item-grid__items"
+      data-test-id="item-grid-items"
+      data-analytics-context="item grid"
+    >
+        <div class="item-grid__item">
+          
+          <div class="item-grid-card item-grid-card--show-meta"
+>
+      <div
+  data-test-id="audio-player"
+  data-controller="audio-player"
+  data-audio-player-waveform-url-value="https://assets.mixkit.co/active_storage/sfx/1492/1492-waveform.json"
+  data-audio-player-preview-url-value="https://assets.mixkit.co/active_storage/sfx/1492/1492-preview.mp3"
+  data-audio-player-item-id-value="1492"
+  data-audio-player-item-type-value="sfx"
+  data-audio-player-wave-color-value="#000000"
+  data-audio-player-read-data-from-db-value="true"
+>
+  <div data-test-id="audio-player-wave-wrapper" cl

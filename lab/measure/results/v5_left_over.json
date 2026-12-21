@@ -1,0 +1,2055 @@
+{
+ "edit": "../v4/v5_audio.wav",
+ "song": "../media/v4/song_EYaP4h6njtI.wav",
+ "song_speed_ratio": 1.0,
+ "speed_trials": [
+  [
+   0.999,
+   1.0
+  ],
+  [
+   0.819,
+   0.95
+  ],
+  [
+   0.816,
+   1.05
+  ],
+  [
+   0.791,
+   0.9
+  ],
+  [
+   0.789,
+   0.85
+  ],
+  [
+   0.787,
+   0.8
+  ],
+  [
+   0.77,
+   1.1
+  ],
+  [
+   0.761,
+   1.2
+  ],
+  [
+   0.761,
+   1.15
+  ],
+  [
+   0.752,
+   1.25
+  ]
+ ],
+ "median_song_match": 0.999,
+ "left_over_baseline": 0.001,
+ "threshold": 0.25,
+ "events": [
+  {
+   "start": 2.79,
+   "end": 3.29,
+   "peak_left_over": 0.807,
+   "song_match": 0.92,
+   "band": "mid (300 Hz-2.5 kHz: voice/shout)"
+  },
+  {
+   "start": 3.47,
+   "end": 3.9,
+   "peak_left_over": 0.629,
+   "song_match": 0.901,
+   "band": "low (<300 Hz: boom/impact/bass)"
+  },
+  {
+   "start": 4.14,
+   "end": 4.99,
+   "peak_left_over": 0.845,
+   "song_match": 0.889,
+   "band": "mid (300 Hz-2.5 kHz: voice/shout)"
+  },
+  {
+   "start": 5.04,
+   "end": 5.18,
+   "peak_left_over": 0.72,
+   "song_match": 0.915,
+   "band": "low (<300 Hz: boom/impact/bass)"
+  },
+  {
+   "start": 5.26,
+   "end": 5.39,
+   "peak_left_over": 0.718,
+   "song_match": 0.927,
+   "band": "mid (300 Hz-2.5 kHz: voice/shout)"
+  },
+  {
+   "start": 5.65,
+   "end": 5.79,
+   "peak_left_over": 0.688,
+   "song_match": 0.853,
+   "band": "mid (300 Hz-2.5 kHz: voice/shout)"
+  },
+  {
+   "start": 5.83,
+   "end": 6.19,
+   "peak_left_over": 0.702,
+   "song_match": 0.939,
+   "band": "low (<300 Hz: boom/impact/bass)"
+  },
+  {
+   "start": 6.21,
+   "end": 6.43,
+   "peak_left_over": 0.715,
+   "song_match": 0.902,
+   "band": "mid (300 Hz-2.5 kHz: voice/shout)"
+  },
+  {
+   "start": 6.58,
+   "end": 6.76,
+   "peak_left_over": 0.633,
+   "song_match": 0.89,
+   "band": "mid (300 Hz-2.5 kHz: voice/shout)"
+  }
+ ],
+ "timeline": [
+  {
+   "t": 0.0,
+   "left_over": 0.011,
+   "song_match": 0.994,
+   "song_time": 36.65
+  },
+  {
+   "t": 0.1,
+   "left_over": 0.001,
+   "song_match": 0.994,
+   "song_time": 36.75
+  },
+  {
+   "t": 0.2,
+   "left_over": 0.001,
+   "song_match": 0.994,
+   "song_time": 36.84
+  },
+  {
+   "t": 0.3,
+   "left_over": 0.002,
+   "song_match": 0.994,
+   "song_time": 36.93
+  },
+  {
+   "t": 0.4,
+   "left_over": 0.005,
+   "song_match": 0.994,
+   "song_time": 37.02
+  },
+  {
+   "t": 0.5,
+   "left_over": 0.003,
+   "song_match": 0.994,
+   "song_time": 37.12
+  },
+  {
+   "t": 0.6,
+   "left_over": 0.005,
+   "song_match": 0.994,
+   "song_time": 37.21
+  },
+  {
+   "t": 0.7,
+   "left_over": 0.008,
+   "song_match": 0.994,
+   "song_time": 37.3
+  },
+  {
+   "t": 0.7,
+   "left_over": 0.003,
+   "song_match": 0.994,
+   "song_time": 37.4
+  },
+  {
+   "t": 0.8,
+   "left_over": 0.004,
+   "song_match": 0.994,
+   "song_time": 37.49
+  },
+  {
+   "t": 0.9,
+   "left_over": 0.007,
+   "song_match": 0.994,
+   "song_time": 37.58
+  },
+  {
+   "t": 1.0,
+   "left_over": 0.001,
+   "song_match": 0.994,
+   "song_time": 37.67
+  },
+  {
+   "t": 1.1,
+   "left_over": 0.002,
+   "song_match": 0.994,
+   "song_time": 37.77
+  },
+  {
+   "t": 1.2,
+   "left_over": 0.006,
+   "song_match": 0.994,
+   "song_time": 37.86
+  },
+  {
+   "t": 1.3,
+   "left_over": 0.0,
+   "song_match": 0.994,
+   "song_time": 37.95
+  },
+  {
+   "t": 1.4,
+   "left_over": 0.009,
+   "song_match": 0.994,
+   "song_time": 38.05
+  },
+  {
+   "t": 1.5,
+   "left_over": 0.001,
+   "song_match": 0.994,
+   "song_time": 38.14
+  },
+  {
+   "t": 1.6,
+   "left_over": 0.003,
+   "song_match": 0.994,
+   "song_time": 38.23
+  },
+  {
+   "t": 1.7,
+   "left_over": 0.002,
+   "song_match": 0.867,
+   "song_time": 38.32
+  },
+  {
+   "t": 1.8,
+   "left_over": 0.0,
+   "song_match": 0.972,
+   "song_time": 38.42
+  },
+  {
+   "t": 1.9,
+   "left_over": 0.005,
+   "song_match": 0.972,
+   "song_time": 38.51
+  },
+  {
+   "t": 2.0,
+   "left_over": 0.001,
+   "song_match": 0.972,
+   "song_time": 38.6
+  },
+  {
+   "t": 2.0,
+   "left_over": 0.003,
+   "song_match": 0.972,
+   "song_time": 38.7
+  },
+  {
+   "t": 2.1,
+   "left_over": 0.001,
+   "song_match": 0.972,
+   "song_time": 38.79
+  },
+  {
+   "t": 2.2,
+   "left_over": 0.0,
+   "song_match": 0.838,
+   "song_time": 38.88
+  },
+  {
+   "t": 2.3,
+   "left_over": 0.008,
+   "song_match": 0.955,
+   "song_time": 38.97
+  },
+  {
+   "t": 2.4,
+   "left_over": 0.004,
+   "song_match": 0.955,
+   "song_time": 39.07
+  },
+  {
+   "t": 2.5,
+   "left_over": 0.0,
+   "song_match": 0.955,
+   "song_time": 39.16
+  },
+  {
+   "t": 2.6,
+   "left_over": 0.012,
+   "song_match": 0.955,
+   "song_time": 39.25
+  },
+  {
+   "t": 2.7,
+   "left_over": 0.046,
+   "song_match": 0.831,
+   "song_time": 39.35
+  },
+  {
+   "t": 2.8,
+   "left_over": 0.45,
+   "song_match": 0.943,
+   "song_time": 39.44
+  },
+  {
+   "t": 2.9,
+   "left_over": 0.491,
+   "song_match": 0.943,
+   "song_time": 39.53
+  },
+  {
+   "t": 3.0,
+   "left_over": 0.707,
+   "song_match": 0.943,
+   "song_time": 39.62
+  },
+  {
+   "t": 3.1,
+   "left_over": 0.607,
+   "song_match": 0.943,
+   "song_time": 39.72
+  },
+  {
+   "t": 3.2,
+   "left_over": 0.671,
+   "song_match": 0.825,
+   "song_time": 39.81
+  },
+  {
+   "t": 3.3,
+   "left_over": 0.24,
+   "song_match": 0.928,
+   "song_time": 39.9
+  },
+  {
+   "t": 3.3,
+   "left_over": 0.08,
+   "song_match": 0.928,
+   "song_time": 40.0
+  },
+  {
+   "t": 3.4,
+   "left_over": 0.317,
+   "song_match": 0.928,
+   "song_time": 40.09
+  },
+  {
+   "t": 3.5,
+   "left_over": 0.383,
+   "song_match": 0.928,
+   "song_time": 40.18
+  },
+  {
+   "t": 3.6,
+   "left_over": 0.535,
+   "song_match": 0.928,
+   "song_time": 40.28
+  },
+  {
+   "t": 3.7,
+   "left_over": 0.439,
+   "song_match": 0.808,
+   "song_time": 40.37
+  },
+  {
+   "t": 3.8,
+   "left_over": 0.402,
+   "song_match": 0.921,
+   "song_time": 40.46
+  },
+  {
+   "t": 3.9,
+   "left_over": 0.097,
+   "song_match": 0.921,
+   "song_time": 40.55
+  },
+  {
+   "t": 4.0,
+   "left_over": 0.022,
+   "song_match": 0.921,
+   "song_time": 40.65
+  },
+  {
+   "t": 4.1,
+   "left_over": 0.188,
+   "song_match": 0.921,
+   "song_time": 40.74
+  },
+  {
+   "t": 4.2,
+   "left_over": 0.591,
+   "song_match": 0.804,
+   "song_time": 40.83
+  },
+  {
+   "t": 4.3,
+   "left_over": 0.627,
+   "song_match": 0.912,
+   "song_time": 40.93
+  },
+  {
+   "t": 4.4,
+   "left_over": 0.649,
+   "song_match": 0.912,
+   "song_time": 41.02
+  },
+  {
+   "t": 4.5,
+   "left_over": 0.817,
+   "song_match": 0.912,
+   "song_time": 41.11
+  },
+  {
+   "t": 4.6,
+   "left_over": 0.78,
+   "song_match": 0.912,
+   "song_time": 41.2
+  },
+  {
+   "t": 4.6,
+   "left_over": 0.437,
+   "song_match": 0.912,
+   "song_time": 41.3
+  },
+  {
+   "t": 4.7,
+   "left_over": 0.535,
+   "song_match": 0.801,
+   "song_time": 41.39
+  },
+  {
+   "t": 4.8,
+   "left_over": 0.636,
+   "song_match": 0.915,
+   "song_time": 41.48
+  },
+  {
+   "t": 4.9,
+   "left_over": 0.421,
+   "song_match": 0.915,
+   "song_time": 41.58
+  },
+  {
+   "t": 5.0,
+   "left_over": 0.479,
+   "song_match": 0.915,
+   "song_time": 41.67
+  },
+  {
+   "t": 5.1,
+   "left_over": 0.361,
+   "song_match": 0.915,
+   "song_time": 41.76
+  },
+  {
+   "t": 5.2,
+   "left_over": 0.273,
+   "song_match": 0.807,
+   "song_time": 41.85
+  },
+  {
+   "t": 5.3,
+   "left_over": 0.574,
+   "song_match": 0.927,
+   "song_time": 41.95
+  },
+  {
+   "t": 5.4,
+   "left_over": 0.041,
+   "song_match": 0.927,
+   "song_time": 42.04
+  },
+  {
+   "t": 5.5,
+   "left_over": 0.06,
+   "song_match": 0.927,
+   "song_time": 42.13
+  },
+  {
+   "t": 5.6,
+   "left_over": 0.107,
+   "song_match": 0.927,
+   "song_time": 42.23
+  },
+  {
+   "t": 5.7,
+   "left_over": 0.6,
+   "song_match": 0.812,
+   "song_time": 42.32
+  },
+  {
+   "t": 5.8,
+   "left_over": 0.291,
+   "song_match": 0.939,
+   "song_time": 42.41
+  },
+  {
+   "t": 5.9,
+   "left_over": 0.409,
+   "song_match": 0.939,
+   "song_time": 42.5
+  },
+  {
+   "t": 5.9,
+   "left_over": 0.575,
+   "song_match": 0.939,
+   "song_time": 42.6
+  },
+  {
+   "t": 6.0,
+   "left_over": 0.652,
+   "song_match": 0.939,
+   "song_time": 42.69
+  },
+  {
+   "t": 6.1,
+   "left_over": 0.426,
+   "song_match": 0.939,
+   "song_time": 42.78
+  },
+  {
+   "t": 6.2,
+   "left_over": 0.622,
+   "song_match": 0.832,
+   "song_time": 42.88
+  },
+  {
+   "t": 6.3,
+   "left_over": 0.498,
+   "song_match": 0.953,
+   "song_time": 42.97
+  },
+  {
+   "t": 6.4,
+   "left_over": 0.174,
+   "song_match": 0.953,
+   "song_time": 43.06
+  },
+  {
+   "t": 6.5,
+   "left_over": 0.197,
+   "song_match": 0.953,
+   "song_time": 43.15
+  },
+  {
+   "t": 6.6,
+   "left_over": 0.539,
+   "song_match": 0.953,
+   "song_time": 43.25
+  },
+  {
+   "t": 6.7,
+   "left_over": 0.427,
+   "song_match": 0.837,
+   "song_time": 43.34
+  },
+  {
+   "t": 6.8,
+   "left_over": 0.054,
+   "song_match": 0.96,
+   "song_time": 43.43
+  },
+  {
+   "t": 6.9,
+   "left_over": 0.031,
+   "song_match": 0.96,
+   "song_time": 43.53
+  },
+  {
+   "t": 7.0,
+   "left_over": 0.014,
+   "song_match": 0.96,
+   "song_time": 43.62
+  },
+  {
+   "t": 7.1,
+   "left_over": 0.009,
+   "song_match": 0.96,
+   "song_time": 43.71
+  },
+  {
+   "t": 7.2,
+   "left_over": 0.007,
+   "song_match": 0.84,
+   "song_time": 43.8
+  },
+  {
+   "t": 7.2,
+   "left_over": 0.0,
+   "song_match": 0.973,
+   "song_time": 43.9
+  },
+  {
+   "t": 7.3,
+   "left_over": 0.002,
+   "song_match": 0.973,
+   "song_time": 43.99
+  },
+  {
+   "t": 7.4,
+   "left_over": 0.004,
+   "song_match": 0.973,
+   "song_time": 44.08
+  },
+  {
+   "t": 7.5,
+   "left_over": 0.005,
+   "song_match": 0.973,
+   "song_time": 44.18
+  },
+  {
+   "t": 7.6,
+   "left_over": 0.007,
+   "song_match": 0.973,
+   "song_time": 44.27
+  },
+  {
+   "t": 7.7,
+   "left_over": 0.001,
+   "song_match": 0.863,
+   "song_time": 44.36
+  },
+  {
+   "t": 7.8,
+   "left_over": 0.0,
+   "song_match": 0.992,
+   "song_time": 44.45
+  },
+  {
+   "t": 7.9,
+   "left_over": 0.001,
+   "song_match": 0.992,
+   "song_time": 44.55
+  },
+  {
+   "t": 8.0,
+   "left_over": 0.001,
+   "song_match": 0.992,
+   "song_time": 44.64
+  },
+  {
+   "t": 8.1,
+   "left_over": 0.006,
+   "song_match": 0.992,
+   "song_time": 44.73
+  },
+  {
+   "t": 8.2,
+   "left_over": 0.002,
+   "song_match": 0.869,
+   "song_time": 44.83
+  },
+  {
+   "t": 8.3,
+   "left_over": 0.011,
+   "song_match": 0.998,
+   "song_time": 44.92
+  },
+  {
+   "t": 8.4,
+   "left_over": 0.008,
+   "song_match": 0.998,
+   "song_time": 45.01
+  },
+  {
+   "t": 8.5,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 45.1
+  },
+  {
+   "t": 8.5,
+   "left_over": 0.001,
+   "song_match": 0.998,
+   "song_time": 45.2
+  },
+  {
+   "t": 8.6,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 45.29
+  },
+  {
+   "t": 8.7,
+   "left_over": 0.001,
+   "song_match": 0.874,
+   "song_time": 45.38
+  },
+  {
+   "t": 8.8,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 45.48
+  },
+  {
+   "t": 8.9,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 45.57
+  },
+  {
+   "t": 9.0,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 45.66
+  },
+  {
+   "t": 9.1,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 45.75
+  },
+  {
+   "t": 9.2,
+   "left_over": 0.001,
+   "song_match": 0.874,
+   "song_time": 45.85
+  },
+  {
+   "t": 9.3,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 45.94
+  },
+  {
+   "t": 9.4,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 46.03
+  },
+  {
+   "t": 9.5,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 46.13
+  },
+  {
+   "t": 9.6,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 46.22
+  },
+  {
+   "t": 9.7,
+   "left_over": 0.001,
+   "song_match": 0.874,
+   "song_time": 46.31
+  },
+  {
+   "t": 9.8,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 46.41
+  },
+  {
+   "t": 9.8,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 46.5
+  },
+  {
+   "t": 9.9,
+   "left_over": 0.002,
+   "song_match": 0.999,
+   "song_time": 46.59
+  },
+  {
+   "t": 10.0,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 46.68
+  },
+  {
+   "t": 10.1,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 46.78
+  },
+  {
+   "t": 10.2,
+   "left_over": 0.0,
+   "song_match": 0.874,
+   "song_time": 46.87
+  },
+  {
+   "t": 10.3,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 46.96
+  },
+  {
+   "t": 10.4,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 47.06
+  },
+  {
+   "t": 10.5,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 47.15
+  },
+  {
+   "t": 10.6,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 47.24
+  },
+  {
+   "t": 10.7,
+   "left_over": 0.001,
+   "song_match": 0.874,
+   "song_time": 47.33
+  },
+  {
+   "t": 10.8,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 47.43
+  },
+  {
+   "t": 10.9,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 47.52
+  },
+  {
+   "t": 11.0,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 47.61
+  },
+  {
+   "t": 11.1,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 47.71
+  },
+  {
+   "t": 11.1,
+   "left_over": 0.0,
+   "song_match": 0.874,
+   "song_time": 47.8
+  },
+  {
+   "t": 11.2,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 47.89
+  },
+  {
+   "t": 11.3,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 47.98
+  },
+  {
+   "t": 11.4,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 48.08
+  },
+  {
+   "t": 11.5,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 48.17
+  },
+  {
+   "t": 11.6,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 48.26
+  },
+  {
+   "t": 11.7,
+   "left_over": 0.001,
+   "song_match": 0.874,
+   "song_time": 48.36
+  },
+  {
+   "t": 11.8,
+   "left_over": 0.006,
+   "song_match": 0.999,
+   "song_time": 48.45
+  },
+  {
+   "t": 11.9,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 48.54
+  },
+  {
+   "t": 12.0,
+   "left_over": 0.016,
+   "song_match": 0.999,
+   "song_time": 48.63
+  },
+  {
+   "t": 12.1,
+   "left_over": 0.002,
+   "song_match": 0.999,
+   "song_time": 48.73
+  },
+  {
+   "t": 12.2,
+   "left_over": 0.0,
+   "song_match": 0.874,
+   "song_time": 48.82
+  },
+  {
+   "t": 12.3,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 48.91
+  },
+  {
+   "t": 12.4,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 49.01
+  },
+  {
+   "t": 12.4,
+   "left_over": 0.002,
+   "song_match": 0.999,
+   "song_time": 49.1
+  },
+  {
+   "t": 12.5,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 49.19
+  },
+  {
+   "t": 12.6,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 49.28
+  },
+  {
+   "t": 12.7,
+   "left_over": 0.001,
+   "song_match": 0.874,
+   "song_time": 49.38
+  },
+  {
+   "t": 12.8,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 49.47
+  },
+  {
+   "t": 12.9,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 49.56
+  },
+  {
+   "t": 13.0,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 49.66
+  },
+  {
+   "t": 13.1,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 49.75
+  },
+  {
+   "t": 13.2,
+   "left_over": 0.001,
+   "song_match": 0.874,
+   "song_time": 49.84
+  },
+  {
+   "t": 13.3,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 49.93
+  },
+  {
+   "t": 13.4,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 50.03
+  },
+  {
+   "t": 13.5,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 50.12
+  },
+  {
+   "t": 13.6,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 50.21
+  },
+  {
+   "t": 13.7,
+   "left_over": 0.0,
+   "song_match": 0.874,
+   "song_time": 50.31
+  },
+  {
+   "t": 13.7,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 50.4
+  },
+  {
+   "t": 13.8,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 50.49
+  },
+  {
+   "t": 13.9,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 50.58
+  },
+  {
+   "t": 14.0,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 50.68
+  },
+  {
+   "t": 14.1,
+   "left_over": 0.001,
+   "song_match": 0.998,
+   "song_time": 50.77
+  },
+  {
+   "t": 14.2,
+   "left_over": 0.001,
+   "song_match": 0.873,
+   "song_time": 50.86
+  },
+  {
+   "t": 14.3,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 50.96
+  },
+  {
+   "t": 14.4,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 51.05
+  },
+  {
+   "t": 14.5,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 51.14
+  },
+  {
+   "t": 14.6,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 51.23
+  },
+  {
+   "t": 14.7,
+   "left_over": 0.0,
+   "song_match": 0.873,
+   "song_time": 51.33
+  },
+  {
+   "t": 14.8,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 51.42
+  },
+  {
+   "t": 14.9,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 51.51
+  },
+  {
+   "t": 15.0,
+   "left_over": 0.001,
+   "song_match": 0.998,
+   "song_time": 51.61
+  },
+  {
+   "t": 15.0,
+   "left_over": 0.006,
+   "song_match": 0.998,
+   "song_time": 51.7
+  },
+  {
+   "t": 15.1,
+   "left_over": 0.0,
+   "song_match": 0.873,
+   "song_time": 51.79
+  },
+  {
+   "t": 15.2,
+   "left_over": 0.001,
+   "song_match": 0.998,
+   "song_time": 51.88
+  },
+  {
+   "t": 15.3,
+   "left_over": 0.002,
+   "song_match": 0.998,
+   "song_time": 51.98
+  },
+  {
+   "t": 15.4,
+   "left_over": 0.004,
+   "song_match": 0.998,
+   "song_time": 52.07
+  },
+  {
+   "t": 15.5,
+   "left_over": 0.007,
+   "song_match": 0.998,
+   "song_time": 52.16
+  },
+  {
+   "t": 15.6,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 52.26
+  },
+  {
+   "t": 15.7,
+   "left_over": 0.016,
+   "song_match": 0.874,
+   "song_time": 52.35
+  },
+  {
+   "t": 15.8,
+   "left_over": 0.001,
+   "song_match": 0.998,
+   "song_time": 52.44
+  },
+  {
+   "t": 15.9,
+   "left_over": 0.003,
+   "song_match": 0.998,
+   "song_time": 52.54
+  },
+  {
+   "t": 16.0,
+   "left_over": 0.013,
+   "song_match": 0.998,
+   "song_time": 52.63
+  },
+  {
+   "t": 16.1,
+   "left_over": 0.001,
+   "song_match": 0.998,
+   "song_time": 52.72
+  },
+  {
+   "t": 16.2,
+   "left_over": 0.002,
+   "song_match": 0.874,
+   "song_time": 52.81
+  },
+  {
+   "t": 16.3,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 52.91
+  },
+  {
+   "t": 16.3,
+   "left_over": 0.003,
+   "song_match": 0.999,
+   "song_time": 53.0
+  },
+  {
+   "t": 16.4,
+   "left_over": 0.005,
+   "song_match": 0.999,
+   "song_time": 53.09
+  },
+  {
+   "t": 16.5,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 53.19
+  },
+  {
+   "t": 16.6,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 53.28
+  },
+  {
+   "t": 16.7,
+   "left_over": 0.0,
+   "song_match": 0.874,
+   "song_time": 53.37
+  },
+  {
+   "t": 16.8,
+   "left_over": 0.004,
+   "song_match": 0.999,
+   "song_time": 53.46
+  },
+  {
+   "t": 16.9,
+   "left_over": 0.008,
+   "song_match": 0.999,
+   "song_time": 53.56
+  },
+  {
+   "t": 17.0,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 53.65
+  },
+  {
+   "t": 17.1,
+   "left_over": 0.002,
+   "song_match": 0.999,
+   "song_time": 53.74
+  },
+  {
+   "t": 17.2,
+   "left_over": 0.001,
+   "song_match": 0.874,
+   "song_time": 53.84
+  },
+  {
+   "t": 17.3,
+   "left_over": 0.007,
+   "song_match": 0.999,
+   "song_time": 53.93
+  },
+  {
+   "t": 17.4,
+   "left_over": 0.009,
+   "song_match": 0.999,
+   "song_time": 54.02
+  },
+  {
+   "t": 17.5,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 54.11
+  },
+  {
+   "t": 17.6,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 54.21
+  },
+  {
+   "t": 17.6,
+   "left_over": 0.0,
+   "song_match": 0.874,
+   "song_time": 54.3
+  },
+  {
+   "t": 17.7,
+   "left_over": 0.01,
+   "song_match": 0.999,
+   "song_time": 54.39
+  },
+  {
+   "t": 17.8,
+   "left_over": 0.015,
+   "song_match": 0.999,
+   "song_time": 54.49
+  },
+  {
+   "t": 17.9,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 54.58
+  },
+  {
+   "t": 18.0,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 54.67
+  },
+  {
+   "t": 18.1,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 54.76
+  },
+  {
+   "t": 18.2,
+   "left_over": 0.001,
+   "song_match": 0.874,
+   "song_time": 54.86
+  },
+  {
+   "t": 18.3,
+   "left_over": 0.005,
+   "song_match": 0.999,
+   "song_time": 54.95
+  },
+  {
+   "t": 18.4,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 55.04
+  },
+  {
+   "t": 18.5,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 55.14
+  },
+  {
+   "t": 18.6,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 55.23
+  },
+  {
+   "t": 18.7,
+   "left_over": 0.001,
+   "song_match": 0.874,
+   "song_time": 55.32
+  },
+  {
+   "t": 18.8,
+   "left_over": 0.002,
+   "song_match": 0.999,
+   "song_time": 55.41
+  },
+  {
+   "t": 18.9,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 55.51
+  },
+  {
+   "t": 18.9,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 55.6
+  },
+  {
+   "t": 19.0,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 55.69
+  },
+  {
+   "t": 19.1,
+   "left_over": 0.007,
+   "song_match": 0.874,
+   "song_time": 55.79
+  },
+  {
+   "t": 19.2,
+   "left_over": 0.004,
+   "song_match": 0.999,
+   "song_time": 55.88
+  },
+  {
+   "t": 19.3,
+   "left_over": 0.002,
+   "song_match": 0.999,
+   "song_time": 55.97
+  },
+  {
+   "t": 19.4,
+   "left_over": 0.013,
+   "song_match": 0.999,
+   "song_time": 56.06
+  },
+  {
+   "t": 19.5,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 56.16
+  },
+  {
+   "t": 19.6,
+   "left_over": 0.007,
+   "song_match": 0.999,
+   "song_time": 56.25
+  },
+  {
+   "t": 19.7,
+   "left_over": 0.009,
+   "song_match": 0.874,
+   "song_time": 56.34
+  },
+  {
+   "t": 19.8,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 56.44
+  },
+  {
+   "t": 19.9,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 56.53
+  },
+  {
+   "t": 20.0,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 56.62
+  },
+  {
+   "t": 20.1,
+   "left_over": 0.005,
+   "song_match": 0.999,
+   "song_time": 56.71
+  },
+  {
+   "t": 20.2,
+   "left_over": 0.003,
+   "song_match": 0.874,
+   "song_time": 56.81
+  },
+  {
+   "t": 20.2,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 56.9
+  },
+  {
+   "t": 20.3,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 56.99
+  },
+  {
+   "t": 20.4,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 57.09
+  },
+  {
+   "t": 20.5,
+   "left_over": 0.007,
+   "song_match": 0.999,
+   "song_time": 57.18
+  },
+  {
+   "t": 20.6,
+   "left_over": 0.004,
+   "song_match": 0.999,
+   "song_time": 57.27
+  },
+  {
+   "t": 20.7,
+   "left_over": 0.0,
+   "song_match": 0.874,
+   "song_time": 57.36
+  },
+  {
+   "t": 20.8,
+   "left_over": 0.002,
+   "song_match": 0.999,
+   "song_time": 57.46
+  },
+  {
+   "t": 20.9,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 57.55
+  },
+  {
+   "t": 21.0,
+   "left_over": 0.014,
+   "song_match": 0.999,
+   "song_time": 57.64
+  },
+  {
+   "t": 21.1,
+   "left_over": 0.004,
+   "song_match": 0.999,
+   "song_time": 57.74
+  },
+  {
+   "t": 21.2,
+   "left_over": 0.0,
+   "song_match": 0.874,
+   "song_time": 57.83
+  },
+  {
+   "t": 21.3,
+   "left_over": 0.001,
+   "song_match": 0.998,
+   "song_time": 57.92
+  },
+  {
+   "t": 21.4,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 58.02
+  },
+  {
+   "t": 21.5,
+   "left_over": 0.026,
+   "song_match": 0.998,
+   "song_time": 58.11
+  },
+  {
+   "t": 21.5,
+   "left_over": 0.006,
+   "song_match": 0.998,
+   "song_time": 58.2
+  },
+  {
+   "t": 21.6,
+   "left_over": 0.002,
+   "song_match": 0.874,
+   "song_time": 58.29
+  },
+  {
+   "t": 21.7,
+   "left_over": 0.001,
+   "song_match": 0.998,
+   "song_time": 58.39
+  },
+  {
+   "t": 21.8,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 58.48
+  },
+  {
+   "t": 21.9,
+   "left_over": 0.002,
+   "song_match": 0.998,
+   "song_time": 58.57
+  },
+  {
+   "t": 22.0,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 58.67
+  },
+  {
+   "t": 22.1,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 58.76
+  },
+  {
+   "t": 22.2,
+   "left_over": 0.001,
+   "song_match": 0.874,
+   "song_time": 58.85
+  },
+  {
+   "t": 22.3,
+   "left_over": 0.001,
+   "song_match": 0.998,
+   "song_time": 58.94
+  },
+  {
+   "t": 22.4,
+   "left_over": 0.006,
+   "song_match": 0.998,
+   "song_time": 59.04
+  },
+  {
+   "t": 22.5,
+   "left_over": 0.002,
+   "song_match": 0.998,
+   "song_time": 59.13
+  },
+  {
+   "t": 22.6,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 59.22
+  },
+  {
+   "t": 22.7,
+   "left_over": 0.002,
+   "song_match": 0.874,
+   "song_time": 59.32
+  },
+  {
+   "t": 22.8,
+   "left_over": 0.001,
+   "song_match": 0.998,
+   "song_time": 59.41
+  },
+  {
+   "t": 22.8,
+   "left_over": 0.01,
+   "song_match": 0.998,
+   "song_time": 59.5
+  },
+  {
+   "t": 22.9,
+   "left_over": 0.002,
+   "song_match": 0.998,
+   "song_time": 59.59
+  },
+  {
+   "t": 23.0,
+   "left_over": 0.007,
+   "song_match": 0.998,
+   "song_time": 59.69
+  },
+  {
+   "t": 23.1,
+   "left_over": 0.008,
+   "song_match": 0.874,
+   "song_time": 59.78
+  },
+  {
+   "t": 23.2,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 59.87
+  },
+  {
+   "t": 23.3,
+   "left_over": 0.012,
+   "song_match": 0.998,
+   "song_time": 59.97
+  },
+  {
+   "t": 23.4,
+   "left_over": 0.004,
+   "song_match": 0.998,
+   "song_time": 60.06
+  },
+  {
+   "t": 23.5,
+   "left_over": 0.001,
+   "song_match": 0.998,
+   "song_time": 60.15
+  },
+  {
+   "t": 23.6,
+   "left_over": 0.001,
+   "song_match": 0.998,
+   "song_time": 60.24
+  },
+  {
+   "t": 23.7,
+   "left_over": 0.0,
+   "song_match": 0.874,
+   "song_time": 60.34
+  },
+  {
+   "t": 23.8,
+   "left_over": 0.006,
+   "song_match": 0.999,
+   "song_time": 60.43
+  },
+  {
+   "t": 23.9,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 60.52
+  },
+  {
+   "t": 24.0,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 60.62
+  },
+  {
+   "t": 24.1,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 60.71
+  },
+  {
+   "t": 24.1,
+   "left_over": 0.0,
+   "song_match": 0.874,
+   "song_time": 60.8
+  },
+  {
+   "t": 24.2,
+   "left_over": 0.01,
+   "song_match": 0.999,
+   "song_time": 60.89
+  },
+  {
+   "t": 24.3,
+   "left_over": 0.002,
+   "song_match": 0.999,
+   "song_time": 60.99
+  },
+  {
+   "t": 24.4,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 61.08
+  },
+  {
+   "t": 24.5,
+   "left_over": 0.002,
+   "song_match": 0.999,
+   "song_time": 61.17
+  },
+  {
+   "t": 24.6,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 61.27
+  },
+  {
+   "t": 24.7,
+   "left_over": 0.016,
+   "song_match": 0.874,
+   "song_time": 61.36
+  },
+  {
+   "t": 24.8,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 61.45
+  },
+  {
+   "t": 24.9,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 61.54
+  },
+  {
+   "t": 25.0,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 61.64
+  },
+  {
+   "t": 25.1,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 61.73
+  },
+  {
+   "t": 25.2,
+   "left_over": 0.023,
+   "song_match": 0.874,
+   "song_time": 61.82
+  },
+  {
+   "t": 25.3,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 61.92
+  },
+  {
+   "t": 25.4,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 62.01
+  },
+  {
+   "t": 25.4,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 62.1
+  },
+  {
+   "t": 25.5,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 62.19
+  },
+  {
+   "t": 25.6,
+   "left_over": 0.005,
+   "song_match": 0.874,
+   "song_time": 62.29
+  },
+  {
+   "t": 25.7,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 62.38
+  },
+  {
+   "t": 25.8,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 62.47
+  },
+  {
+   "t": 25.9,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 62.57
+  },
+  {
+   "t": 26.0,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 62.66
+  },
+  {
+   "t": 26.1,
+   "left_over": 0.003,
+   "song_match": 0.999,
+   "song_time": 62.75
+  },
+  {
+   "t": 26.2,
+   "left_over": 0.0,
+   "song_match": 0.874,
+   "song_time": 62.84
+  },
+  {
+   "t": 26.3,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 62.94
+  },
+  {
+   "t": 26.4,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 63.03
+  },
+  {
+   "t": 26.5,
+   "left_over": 0.002,
+   "song_match": 0.999,
+   "song_time": 63.12
+  },
+  {
+   "t": 26.6,
+   "left_over": 0.009,
+   "song_match": 0.999,
+   "song_time": 63.22
+  },
+  {
+   "t": 26.7,
+   "left_over": 0.0,
+   "song_match": 0.874,
+   "song_time": 63.31
+  },
+  {
+   "t": 26.7,
+   "left_over": 0.013,
+   "song_match": 0.999,
+   "song_time": 63.4
+  },
+  {
+   "t": 26.8,
+   "left_over": 0.003,
+   "song_match": 0.999,
+   "song_time": 63.49
+  },
+  {
+   "t": 26.9,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 63.59
+  },
+  {
+   "t": 27.0,
+   "left_over": 0.015,
+   "song_match": 0.999,
+   "song_time": 63.68
+  },
+  {
+   "t": 27.1,
+   "left_over": 0.001,
+   "song_match": 0.874,
+   "song_time": 63.77
+  },
+  {
+   "t": 27.2,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 63.87
+  },
+  {
+   "t": 27.3,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 63.96
+  },
+  {
+   "t": 27.4,
+   "left_over": 0.001,
+   "song_match": 0.999,
+   "song_time": 64.05
+  },
+  {
+   "t": 27.5,
+   "left_over": 0.006,
+   "song_match": 0.999,
+   "song_time": 64.15
+  },
+  {
+   "t": 27.6,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 64.24
+  },
+  {
+   "t": 27.7,
+   "left_over": 0.0,
+   "song_match": 0.874,
+   "song_time": 64.33
+  },
+  {
+   "t": 27.8,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 64.42
+  },
+  {
+   "t": 27.9,
+   "left_over": 0.002,
+   "song_match": 0.999,
+   "song_time": 64.52
+  },
+  {
+   "t": 28.0,
+   "left_over": 0.01,
+   "song_match": 0.999,
+   "song_time": 64.61
+  },
+  {
+   "t": 28.0,
+   "left_over": 0.0,
+   "song_match": 0.999,
+   "song_time": 64.7
+  },
+  {
+   "t": 28.1,
+   "left_over": 0.001,
+   "song_match": 0.874,
+   "song_time": 64.8
+  },
+  {
+   "t": 28.2,
+   "left_over": 0.001,
+   "song_match": 0.998,
+   "song_time": 64.89
+  },
+  {
+   "t": 28.3,
+   "left_over": 0.002,
+   "song_match": 0.998,
+   "song_time": 64.98
+  },
+  {
+   "t": 28.4,
+   "left_over": 0.015,
+   "song_match": 0.998,
+   "song_time": 65.07
+  },
+  {
+   "t": 28.5,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 65.17
+  },
+  {
+   "t": 28.6,
+   "left_over": 0.001,
+   "song_match": 0.998,
+   "song_time": 65.26
+  },
+  {
+   "t": 28.7,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 65.35
+  },
+  {
+   "t": 28.8,
+   "left_over": 0.002,
+   "song_match": 0.998,
+   "song_time": 65.45
+  },
+  {
+   "t": 28.9,
+   "left_over": 0.017,
+   "song_match": 0.998,
+   "song_time": 65.54
+  },
+  {
+   "t": 29.0,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 65.63
+  },
+  {
+   "t": 29.1,
+   "left_over": 0.004,
+   "song_match": 0.998,
+   "song_time": 65.72
+  },
+  {
+   "t": 29.2,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 65.82
+  },
+  {
+   "t": 29.3,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 65.91
+  },
+  {
+   "t": 29.4,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 66.0
+  },
+  {
+   "t": 29.4,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 66.1
+  },
+  {
+   "t": 29.5,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 66.19
+  },
+  {
+   "t": 29.6,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 66.28
+  },
+  {
+   "t": 29.7,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 66.37
+  },
+  {
+   "t": 29.8,
+   "left_over": 0.0,
+   "song_match": 0.998,
+   "song_time": 66.47
+  },
+  {
+   "t": 29.9,
+   "left_over": 0.001,
+   "song_match": 0.998,
+   "song_time": 66.56
+  }
+ ]
+}

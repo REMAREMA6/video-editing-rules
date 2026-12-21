@@ -1,0 +1,51 @@
+name: render-v9
+# Renders v9 (same picture as v8, sound pass changed, see lab/v4/v9_sound.py) on GitHub Actions from the media kept in the
+# lab-media release, then uploads the video back to that release. Runs by hand, or when lab/v4/v9_sound.py changes.
+on:
+  push:
+    branches: [edit-lab]
+    paths: ["lab/v4/v9_sound.py", ".github/workflows/render-v9.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: render-v9
+  cancel-in-progress: true
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: edit-lab
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q opencv-python-headless numpy pillow
+      - name: Get media from the release
+        run: |
+          gh release download lab-media -p edit_media_v4.tar -p overlays_v1.tar -p sfx_v8.tar -D /tmp/m
+          for t in /tmp/m/*.tar; do tar xf "$t" -C lab; done
+          ls lab/sfx_files | head -40
+      - name: Make v9 from v8 and render
+        run: |
+          python lab/v4/v9_sound.py
+          python lab/v4/v9_edit.py
+      - name: Loudness
+        run: |
+          ffmpeg -nostdin -hide_banner -i lab/v4/v9_edit.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|LRA:|Peak:" | tail -3 | tee lab/v4/v9_loudness.txt
+          ffprobe -v error -show_entries format=duration -of csv=p=0 lab/v4/v9_edit.mp4
+      - name: Upload the video
+        run: |
+          gh release upload lab-media lab/v4/v9_edit.mp4 --clobber
+          git config user.name "render-v9 bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f lab/v4/v9_plan.json lab/v4/v9_loudness.txt
+          git commit -m "render-v9: v9 plan" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin edit-lab && git push -q origin HEAD:edit-lab && break; sleep 5; done

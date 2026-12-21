@@ -1,0 +1,5 @@
+{
+ "videos": [{"name": "v7", "url": "https://github.com/REMAREMA6/video-editing-rules/releases/download/lab-media/v7_edit.mp4"}],
+ "compare": [["ref", "v7"]],
+ "note": "ref already measured; v7 = slowed song, cold grade, glow, longer transitions, overlays"
+}

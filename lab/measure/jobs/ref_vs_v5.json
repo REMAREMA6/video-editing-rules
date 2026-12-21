@@ -1,0 +1,20 @@
+{
+ "videos": [
+  {
+   "name": "ref",
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/e0708d3ccf1fa2efad61e2e8bc8b1ba792ad0b71.mp4"
+  },
+  {
+   "name": "v5",
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/6cc611a165d2cf06f59b3a3a05d4d150bd849aac.mp4"
+  }
+ ],
+ "compare": [
+  [
+   "ref",
+   "v5"
+  ]
+ ],
+ "video": false,
+ "note": "rerun sound only (PANNs fix)"
+}

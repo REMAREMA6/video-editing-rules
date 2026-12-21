@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Codespace browser</title>
+<style>
+ html,body{margin:0;height:100%;background:#111;font-family:system-ui,sans-serif;color:#fff}
+ #bar{position:fixed;top:0;left:0;right:0;display:flex;gap:6px;padding:6px;background:#222;z-index:5}
+ #bar button{flex:1;font-size:16px;padding:12px 4px;border:0;border-radius:8px;background:#3a3a3a;color:#fff}
+ #bar button.main{background:#0b57d0}
+ #offer{position:fixed;top:62px;left:6px;right:6px;display:none;padding:10px;border-radius:8px;background:#0b57d0;z-index:6;font-size:16px}
+ #offer button{margin-left:8px;font-size:16px;padding:8px 14px;border:0;border-radius:6px;background:#fff;color:#0b57d0}
+ #msg{position:fixed;bottom:6px;left:6px;right:6px;font-size:13px;color:#aaa;z-index:5}
+ #screen{position:absolute;top:58px;left:0;right:0;bottom:24px}
+</style></head><body>
+<div id="bar">
+ <button class="main" id="paste">Paste</button>
+ <button id="enter">Enter</button>
+ <button id="back">⌫</button>
+ <button id="clear">Clear field</button>
+</div>
+<div id="offer"><span id="offertext"></span><button id="offergo">Paste it</button></div>
+<div id="screen"></div>
+<div id="msg">Connecting…</div>
+<script type="module">
+import RFB from './core/rfb.js';
+import keysyms from './core/input/keysymdef.js';
+const msg = t => document.getElementById('msg').textContent = t;
+const url = (location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host + '/websockify';
+const rfb = new RFB(document.getElementById('screen'), url);
+rfb.scaleViewport = true;
+rfb.addEventListener('connect', () => msg('Connected. Copy text in another app, come back, tap Paste.'));
+rfb.addEventListener('disconnect', () => msg('Disconnected. Reload the page.'));
+window.rfb = rfb;
+const XK = {Return: 0xff0d, BackSpace: 0xff08, Control_L: 0xffe3, a: 0x61};
+function key(ks) { rfb.sendKey(ks, null, true); rfb.sendKey(ks, null, false); }
+function typeText(t) {
+  for (const ch of t) {
+    if (ch === '\n' || ch === '\r') continue;
+    key(keysyms.lookup(ch.codePointAt(0)));
+  }
+}
+window.typeText = typeText;
+function label(t) {   // never show a full password on screen
+  return t.includes('@') ? t : (t.slice(0, 2) + '•'.repeat(Math.max(0, t.length - 2)) + ` (${t.length} chars)`);
+}
+async function readClip() {
+  try { return (await navigator.clipboard.readText()).trim(); } catch (e) { return null; }
+}
+let lastOffered = '';
+async function checkClipboard() {
+  const t = await readClip();
+  if (t && t !== lastOffered) {
+    lastOffered = t;
+    document.getElementById('offertext').textContent = 'Copied: ' + label(t);
+    document.getElementById('offer').style.display = 'block';
+    document.getElementById('offergo').onclick = () => { typeText(t); document.getElementById('offer').style.display = 'none'; msg('Pasted. Now tap Next or Enter.'); };
+  }
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden) setTimeout(checkClipboard, 300); });
+window.addEventListener('focus', () => setTimeout(checkClipboard, 300));
+document.getElementById('paste').onclick = async () => {
+  const t = await readClip();
+  if (t === null) { msg('The browser blocked clipboard access. Allow it when asked, then tap Paste again.'); return; }
+  if (!t) { msg('Clipboard is empty.'); return; }
+  typeText(t); msg('Pasted: ' + label(t) + '. Now tap Next or Enter.');
+};
+document.getElementById('enter').onclick = () => key(XK.Return);
+document.getElementById('back').onclick = () => key(XK.BackSpace);
+document.getElementById('clear').onclick = () => {
+  rfb.sendKey(XK.Control_L, null, true); key(XK.a); rfb.sendKey(XK.Control_L, null, false); key(XK.BackSpace);
+};
+</script></body></html>

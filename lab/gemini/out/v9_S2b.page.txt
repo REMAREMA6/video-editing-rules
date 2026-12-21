@@ -1,0 +1,67 @@
+Gemini
+New chat
+Agent
+NEW
+Library
+Images
+Scheduled
+Customize
+More
+Notebooks
+New notebook
+All
+Video Analysis Refusal
+Ronaldo Edit Sound Analysis
+Football Edit Breakdown
+Ronaldo Edit Breakdown
+Football Edit Breakdown
+Ronaldo Edit Breakdown
+Video Edit Analysis Failed
+Ronaldo Edit Breakdown
+Video Sound Analysis
+Football Edit Sync Analysis
+Video Edit Comparison
+Football Edit Analysis
+Ronaldo Interview Analysis
+Ronaldo Edit Breakdown
+Ronaldo Edit Breakdown
+Ronaldo Clip Breakdown
+Football Edit Breakdown
+Video Chunk Analysis: Pakistan Blasphemy Laws
+Pakistan's Political and Economic Crisis
+Video Chunk Analysis and JSON Output
+Video Chunk Analysis and JSON Output
+Pakistan's Blasphemy Laws Analyzed
+Video Chunk Analysis: Peshawar Church Attack
+Video Chunk Analysis JSON Output
+Pakistan's Extremism and Border Issues
+Pakistan's Military and Extremist Influence
+Video Chunk Analysis JSON
+Rema6 Rema6
+Conversation with Gemini
+0:33
+You said This football edit tells a story. Watch and listen to the whole video and go through it moment by mo…
+
+This football edit tells a story. Watch and listen to the whole video and go through it moment by moment, in time order, in windows of about 3 to 4 seconds. For each window write one line: time range | what you hear under the picture (the music, and any voice, crowd, impact, whoosh, riser, glitch or anything else) | what that sound does for the story at that moment (for example doubt, tension, release, proof) | how loud it is next to the music (quieter, same, louder) | how it lands on the picture (just before the cut, on the cut, just after, or not tied to a cut). If you are not sure about something, write unsure. End with three short lines: how the sound moves through the story from start to end; which sounds matter most for the story; what would be missing if every added sound was removed.
+
+Gemini said
+
+I'm having a hard time fulfilling your request. Can I help you with something else instead?
+
+You said This football edit tells a story. Watch and listen to the whole video and go through it moment by mo…
+
+This football edit tells a story. Watch and listen to the whole video and go through it moment by moment, in time order, in windows of about 3 to 4 seconds. For each window write one line: time range | what you hear under the picture (the music, and any voice, crowd, impact, whoosh, riser, glitch or anything else) | what that sound does for the story at that moment (for example doubt, tension, release, proof) | how loud it is next to the music (quieter, same, louder) | how it lands on the picture (just before the cut, on the cut, just after, or not tied to a cut). If you are not sure about something, write unsure. End with three short lines: how the sound moves through the story from start to end; which sounds matter most for the story; what would be missing if every added sound was removed.
+
+Gemini said
+
+I seem to be encountering an error. Can I try something else for you?
+
+
+
+
+Auto
+
+Gemini is AI and can make mistakes.
+
+Upgrade
+Dictate (^⇧D)

@@ -1,100 +1,35 @@
-# Video Editing Rules — Capture Specifications
+# Video Editing Rules
 
-> **An agent consults this repository to understand the specifications and methodologies for capturing video properties.**
+A repo for a video agent. The agent watches a video, understands the story it tells, and then tells the same story with different clips.
 
-This repository is the reference manual for agents that inspect finished videos. It defines **what video properties can be captured, how to investigate and measure them, how to represent the findings, what evidence to retain, and how to validate the results**.
+## Number one rule
 
-An agent should consult this repository before capturing a video so that its analysis follows documented, repeatable, evidence-backed methods rather than improvising measurements or turning visual impressions into unsupported claims.
+**An example is never a definition, and never a fallback.**
 
-## The separation this repository protects
+When an example is given while explaining something, it is only there to convey the idea. It is not the thing itself. If the person already knew exactly what the thing was, they would not need the example.
 
-This repository contains **capture specifications and methodologies**. It is not a database of findings from individual videos, and it is not a guide to generating or editing a video.
+So the definition is the definition. Never write a definition that is really just the example. Never fall back to the example when the definition is hard to find.
 
-```text
-This repository
-  └─ specifies WHAT and HOW to capture
-       └─ capture agent applies the specifications to a reference video
-            └─ separate video-specific capture artifact
-                 └─ another agent selects relevant captured constraints
-                      └─ generated video is independently captured and verified
-```
+## The video and the story
 
-A video-specific artifact may contain shot boundaries, frame geometry, text intervals, audio measurements, motion observations, evidence references, and inferred constraints. Those values belong to that artifact—not in this repository's normative specification documents.
+The video is the video. The story is the story. The video tells the story. Watch the video and the story comes out of it.
 
-## What the capture agent learns here
+Two different videos can tell the same story, the same way, with the same feeling. We replicate the story, not the video.
 
-- Which facets and properties are in scope.
-- What each property means and whether it is directly observable.
-- Which source material, media streams, frames, intervals, and conditions to inspect.
-- Which established standards, methods, algorithms, or tools are relevant.
-- How to measure and timestamp the property, including units and coordinate conventions.
-- Which raw evidence and provenance to retain.
-- How to report uncertainty, ambiguity, missing coverage, and conflicting evidence.
-- How to distinguish observation from inference and inferred editing behaviour from a known production operation.
-- How to validate a capture and compare a new output against declared constraints.
+## What is in this repo
 
-## Foundational rules
+- `WORKFLOW.md` - the steps from a reference video to our finished video. `HANDOFF.md` - where things stand.
+- `mental-model/` - how to think from a video to its story, and the definitions. Start at `mental-model/README.md`.
+- `rules/`, `context/`, `materials/`, `edit/` - for each video: its story rules, the context found, the clips and cut points, and the build script.
+- `docs/` - the process as a diagram and in plain words.
+- `research/` - notes on other people's tools.
+- `lab/` - the working tools and results from the experiments. The GitHub Actions workflows run scripts at these paths, so the paths are kept as they are.
+- `TOOLS.md` - one line for every script.
+- `LESSONS.md` - one line for every notes file and old branch.
+- `tools/check_model.py` - checks that everything in the mental model points to a source.
+- Branch `archive/pre-restructure-2026-12-17` - the repo exactly as it was before this restructure. It holds the capture specifications that were removed (facets, specification, schemas, conformance, examples, research), the plan, the validator, and a downloaded reference video.
+- Branch `codespace-snapshot-2026-12-17` - work that was only in the Codespace and had never been pushed.
 
-1. **Observe the rendered result first.** A flattened video does not reveal every hidden production operation.
-2. **A detector proposes; evidence supports.** Tool output is not ground truth without task-specific validation.
-3. **Preserve original measurements.** Derived or normalized values must retain their transformation provenance.
-4. **Use a common media timeline.** Preserve stream timestamps and rational time bases; do not silently assume constant frame rate.
-5. **Make uncertainty explicit.** Unknown is a valid result. Missing evidence is not evidence of absence.
-6. **Keep capture and inference separate.** A measured property is not automatically a reusable rule.
-7. **Validate within declared scope.** Never claim whole-video equivalence from a small set of matching measurements.
-8. **Keep this repository video-agnostic.** Per-video measurements and findings belong in separate capture artifacts.
+## Open work
 
-## Start here
-
-1. [36-question traceability](specification/OPEN-QUESTIONS-TRACEABILITY.md) — every question mapped to a methodology and its limits.
-2. [Constraint derivation](specification/CONSTRAINT-DERIVATION.md) — how evidence becomes scoped, prioritized, conflict-checked constraints.
-3. [Semantic event graph](specification/SEMANTIC-EVENT-GRAPH.md) — meaning, order, simultaneous events and cross-modal relations.
-4. [Reference transfer](specification/REFERENCE-TRANSFER.md) — how to apply constraints to different footage and aspect ratios.
-5. [Cross-content verification](conformance/CROSS-CONTENT-VERIFICATION.md) — tolerances, acceptance and discrepancy diagnosis.
-6. [Property registry](specification/PROPERTY-REGISTRY.md) — how new properties are discovered and governed.
-7. [Tool capability register](research/TOOL-CAPABILITY-REGISTER.md) — tool/method mapping and known limitations.
-8. [Methodology research review](research/METHODOLOGY-REVIEW.md) — authoritative method families and their boundaries.
-9. [Data contracts](schemas/CAPTURE-AND-CONSTRAINT-DATA.md) — JSON representation and progressive disclosure.
-
-## Core agent workflow
-
-1. [Agent consultation guide](specification/AGENT-CONSULTATION.md) — what an agent must read and follow before capture.
-2. [Capture protocol](specification/CAPTURE-PROTOCOL.md) — the end-to-end method an agent follows.
-3. [Shared observation model](specification/OBSERVATION-MODEL.md) — the entities and relationships used to record captures.
-4. [Facet catalogue](facets/README.md) — the properties the capture agent can investigate.
-5. [Research and standards review](research/STANDARDS-REVIEW.md) — what authoritative sources establish, and what they do not.
-6. [References register](research/REFERENCES.md) — traceable source inventory.
-7. [Capture artifact checklist](specification/CAPTURE-ARTIFACT-CHECKLIST.md) — a checklist for the separate per-video output.
-8. [Conformance and validation](conformance/VALIDATION.md) — how to test whether a capture is complete and defensible.
-9. [Test case catalogue](conformance/TEST-CASES.md) — synthetic conditions for regression and failure testing.
-
-## Repository map
-
-- `specification/` — shared capture protocol, concepts, and record requirements.
-- `facets/` — facet-specific capture methodologies and measurement contracts.
-- `research/` — standards, primary sources, literature, tool documentation, and source assessments.
-- `schemas/` — machine-readable representation guidance and schema status.
-- `conformance/` — validation, audit, and comparison requirements.
-- `examples/` — synthetic, non-normative Markdown and JSON examples that demonstrate the model without storing actual reference-video captures.
-- `tools/` — repository integrity checks for schemas, examples, local links, property IDs and question traceability.
-- `.github/workflows/` — automated validation on pushes and pull requests.
-
-## Scope and status
-
-The repository defines a **general-purpose v1 capture framework** for observable technical, temporal, semantic, visual, textual, motion, and audio properties of finished audiovisual files. It does not claim that every semantic or creative quality can be fully automated or objectively measured.
-
-Each facet document states its maturity, method class, evidence needs, limitations, and validation requirements. Where no universally accepted method exists, the document labels the approach as a project-defined procedure or research method—not as an international standard.
-
-A specification is considered ready for operational use only when its meaning, method, units, timing, evidence, uncertainty, failure cases, and validation procedure are documented.
-
-## Non-goals
-
-- Reconstructing the original editing timeline, project file, software, plugins, or exact effect stack from a render.
-- Prescribing how a generation agent should create a video.
-- Treating a single model's semantic interpretation as objective ground truth.
-- Requiring one editor, codec, model, language, or implementation stack.
-- Claiming that one similarity score can establish equivalence across all video properties.
-
-## Contribution principle
-
-**Specify the capture; do not pre-populate the specification with video-specific findings.** Any new property or method must explain its evidence basis, operational meaning, applicability, known failure modes, and validation strategy before it is promoted to an accepted requirement.
+See the open issues.

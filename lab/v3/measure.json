@@ -1,0 +1,11 @@
+{
+ "cuts_found": 32,
+ "planned_cuts": 26,
+ "beats_found": 40,
+ "tempo_bpm": 117.5,
+ "lead_ms_weighted": 82.8,
+ "lead_ms_first_half": 104.2,
+ "lead_ms_second_half": 94.1,
+ "flash_peak_jump": 182.3,
+ "typical_frame_change": 6.66
+}

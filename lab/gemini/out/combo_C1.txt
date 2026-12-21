@@ -1,0 +1,78 @@
+0.0 | zoom out, motion blur, black bars, colour grade | Cristiano Ronaldo in a red Manchester United kit holding a football in front of a stadium banner.
+0.7 | slow motion, glow, overlay (sparks), black bars, colour grade | Ronaldo holding the ball and looking down/forward on the pitch with another player nearby.
+1.2 | zoom blur, colour split (RGB), glow, black bars | Fast transition motion blur over Ronaldo holding the ball.
+1.5 | text, glow, overlay (sparks), black bars, colour grade | Ronaldo holding the ball with stylized text ("ILUHA PRESENTS" / logo graphics) overlaid.
+2.5 | hard cut, glow, overlay (sparks), black bars, colour grade | Cut to Ronaldo looking forward as another player passes into frame on the right.
+3.0 | colour split (RGB), zoom blur, glow, black bars | Transition burst with chromatic aberration over Ronaldo.
+3.2 | overlay (lens flare/glow), colour grade, black bars | Ronaldo on the right with a glowing circular/splatter cutout photo of Ronaldo holding a trophy on the upper left.
+3.7 | zoom blur, colour split (RGB), black bars | Fast motion transition between shots.
+3.8 | overlay (glow), colour grade, black bars | Ronaldo leaning forward in foreground while a cutout of Ronaldo holding a trophy appears behind him.
+4.5 | hard cut, zoom in, overlay (sparks), black bars, colour grade | Cut to back view of Ronaldo in a red kit bent forward with his head down.
+4.8 | zoom blur, light streaks, colour split (RGB), black bars | High-speed radial zoom blur and streaks pulling out of the bent-over Ronaldo shot.
+5.2 | hard cut, text, black bars, colour grade (desaturated background) | Cut to Ronaldo speaking into a microphone during an interview with animated text ("SOMEONE'S") appearing.
+6.7 | text, black bars, colour grade | Interview shot of Ronaldo as text ("DON'T LIKE ME") animates on screen.
+7.2 | text, black bars, colour grade | Interview shot of Ronaldo with text ("BUT...") appearing.
+8.3 | camera shake, zoom blur, white flash, black bars | Quick shake and blur impact during the interview clip.
+8.7 | text, glow, black bars, colour grade | Interview shot of Ronaldo with text ("BECAUSE I'M MAYBE I'M TOO GOOD?") appearing.
+9.5 | black flash, zoom blur, black bars | Transition dimming/blurring into darkness from the interview clip.
+10.0 | hard cut, glow, overlay (sparks), black bars, colour grade | Cut back to Ronaldo in a red kit looking up with a glowing cutout/graphic behind him.
+10.3 | zoom blur, white flash, black bars | Fast blur transition into the next shot.
+10.5 | hard cut, overlay (fire), zoom in, black bars, colour grade | Cut to Ronaldo in an orange/red kit kicking the ball toward the goal surrounded by fire overlays.
+11.2 | zoom blur, colour split (RGB), black bars | Rapid blur and colour split transition.
+11.3 | hard cut, colour split (RGB), glow, black bars, colour grade | Cut to a rear angle of Ronaldo kicking/striking near the goal net with defenders and goalkeeper.
+11.7 | black flash, zoom blur, black bars | Brief drop to black and blur transition.
+12.0 | hard cut, glow, light streaks, text, black bars, colour grade | Cut to Ronaldo celebrating with outstretched arms beside a glowing "C7" graphic.
+12.2 | zoom blur, light streaks, colour split (RGB), black bars | Fast streak/blur transition off the C7 celebration shot.
+12.5 | hard cut, glow, light streaks, overlay (sparks), black bars, colour grade | Cut to a pitch view of players with glowing aura outlines and light trails around the ball.
+12.8 | zoom blur, white flash, light streaks, black bars | Bright flash and motion blur burst over the pitch action.
+13.2 | hard cut, glow, light streaks, black bars, colour grade | Cut to a close/mid angle of a bicycle/overhead kick with bright light glow on the foot/ball.
+13.5 | black flash, zoom blur, black bars | Transition into darkness and blur.
+13.7 | hard cut, glow, light streaks, spin or rotation (unsure), black bars, colour grade | Cut to a stylized circular/tunnel light effect with a player silhouette/figure inside.
+14.2 | zoom blur, colour split (RGB), white flash, black bars | Radial blur and bright flash impact inside the light ring effect.
+14.7 | zoom blur, black bars | Motion blur pulling out of the ring effect.
+15.0 | hard cut, glow, light streaks, black bars, colour grade | Cut to Ronaldo (#7) in a blue kit near the goal net with glowing highlights and light streaks.
+15.3 | black flash, zoom blur, black bars | Brief dark blur transition.
+15.5 | hard cut, glow, overlay (smoke), black bars, colour grade | Cut to Ronaldo in a blue kit placing his hand on his chest, surrounded by smoke/mist and glowing effects (with a small blue face/character graphic on the left).
+16.0 | zoom blur, white flash, black bars | Fast blur/flash transition.
+16.2 | hard cut, glow, overlay (sparks), black bars, colour grade | Cut to Ronaldo in a red Portugal kit with his mouth open/panting, warm orange glow and sparks around him.
+16.5 | zoom blur, white flash, colour split (RGB), black bars | Bright flash and blur surge over the portrait.
+17.0 | glow, overlay (sparks), black bars, colour grade | Ronaldo in the red Portugal kit continues with warm glow and sparks.
+17.2 | zoom blur, black bars | Fast blur transition.
+17.3 | hard cut, glow, light streaks, black bars, colour grade | Cut to a stadium shot with a glowing blue/green figure running/leaping on the pitch.
+17.7 | black flash, black bars | Quick drop to black.
+17.8 | hard cut, overlay (fire), glow, black bars, colour grade | Cut to Ronaldo on the pitch with arms spread wide and flames/fire erupting across his torso.
+18.3 | zoom blur, white flash, black bars | Bright white flash and blur washing out the flame celebration.
+18.7 | hard cut, colour grade (black and white), black bars | Cut to black-and-white shot of Ronaldo (#7) bent forward with his head down.
+19.7 | black flash, black bars | Fades/cuts into black at the end of the sequence.
+20.0 | hard cut, glow, overlay (sparks), black bars, colour grade | Cut to Ronaldo in a red kit looking up with a glowing cutout graphic behind him (repeating the earlier motif).
+20.3 | zoom blur, white flash, black bars | Fast blur transition.
+20.5 | hard cut, overlay (fire), black bars, colour grade | Cut to Ronaldo kicking toward the goal surrounded by fire overlays.
+21.2 | zoom blur, colour split (RGB), black bars | Blur and colour split transition.
+21.3 | hard cut, colour split (RGB), glow, black bars, colour grade | Cut to rear angle of Ronaldo near the goal net.
+21.7 | black flash, zoom blur, black bars | Brief dark blur transition.
+21.8 | hard cut, glow, light streaks, text, black bars, colour grade | Cut to Ronaldo celebrating beside the glowing "C7" graphic.
+22.2 | zoom blur, light streaks, black bars | Fast blur/streak transition.
+22.3 | hard cut, glow, light streaks, overlay (sparks), black bars, colour grade | Cut to pitch view with glowing player outlines and light trails.
+22.7 | zoom blur, white flash, black bars | Bright flash and blur burst.
+23.0 | hard cut, glow, light streaks, black bars, colour grade | Cut to overhead/bicycle kick with glowing light highlight.
+23.3 | black flash, zoom blur, black bars | Dark blur transition.
+23.5 | hard cut, glow, light streaks, black bars, colour grade | Cut to the circular/tunnel light effect with a player figure inside.
+24.0 | zoom blur, colour split (RGB), white flash, black bars | Bright flash, blur, and colour split pulse.
+24.7 | zoom blur, black bars | Blur transition out of the ring effect.
+24.8 | hard cut, glow, light streaks, black bars, colour grade | Cut to Ronaldo (#7) in a blue kit by the goal net with glowing highlights.
+25.2 | black flash, zoom blur, black bars | Brief dark blur transition.
+25.3 | hard cut, glow, overlay (smoke), black bars, colour grade | Cut to Ronaldo in a blue kit with his hand on his chest, smoke effects, and the small graphic on the left.
+25.8 | zoom blur, white flash, black bars | Fast blur/flash transition.
+26.0 | hard cut, glow, overlay (sparks), black bars, colour grade | Cut to Ronaldo in a red kit with warm glow and sparks.
+26.3 | zoom blur, white flash, colour split (RGB), black bars | Bright flash and blur surge.
+26.7 | glow, overlay (sparks), black bars, colour grade | Ronaldo in the red kit with warm glow and sparks.
+27.0 | zoom blur, black bars | Blur transition.
+27.2 | hard cut, glow, light streaks, black bars, colour grade | Cut to stadium shot with a glowing figure on the field.
+27.5 | black flash, black bars | Quick drop to black.
+27.7 | hard cut, overlay (fire), glow, black bars, colour grade | Cut to Ronaldo with arms outstretched and fire covering his upper body.
+28.3 | zoom blur, white flash, black bars | Bright white flash and blur over the flame celebration.
+28.5 | hard cut, colour grade (black and white), black bars | Cut to black-and-white shot of Ronaldo (#7) bent forward with his head down.
+29.5 | black flash, zoom blur, black bars | Transitions into a black screen with a small glowing/blurry streak.
+29.7 | zoom in, glow, black bars | Small circular window opening/zooming in on an anime character face against a black background.
+30.8 | text, glow, black bars | Outro text ("THANKS FOR WATCHING") fades/animates in below the circular anime character portrait.
+32.0 | black flash, text, black bars | Outro fades/dims out into black as the text and portrait disappear.

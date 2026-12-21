@@ -1,0 +1,7 @@
+Here is the chronological list of sounds added on top of the music track in video_1.mp4, noting any uncertainty where layered audio or music elements make isolation tricky:
+
+00:05.0 — Duration: ~4.5 seconds — Sound: Spoken voice line from Cristiano Ronaldo ("Someone's, they don't like me, but... maybe I'm too good?"). — On screen: An interview clip of Cristiano Ronaldo speaking into a microphone in front of an FA Cup/E.ON backdrop, framed with dynamic motion/zoom effects.
+
+00:13.5 — Duration: ~0.5–1.0 second (brief shout/vocal burst) — Sound: An excited male shout/exclamation (sounds like a voice/shouted word or hype exclamation, though partially layered over the beat/transitions; not entirely sure whether it's a standalone vocal sample/commentator clip or an ad-lib baked into the track/edit). — On screen: A fast, glowing motion/tunnel transition following an overhead/bicycle-style kick edit on the pitch.
+
+Note: Aside from the interview voice line and that brief vocal exclamation/shout, the audio consists of the music track itself (which includes heavy bass drops, distortion/warble effects, and vocal singing/hooks—I am not certain whether any subtle transition whooshes or bass hits are separate SFX layers or part of the track's production/re-recording, as no other distinct standalone sound effects like crowd noise, cheering, claps, engine sounds, or glitch SFX are clearly distinguishable on top).

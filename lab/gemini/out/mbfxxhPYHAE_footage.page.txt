@@ -1,0 +1,98 @@
+Gemini
+Auto
+Conversation with Gemini
+You said Watch this whole video: https://www.youtube.com/watch?v=mbfxxhPYHAE It is a pack of raw Cristiano R…
+
+Watch this whole video: https://www.youtube.com/watch?v=mbfxxhPYHAE
+
+
+
+
+It is a pack of raw Cristiano Ronaldo clips that I will cut into a short football edit. List every
+
+separate clip in it, in order, as a table with these columns:
+
+- start and end time in seconds (one decimal)
+
+- what is on screen (kit and team, close-up or wide)
+
+- the action (goal, skill, celebration, stare, walk, other) and whether he has the ball
+
+- the emotion (calm, tension, hype, triumph, other)
+
+- size of moment (small / medium / big)
+
+- best use in an edit (intro, build-up, drop, peak, ending)
+
+- the exact second of the key moment inside the clip (the strike, the jump, the scream)
+
+
+
+
+If two clips look the same, say so. If you are not sure about something, write "unsure".
+
+Gemini said
+
+Here is the clip-by-clip breakdown of the video (http://www.youtube.com/watch?v=mbfxxhPYHAE) in order, starting right after the creator's intro/editing notice at 0.0–5.5 seconds.
+
+Note that several clips repeat or reuse shots later in the video—for example, the purple Real Madrid celebration around 93.0–96.0 seconds reappears around 206.0–211.0 seconds, the Real Madrid celebration by the corner/board around 117.0–122.0 seconds overlaps with/reappears around 211.0–216.0 seconds, and the shirtless Real Madrid celebration around 126.0–133.0 seconds is very similar in pose/energy to the shirtless celebration around 237.0–249.0 seconds. Because the video uses fast transitions, whip-pans, and motion blurs between cuts, exact second boundaries on a few rapid cuts are unsure.
+
+start and end time in seconds (one decimal)	what is on screen (kit and team, close-up or wide)	the action (goal, skill, celebration, stare, walk, other) and whether he has the ball	the emotion (calm, tension, hype, triumph, other)	size of moment (small / medium / big)	best use in an edit (intro, build-up, drop, peak, ending)	the exact second of the key moment inside the clip (the strike, the jump, the scream)
+5.5 - 12.6	White kit, Real Madrid; close-up	celebration; no ball	hype	medium	build-up	9.5
+12.6 - 18.0	White kit, Real Madrid; medium/wide	celebration; no ball	triumph	big	drop	16.0
+18.0 - 20.4	White kit, Real Madrid; close-up	celebration; no ball	hype	medium	drop	19.3
+20.4 - 24.5	Shirtless with white shorts, Real Madrid; medium	celebration; no ball	hype	big	peak	22.0
+24.5 - 32.0	Shirtless holding white kit, Real Madrid; medium	celebration; no ball	triumph	big	peak	27.5
+32.0 - 35.6	Black-and-white striped kit, Juventus; close-up	celebration; no ball	triumph	big	drop	33.0
+35.6 - 37.5	Red kit, Manchester United; medium	celebration; no ball	hype	medium	build-up	36.4
+37.5 - 41.5	Blue/teal kit, Real Madrid; medium	celebration; no ball	hype	medium	drop	39.2
+41.5 - 43.4	Blue/teal kit, Real Madrid; close-up	celebration; no ball	calm	small	build-up	42.5
+43.4 - 48.5	Black-and-white striped kit, Juventus; medium	celebration; no ball	triumph	big	peak	46.2
+48.5 - 51.8	White kit, Portugal; medium	celebration; no ball	hype	medium	build-up	49.5
+51.8 - 54.4	Blue/teal kit, Real Madrid; wide	walk; no ball	calm	small	intro	52.8
+54.4 - 55.6	Blue/teal kit, Real Madrid; close-up	celebration; no ball	hype	small	build-up	55.0
+55.6 - 69.5	Purple kit, Real Madrid; medium to wide	celebration; no ball	hype	big	drop	60.5
+69.5 - 74.5	Shirtless with blue/slate shorts, Real Madrid; medium	celebration; no ball	hype	big	peak	71.2
+74.5 - 80.5	Shirtless with blue/slate shorts, Real Madrid; medium	celebration; no ball	hype	big	peak	77.5
+80.5 - 82.0	White kit, Real Madrid; close-up	celebration; no ball	hype	small	build-up	81.2
+82.0 - 90.0	Red kit, Manchester United; medium	celebration; no ball	hype	medium	build-up	85.0
+90.0 - 93.0	White kit, Real Madrid; medium	celebration; no ball	hype	medium	build-up	91.2
+93.0 - 96.0	Purple kit, Real Madrid; medium (looks the same as clip around 206.0–211.0s)	celebration; no ball	hype	medium	drop	94.0
+96.0 - 101.0	White kit, Real Madrid; wide	celebration; no ball	triumph	big	peak	98.5
+101.0 - 105.6	White kit, Real Madrid; medium	celebration; no ball	hype	medium	build-up	103.5
+105.6 - 110.2	White kit, Real Madrid; medium	celebration; no ball	hype	medium	build-up	108.0
+110.2 - 117.0	Purple kit, Real Madrid; medium	celebration; no ball	hype	medium	drop	112.5
+117.0 - 122.0	White kit, Real Madrid; wide (looks the same/reappears around 211.0–216.0s)	walk; no ball	tension	small	intro	119.5
+122.0 - 126.0	Pink kit, Real Madrid; close-up	celebration; no ball	hype	medium	drop	123.5
+126.0 - 133.0	Shirtless with white shorts, Real Madrid; medium (similar look/energy to clip around 237.0–249.0s)	celebration; no ball	triumph	big	peak	129.0
+133.0 - 148.5	Purple kit, Real Madrid; medium	celebration; no ball	tension	medium	build-up	145.0
+148.5 - 150.2	White kit, Real Madrid; medium	celebration; no ball	hype	small	build-up	149.4
+150.2 - 151.6	Red kit, Manchester United; medium	other; no ball	unsure	small	intro	150.8
+151.6 - 154.0	White kit, Real Madrid; medium	celebration; no ball	hype	medium	drop	152.8
+154.0 - 163.5	White kit, Real Madrid; wide to medium	celebration; no ball	triumph	big	peak	158.0
+163.5 - 167.5	Black/charcoal kit, Juventus; medium	other; no ball	calm	small	intro	165.0
+167.5 - 175.0	Black-and-white striped kit, Juventus; wide	celebration; no ball	triumph	big	drop	170.5
+175.0 - 176.5	Red kit, Portugal; medium	celebration; no ball	hype	small	build-up	175.8
+176.5 - 189.5	Shirtless with green shorts, Portugal; medium	celebration; no ball	triumph	big	peak	180.0
+189.5 - 192.5	Red kit, Manchester United; medium	celebration; no ball	hype	small	build-up	191.0
+192.5 - 195.5	Red kit, Manchester United; close-up	celebration; no ball	hype	medium	drop	194.2
+195.5 - 200.0	Red kit, Manchester United; wide	celebration; no ball	hype	medium	drop	197.8
+200.0 - 203.5	Pink kit, Real Madrid; close-up	celebration; no ball	calm	small	intro	201.5
+203.5 - 206.0	White kit, Real Madrid; medium	walk; no ball	tension	small	intro	204.5
+206.0 - 211.0	Purple kit, Real Madrid; medium (looks the same as clip around 93.0–96.0s)	celebration; no ball	hype	medium	drop	207.2
+211.0 - 216.0	White kit, Real Madrid; medium (looks the same/reappears from around 117.0–122.0s)	celebration; no ball	hype	medium	build-up	213.5
+216.0 - 221.5	White kit, Real Madrid; medium	celebration; no ball	tension	medium	build-up	218.5
+221.5 - 229.5	Purple kit, Real Madrid; wide	celebration; no ball	hype	medium	drop	225.0
+229.5 - 234.5	Black kit, Manchester United; medium	celebration; no ball	hype	medium	build-up	232.0
+234.5 - 237.0	Black kit, Manchester United; medium	celebration; no ball	hype	medium	drop	235.8
+237.0 - 249.5	Shirtless with white shorts, Real Madrid; wide to medium (similar look/energy to clip around 126.0–133.0s)	celebration; no ball	triumph	big	ending	240.5
+
+Gemini is AI and can make mistakes.
+
+New
+
+
+
+
+Connected to YouTube
+Dictate (^⇧D)

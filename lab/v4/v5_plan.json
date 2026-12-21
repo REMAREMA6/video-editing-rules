@@ -1,0 +1,436 @@
+{
+ "format": "lab-v5-edit/0.1",
+ "hits_on_timeline_s": [
+  7.716,
+  8.645,
+  9.551,
+  10.48,
+  11.408,
+  12.337,
+  13.266,
+  14.195,
+  15.1,
+  16.099,
+  17.12,
+  19.048,
+  21.323,
+  22.275,
+  23.645,
+  25.015
+ ],
+ "reference": "YouTube P1Gh6u0MUzo",
+ "song": "song_EYaP4h6njtI.wav",
+ "drop_beat_index": 95,
+ "first_beat_index": 79,
+ "audio_start_s": 36.657,
+ "lead_s": 0.1,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "segments": [
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    0.3,
+    3.8
+   ],
+   "hits_src": [
+    2.0
+   ],
+   "beat": 0,
+   "beats": 2,
+   "hit_beats": [],
+   "role": "intro",
+   "look": "cold",
+   "t": 0.0,
+   "dur": 0.929
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    11.8,
+    16.6
+   ],
+   "hits_src": [
+    14.0
+   ],
+   "beat": 2,
+   "beats": 2,
+   "hit_beats": [],
+   "role": "intro",
+   "look": "cold",
+   "t": 0.929,
+   "dur": 0.929
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    8.8,
+    11.8
+   ],
+   "hits_src": [
+    10.0
+   ],
+   "beat": 4,
+   "beats": 2,
+   "hit_beats": [],
+   "role": "intro",
+   "look": "cold",
+   "t": 1.858,
+   "dur": 0.905
+  },
+  {
+   "src": "src_AEKqqaRb1CI",
+   "clip": [
+    10.95,
+    13.75
+   ],
+   "hits_src": null,
+   "beat": 6,
+   "beats": 6,
+   "hit_beats": [],
+   "role": "quote",
+   "look": "plain",
+   "t": 2.763,
+   "dur": 2.787
+  },
+  {
+   "src": "src_AEKqqaRb1CI",
+   "clip": [
+    14.55,
+    16.9
+   ],
+   "hits_src": null,
+   "beat": 12,
+   "beats": 3,
+   "hit_beats": [],
+   "role": "quote",
+   "look": "plain",
+   "t": 5.55,
+   "dur": 1.602
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    27.8,
+    33.8
+   ],
+   "hits_src": [
+    31.4,
+    32.4
+   ],
+   "beat": 15,
+   "beats": 4,
+   "hit_beats": [
+    16,
+    18
+   ],
+   "role": "goal",
+   "look": "fire",
+   "t": 7.152,
+   "dur": 1.858
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    16.6,
+    22.8
+   ],
+   "hits_src": [
+    19.9
+   ],
+   "beat": 19,
+   "beats": 2,
+   "hit_beats": [
+    20
+   ],
+   "role": "big",
+   "look": "fire",
+   "t": 9.01,
+   "dur": 0.905
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    34.8,
+    38.7
+   ],
+   "hits_src": [
+    35.5
+   ],
+   "beat": 21,
+   "beats": 2,
+   "hit_beats": [
+    22
+   ],
+   "role": "big",
+   "look": "fire",
+   "t": 9.915,
+   "dur": 0.929
+  },
+  {
+   "src": "src_mbfxxhPYHAE",
+   "clip": [
+    24.5,
+    32.0
+   ],
+   "hits_src": [
+    27.1
+   ],
+   "beat": 23,
+   "beats": 2,
+   "hit_beats": [
+    24
+   ],
+   "role": "big",
+   "look": "fire",
+   "t": 10.844,
+   "dur": 0.929
+  },
+  {
+   "src": "src_mbfxxhPYHAE",
+   "clip": [
+    35.6,
+    37.5
+   ],
+   "hits_src": [
+    36.0
+   ],
+   "beat": 25,
+   "beats": 2,
+   "hit_beats": [
+    26
+   ],
+   "role": "mid",
+   "look": "fire",
+   "t": 11.773,
+   "dur": 0.929
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    44.8,
+    48.8
+   ],
+   "hits_src": [
+    45.5
+   ],
+   "beat": 27,
+   "beats": 2,
+   "hit_beats": [
+    28
+   ],
+   "role": "big",
+   "look": "cold",
+   "t": 12.702,
+   "dur": 0.905
+  },
+  {
+   "src": "src_mbfxxhPYHAE",
+   "clip": [
+    43.4,
+    48.5
+   ],
+   "hits_src": [
+    46.2
+   ],
+   "beat": 29,
+   "beats": 2,
+   "hit_beats": [
+    30
+   ],
+   "role": "big",
+   "look": "fire",
+   "t": 13.607,
+   "dur": 0.929
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    49.25,
+    52.8
+   ],
+   "hits_src": [
+    49.6
+   ],
+   "beat": 31,
+   "beats": 2,
+   "hit_beats": [
+    32
+   ],
+   "role": "big",
+   "look": "fire",
+   "t": 14.536,
+   "dur": 0.929
+  },
+  {
+   "src": "src_mbfxxhPYHAE",
+   "clip": [
+    176.5,
+    189.5
+   ],
+   "hits_src": [
+    180.9
+   ],
+   "beat": 33,
+   "beats": 2,
+   "hit_beats": [
+    34
+   ],
+   "role": "big",
+   "look": "fire",
+   "t": 15.465,
+   "dur": 1.045
+  },
+  {
+   "src": "src_mbfxxhPYHAE",
+   "clip": [
+    32.0,
+    35.6
+   ],
+   "hits_src": [
+    33.0
+   ],
+   "beat": 35,
+   "beats": 3,
+   "hit_beats": [
+    36
+   ],
+   "role": "mid",
+   "look": "cold",
+   "t": 16.51,
+   "dur": 1.486
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    60.75,
+    62.75
+   ],
+   "hits_src": [
+    62.07
+   ],
+   "beat": 38,
+   "beats": 6,
+   "hit_beats": [
+    40
+   ],
+   "role": "peak",
+   "look": "cold",
+   "t": 17.996,
+   "dur": 2.786
+  },
+  {
+   "src": "src_p5Uf4k44E3w",
+   "clip": [
+    10.4,
+    12.95
+   ],
+   "hits_src": [
+    11.0
+   ],
+   "beat": 44,
+   "beats": 2,
+   "hit_beats": [
+    45
+   ],
+   "role": "react",
+   "look": "cold",
+   "t": 20.782,
+   "dur": 0.906
+  },
+  {
+   "src": "src_p5Uf4k44E3w",
+   "clip": [
+    15.0,
+    17.45
+   ],
+   "hits_src": [
+    15.5
+   ],
+   "beat": 46,
+   "beats": 2,
+   "hit_beats": [
+    47
+   ],
+   "role": "react",
+   "look": "cold",
+   "t": 21.688,
+   "dur": 0.952
+  },
+  {
+   "src": "src_mbfxxhPYHAE",
+   "clip": [
+    55.6,
+    69.5
+   ],
+   "hits_src": [
+    60.5
+   ],
+   "beat": 48,
+   "beats": 4,
+   "hit_beats": [
+    50
+   ],
+   "role": "big",
+   "look": "fire",
+   "t": 22.64,
+   "dur": 1.811
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    65.8,
+    67.5
+   ],
+   "hits_src": [
+    66.0
+   ],
+   "beat": 52,
+   "beats": 4,
+   "hit_beats": [
+    53
+   ],
+   "role": "big",
+   "look": "cold",
+   "t": 24.451,
+   "dur": 1.881
+  },
+  {
+   "src": "src_F42fW1CfHxk",
+   "clip": [
+    11.8,
+    16.6
+   ],
+   "hits_src": [
+    14.0
+   ],
+   "beat": 56,
+   "beats": 8,
+   "hit_beats": [],
+   "role": "outro",
+   "look": "cold",
+   "t": 26.332,
+   "dur": 3.668
+  }
+ ],
+ "subtitles": [
+  [
+   0.05,
+   1.15,
+   "MAYBE SOME ONES"
+  ],
+  [
+   1.45,
+   2.786999999999999,
+   "THEY DON'T LIKE ME, BUT"
+  ],
+  [
+   2.836999999999999,
+   4.386999999999999,
+   "MAYBE I'M TOO GOOD"
+  ]
+ ]
+}
