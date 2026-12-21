@@ -9,7 +9,7 @@ We take a reference video and study it with the mental model (`mental-model/`) u
 ## The workflow
 
 1. **Get the reference video.** The owner gives a link.
-2. **Study it through the mental model.** Look at the video with the lens of the mental model and find out everything that makes the story stand out. That is not only picture and sound. It includes the edits, the edit combinations (picture and sound together), the materials and the clips used, and the moments in the story. Sound is always included. Both Gemini (it can watch video) and the agent do the study. The agent also takes screenshots and compares them, so it is not only Gemini's word.
+2. **Study it through the mental model.** Read `mental-model/` first; the words used here are defined in `mental-model/definitions.md`. Look at the video with the lens of the mental model and find out everything that makes the story stand out. That is not only picture and sound. It includes the edits, the edit combinations (picture and sound together), the materials and the clips used, and the moments in the story. Sound is always included. Both Gemini (it can watch video) and the agent do the study. The agent also takes screenshots and compares them, so it is not only Gemini's word.
 3. **Write the story as the rules.** The result of the study is the video editing rules for that video. They are written in the structured format described under Decisions below: one row per story moment. See `rules/KBDiPNIlnJ4.md` for the first one.
 4. **Say what materials the story needs.** Do not ask the owner what materials he has. Tell him what the story needs. Good materials matter as much as the edits: if the story has a moment, our clips must have that kind of moment, and weak materials ruin a good edit.
 5. **Check materials against the story.** If the owner provides materials, check whether they fit the story and tell him plainly whether they do. If they do not fit, say so.
@@ -32,7 +32,7 @@ Sanity is only the place where a downloaded video is kept. It is not part of the
 ## Decisions
 
 - **The format of the story/rules (decided 2026-12-18 with the owner).** One row per story moment, in story order. Each row has five parts: picture, sound, edit combination (picture and sound together), job in the story, and material needed. Material needed is a kind of footage, never a name; the footage a reference happened to use is listed separately and is not a definition. Timings are not part of the rules; they are kept only as observed notes.
-- **Downloading the reference video.** Proven 2026-12-18, see below.
+- **Getting videos.** See below.
 
 ## The browser (set up 2026-12-18)
 
@@ -45,9 +45,7 @@ The agent needs to sign in to YouTube and Gemini and drive them itself. This is 
 - **Signing in again:** if Google logs the account out, the owner signs in through a screen page served from the machine (noVNC with a text box and Paste, Send, Enter, Tab buttons). The page needs port 8000, which the machine's default Express app also uses. The Express app was stopped on 2026-12-18 to free the port. Restart it with the supervisor program named `framework` when the screen page is no longer needed. The screen password is not stored in this repo.
 - **Limits:** only 3 GB of memory. Some commands that contain web addresses are refused by the proxy. A command's output is cut at about 60,000 characters when it comes back through the proxy.
 
-## Downloading a video and getting frames (proven 2026-12-18)
+## Getting videos and frames
 
-- Download: yt-dlp and ffmpeg run on the machine and use the signed-in Firefox profile for YouTube. The test Short (21.9 s, 720x800, AV1 video, opus sound) downloaded fine. It needs Node as a JavaScript runtime for YouTube's challenge.
-- Upload to Sanity: a streaming upload from the machine through the token proxy worked, and the file fingerprint matched. Sanity accepts up to 100 MB per file.
-- Frames: the agent cannot view frames on the machine, so a contact sheet (one frame per second, tiled, kept under about 45 KB per image) is made with ffmpeg and sent back as base64 in two parts, then decoded and viewed. Measurements (cuts, freezes, loudness) are also made with ffmpeg on the machine.
-- Risk: the throwaway account can be flagged by YouTube. If it is blocked, say so plainly and find another way.
+- The owner downloads the reference and the clips and puts them in Sanity, which accepts up to 100 MB per file. The video site refused the downloader on the server on 2026-12-21, and the agent does not use the owner's signed-in session to get past that.
+- Frames: make contact sheets (frames tiled in one picture) with ffmpeg. Measure cuts, freezes and loudness with ffmpeg.

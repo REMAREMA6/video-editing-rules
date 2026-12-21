@@ -1,0 +1,11 @@
+name: Check mental model
+on:
+  pull_request:
+    paths: ["mental-model/**", "tools/check_model.py", ".github/workflows/check-model.yml"]
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/check_model.py

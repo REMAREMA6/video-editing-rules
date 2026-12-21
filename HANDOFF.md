@@ -44,35 +44,22 @@ Run the script as `python3 script.py <clips folder> <output.mp4> <font file>`. T
 
 ## State of this repo
 
-- Branch `rebuild`: the restructured repo and all current work. Not merged into `main`. `main` and `edit-lab` are unchanged.
-- Branch `archive/pre-restructure-2026-12-17`: the repo as it was before. Holds the removed capture specifications, plan, validator and a downloaded reference video.
-- Branch `codespace-snapshot-2026-12-17`: work that was only in the Codespace and had never been pushed. Two things were left out of it and exist only in the Codespace `video-edit-lab-7vxrp6vq79x6hwwv4` (stopped, kept until 2027-01-16): the folder `lab/browser/noVNC` and the 31 MB file `lab/v8/v8_edit.mp4`.
-- One file, `lab/gemini/out/v9_S2.txt`, differs between that snapshot and `edit-lab`; `rebuild` keeps the `edit-lab` version.
-- `TOOLS.md` lists every script, `LESSONS.md` lists every notes file. Scripts were not moved, because the workflows in `.github/workflows/` depend on their paths. Those workflows trigger on pushes to `edit-lab`.
+- `main` holds the current work (issue #7, 2026-12-21). Work on a new branch, open a pull request, merge.
+- Old branches and what each taught: `LESSONS.md`.
+- `archive/pre-restructure-2026-12-17` is the repo as it was before; `codespace-snapshot-2026-12-17` is work that was only in the Codespace.
+- `TOOLS.md` lists every script. Scripts in `lab/` were not moved, because the workflows depend on their paths. Those workflows trigger on pushes to `edit-lab`.
 
 ## Issues
 
-- #7 Restructure the repo and refine the mental model. Still open.
-- #5 Find the edits that exist (picture and sound). For a different agent.
-- #6 Find edit combinations (picture and sound). For a different agent.
-- #2, #3 and #4 are older issues and are still open.
-
-## Still open from before
-
-- Finish restructuring the other branches, refine the mental model, extract the methodology from the mental model agent's repo (`agentic-frameworks`). Definitions must be built very well. No judges step.
-
-## What Victor said about an earlier video
-
-- The highlights on the player were good and in sync. The video overall was good, and so was the story.
-- Some edit combinations did not fit the story. He cannot say why, and we do not know enough edit combinations or techniques to say. Identifying them is the problem.
-- Repeating a combination can be fine. What matters is whether the combination fits the story.
-- A good story and good clips can make up for weak edits.
-- Picture and sound both count as edits and as edit combinations.
+- #7: the mental model was rebuilt and the definitions written; they need Victor's approval. Verification of draft 1 (watching and listening) is not done.
+- #5 Find the edits that exist. #6 Find edit combinations. Both for a different agent.
+- #2, #3 and #4 are older and still open.
 
 ## Tools
 
 - A signed-in Firefox (throwaway Google account) runs on an Uppcoder machine, used for Gemini and YouTube. SSH port 2222; the user name is the first part of the host name, the owner gives it. Details in `WORKFLOW.md`.
 - `yt-dlp` was installed there on 2026-12-21 (with `~/tmpclips` for its ffmpeg). No videos are stored there.
+- On 2026-12-21 the SSH proxy to that machine answered that the owner had switched it off.
 - The agent reaches the machine and Sanity through the token proxy (`REMAREMA6/token-proxy`, on Render's free plan). It sleeps when idle and can answer 502; a redeploy has fixed that before.
 
 ## Simple Mailer (separate repo, `REMAREMA6/simple-mailer`)

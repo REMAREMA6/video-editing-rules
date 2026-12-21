@@ -18,10 +18,15 @@ Two different videos can tell the same story, the same way, with the same feelin
 
 ## What is in this repo
 
-- `mental-model/` - how the agent thinks about editing: priorities, tradeoffs, technique choice, validation. Start at `mental-model/index.md`.
+- `WORKFLOW.md` - the steps from a reference video to our finished video. `HANDOFF.md` - where things stand.
+- `mental-model/` - how to think from a video to its story, and the definitions. Start at `mental-model/README.md`.
+- `rules/`, `context/`, `materials/`, `edit/` - for each video: its story rules, the context found, the clips and cut points, and the build script.
+- `docs/` - the process as a diagram and in plain words.
+- `research/` - notes on other people's tools.
 - `lab/` - the working tools and results from the experiments. The GitHub Actions workflows run scripts at these paths, so the paths are kept as they are.
 - `TOOLS.md` - one line for every script.
-- `LESSONS.md` - one line for every notes file.
+- `LESSONS.md` - one line for every notes file and old branch.
+- `tools/check_model.py` - checks that everything in the mental model points to a source.
 - Branch `archive/pre-restructure-2026-12-17` - the repo exactly as it was before this restructure. It holds the capture specifications that were removed (facets, specification, schemas, conformance, examples, research), the plan, the validator, and a downloaded reference video.
 - Branch `codespace-snapshot-2026-12-17` - work that was only in the Codespace and had never been pushed.
 

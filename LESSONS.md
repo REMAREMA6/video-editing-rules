@@ -17,3 +17,15 @@ One line per notes file. These are the lessons from the experiments. Read the fi
 | `lab/measure/PRIOR_WORK.md` | Papers on capturing an edit from one video to apply it to another. |
 | `lab/am/NOTES.md` | What was learned about Alight Motion project files. |
 | `lab/sfx/README.md` | The real sounds collected for the edits. |
+
+## Old branches
+
+From the earlier idea of capturing every property of a video before using it. That idea was removed: listing properties does not give the story.
+
+| Branch | What it holds | Lesson |
+|---|---|---|
+| `capture/cap-001` | one report of a full property capture | a full capture is data, not a story |
+| `clarify-property-capture-boundary` | a note limiting agents to capture only | the split between capturing and editing was dropped |
+| `methodology-expansion` | specifications, schemas and a validator | much structure, no video made from it |
+| `open-questions` | 16 open questions on completeness | two still matter: capturing meaning, and what counts as one moment |
+| `edit-lab` | same commit as the archive branch | the workflows still trigger on pushes here |
