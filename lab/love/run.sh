@@ -24,7 +24,8 @@ if [ "$MODE" = "stills" ] || [ "$MODE" = "render" ]; then
     get m$n.mp4 $id.mp4; n=$((n+1))
   done
   cp edit/love_draft2.py edit/love_draft3_make.py edit/love_v10_make.py $M/
-  (cd $M && python3 love_v10_make.py)
+  cp edit/love_v10_layout.py $M/
+  (cd $M && python3 love_v10_make.py && python3 love_v10_layout.py)
   if [ "$MODE" = "stills" ]; then
     TIMES=$(sed -n 2p lab/love/job.txt)
     rm -rf lab/love/out/stills; mkdir -p lab/love/out/stills
