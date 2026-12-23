@@ -5,6 +5,7 @@ set -e
 MODE=$(head -1 lab/love/job.txt | tr -d '[:space:]')
 if [ "$MODE" = "clips" ]; then bash lab/love/clips.sh; exit 0; fi
 if [ "$MODE" = "pose" ]; then bash lab/love/pose.sh; exit 0; fi
+if [ "$MODE" = "build" ]; then bash lab/love/build.sh; exit 0; fi
 M=/tmp/media; mkdir -p $M lab/love/out
 get() { curl -sfL --retry 3 -o "$M/$1" "https://cdn.sanity.io/files/gjyaqzhk/production/$2"; }
 get ref.mp4 09a20b7e93914d22b9500a24866b7b2ae9420329.mp4
