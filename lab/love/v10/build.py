@@ -15,10 +15,10 @@ import cv2
 
 W, H = 972, 1080
 FPS = 60
-CUT = [0, 3.46, 6.56, 9.42, 12.8, 14.42, 15.86, 17.3, 18.88, 21.87]
-FREEZE = [1.18, 4.18, 7.18, 10.38, 13.32, 15.06, 16.3, 17.68, 19.04]
-# frames the picture is held before the letters appear (reference: 0.18 s in the first freeze, 0 in the others)
-DELAY = [11, 0, 0, 0, 0, 0, 0, 0, 0]
+CUT = [0, 3.46, 6.56, 9.42, 12.8, 14.42, 15.7, 17.3, 18.7, 21.87]
+FREEZE = [1.06, 4.0, 6.97, 9.97, 12.99, 14.7, 15.94, 17.55, 18.92]
+# letters appear on the freeze frame itself; freezes sit 0.1 s before each sound hit (eye before ear)
+DELAY = [0, 0, 0, 0, 0, 0, 0, 0, 0]
 END = 21.87
 
 RUNS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'runs.json')))
