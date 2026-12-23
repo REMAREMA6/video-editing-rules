@@ -5,7 +5,7 @@ Nine freezes. In each freeze the word LOVE is drawn as big white glowing letters
 around ONE person and the person's own body forms the one missing letter.
 
 Usage: python3 love_v10_build.py MEDIA_DIR OUT_MP4 [stills_dir]
-MEDIA_DIR holds s1.mp4 ... s9.mp4 (source clips) and song22.wav (reference audio).
+MEDIA_DIR holds s1.mp4 ... (source clips), s2.jpg and song22.wav (reference audio).
 If stills_dir is given, only the nine freeze frames are written there (no video).
 """
 import sys, os, json, subprocess, math
@@ -15,8 +15,10 @@ import cv2
 
 W, H = 972, 1080
 FPS = 60
-CUT = [0, 3.4, 6.5, 9.4, 12.5, 14.3, 15.75, 17.15, 18.5, 21.87]
-FREEZE = [1.2, 4.2, 7.2, 10.1, 13.2, 14.9, 16.3, 17.7, 19.1]
+CUT = [0, 3.46, 6.56, 9.42, 12.8, 14.42, 15.86, 17.3, 18.88, 21.87]
+FREEZE = [1.18, 4.18, 7.18, 10.38, 13.32, 15.06, 16.3, 17.68, 19.04]
+# frames the picture is held before the letters appear (reference: 0.18 s in the first freeze, 0 in the others)
+DELAY = [11, 0, 0, 0, 0, 0, 0, 0, 0]
 END = 21.87
 
 RUNS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'runs.json')))
@@ -25,8 +27,8 @@ RUNS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '
 #        [(letter, cx, cy, height, rotation), ...])  coordinates are inside the 972x1080 crop
 SHOTS = [
     ('s1.mp4', 6.00, 420, [('L', 110, 335, 135, -6), ('V', 785, 320, 100, 4), ('E', 905, 335, 135, -5)]),
-    ('s2.mp4', 67.50, 330, [('L', 101, 427, 160, -3), ('O', 290, 430, 163, 2), ('E', 662, 429, 160, -2)]),
-    ('s3.mp4', 100.47, 405, [('L', 241, 247, 101, -3), ('V', 571, 250, 83, 3), ('E', 735, 250, 103, -2)]),
+    ('s2.mp4', 67.50, 330, [('L', 101, 305, 160, -3), ('O', 232, 308, 163, 2), ('E', 662, 307, 160, -2)]),
+    ('s3.mp4', 100.47, 405, [('L', 241, 297, 101, -3), ('V', 571, 300, 83, 3), ('E', 735, 300, 103, -2)]),
     ('s4.mp4', 8.50, 474, [('L', 90, 505, 110, -3), ('O', 200, 500, 110, 2), ('E', 815, 470, 110, -2)]),
     ('s5.mp4', 10.50, 417, [('L', 385, 272, 110, -3), ('V', 612, 272, 84, 3), ('E', 748, 272, 110, -2)]),
     ('s5.mp4', 11.00, 417, [('L', 275, 300, 110, -3), ('V', 600, 300, 84, 3), ('E', 745, 300, 110, -2)]),
@@ -72,7 +74,17 @@ def grade(im):
     return ImageEnhance.Brightness(im).enhance(1.05)
 
 
-def with_letters(base, letters, scale=1.0, alpha=1.0):
+def dim_base(base, layer, amt):
+    a=np.asarray(base).astype(np.float32)
+    y=np.linspace(0,1,H,dtype=np.float32)[:,None]
+    top=np.clip(1-y/0.45,0,1)
+    sh=np.asarray(layer.filter(ImageFilter.GaussianBlur(40))).astype(np.float32)/255.0
+    sh=np.clip(sh*2.2,0,1)
+    k=1-amt*(0.25+0.45*top+0.5*sh)
+    return Image.fromarray(np.clip(a*k[:,:,None],0,255).astype(np.uint8))
+
+
+def with_letters(base, letters, scale=1.0, alpha=1.0, dim=0.0):
     """base: graded PIL RGB 972x1080. Draws the glowing letters on it."""
     layer = Image.new('L', (W, H), 0)
     for ch, cx, cy, hh, rot in letters:
@@ -82,6 +94,8 @@ def with_letters(base, letters, scale=1.0, alpha=1.0):
         layer = ImageChops.lighter(layer, tmp)
     if alpha < 1.0:
         layer = layer.point(lambda v: int(v * alpha))
+    if dim>0:
+        base = dim_base(base, layer, dim)
     glow = Image.new('L', (W, H), 0)
     for r, k in ((26, 0.9), (12, 0.9), (5, 0.8)):
         b = layer.filter(ImageFilter.GaussianBlur(r))
@@ -143,19 +157,24 @@ def main():
             frames = np.concatenate([frames, pad])
         graded = [np.asarray(grade(Image.fromarray(f))) for f in frames]
         last = Image.fromarray(graded[-1])
+        dim = 0.8 if i == 1 else 0.0
         if stills:
-            with_letters(last, letters).save(os.path.join(stills, 'freeze_%d.jpg' % (i + 1)), quality=93)
+            with_letters(last, letters, dim=dim).save(os.path.join(stills, 'freeze_%d.jpg' % (i + 1)), quality=93)
         freeze_n = seg_n - lead_n
-        pop_n = 9  # letters pop in over 9 frames
+        pop_n = 3  # letters pop in over 3 frames
         zoom_total = 0.035
         seg_frames = []
         seg_frames.extend(graded)
-        full = with_letters(last, letters)
+        dim = 0.8 if i == 1 else 0.0  # Spain: darken the background so the letters pop
+        full = with_letters(last, letters, dim=dim)
         for k in range(freeze_n):
-            if k < pop_n:
-                t = (k + 1) / pop_n
-                s = 0.55 + 0.45 * t + 0.12 * math.sin(math.pi * t)  # overshoot
-                img = with_letters(last, letters, scale=s, alpha=min(1.0, 0.25 + t))
+            kk = k - DELAY[i]
+            if kk < 0:
+                img = last
+            elif kk < pop_n:
+                t = (kk + 1) / pop_n
+                s = 0.8 + 0.2 * t + 0.1 * math.sin(math.pi * t)  # quick overshoot
+                img = with_letters(last, letters, scale=s, alpha=min(1.0, 0.7 + 0.3 * t), dim=dim)
             else:
                 img = full
             z = 1.0 + zoom_total * (k + 1) / max(1, freeze_n)
