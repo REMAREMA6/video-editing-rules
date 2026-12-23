@@ -1,0 +1,35 @@
+name: love-v10
+# Love Me football video, version 10. Runs on pushes to love-v10 that touch lab/love/job.txt.
+# Mode is the first line of job.txt: study (frame sheets of the reference and draft 3) or render (build version 10).
+on:
+  push:
+    branches: [love-v10]
+    paths: ["lab/love/job.txt", ".github/workflows/love-v10.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: love-v10
+  cancel-in-progress: true
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: love-v10
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install -q opencv-python-headless numpy pillow fonttools brotli
+      - name: Run
+        run: bash lab/love/run.sh
+      - name: Commit results
+        run: |
+          git config user.name "love-v10 bot"; git config user.email "actions@users.noreply.github.com"
+          git add -f lab/love/out
+          git commit -m "love-v10: results" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin love-v10 && git push -q origin HEAD:love-v10 && break; sleep 5; done
