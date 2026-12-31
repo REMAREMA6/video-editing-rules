@@ -18,6 +18,9 @@ C='copy_50843546-0549-40A2-9CA1-92969A5FF358.mov';Rw='Raw footage.mov'
 for a,z,f,s in [(0,1.8,Rw,0),(1.8,5.47,Rw,1.87),(5.47,8.8,Rw,5.67),(8.8,9.4,Rw,9.13),(9.4,11.93,Rw,9.93),(11.93,17.37,Rw,12.6),(17.37,19.93,Rw,18.2),(19.93,22.37,Rw,20.98),(22.37,24.87,Rw,23.57),(24.87,32.53,Rw,26.27),(32.53,34.77,Rw,33.93),(34.77,38.23,Rw,36.3),(38.23,43.27,Rw,40.07),(43.27,47.4,Rw,45.43)]:
     put(voice,fade(load(f,s,z-a),0.008,0.008),a)
 rms=lambda a:np.sqrt((a[np.abs(a).max(1)>0.02]**2).mean())
+chain='highpass=f=80,afftdn=nr=10:nf=-45,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3500:t=q:w=1:g=2,treble=g=2:f=8000,acompressor=threshold=-18dB:ratio=3:attack=8:release=120'
+voice=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(R),'-ac','2','-i','-','-af',chain,'-f','f32le','-'],input=voice.tobytes(),capture_output=True).stdout,np.float32).reshape(-1,2)[:N].copy()
+voice=np.pad(voice,((0,N-len(voice)),(0,0))).astype(np.float32)
 voice*=0.13/rms(voice)
 def sfx(name,event,level,dur=None,offset=0.1):
     a=load(name,0,dur)
