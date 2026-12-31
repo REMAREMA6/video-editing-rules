@@ -16,6 +16,10 @@ When an example is given while explaining something, it is only there to convey 
 
 So the definition is the definition. Never write a definition that is really just the example. Never fall back to the example when the definition is hard to find.
 
+## Describe intent, not action
+
+When describing anything about a video to Victor, never describe the action. Describe the intent: what it is there to do and what the viewer should feel. Say it in short, plain words.
+
 ## The video and the story
 
 The video is the video. The story is the story. The video tells the story. Watch the video and the story comes out of it.
