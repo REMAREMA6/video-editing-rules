@@ -14,6 +14,15 @@ def f(sz,w='Bold'):
 ease=lambda t:1-(1-max(0,min(1,t)))**3
 def back(t):
     t=max(0,min(1,t))-1;return 1+t*t*(2.2*t+1.2)
+def curve(gain):
+    out=[]
+    for v in range(256):
+        x=v/255*gain;x=x+0.55*(x-0.5)*x*(1-x)          # contrast
+        x-=0.07*max(0,x-0.6)/0.4*min(1,x)              # highlights down
+        out.append(int(max(0,min(1,x))*255+0.5))
+    return out
+LUT=curve(0.965)+curve(1.0)+curve(1.045)
+def grade(im): return ImageEnhance.Color(im.point(LUT)).enhance(0.95)
 class Clip:
     def __init__(s,name,start,w,h,cx=0.5,cy=0.5):
         vf=f'fps={F},scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}:(iw-{w})*{cx}:(ih-{h})*{cy}'
@@ -21,7 +30,7 @@ class Clip:
         s.w,s.h,s.last=w,h,None
     def next(s):
         b=s.p.stdout.read(s.w*s.h*3)
-        if len(b)==s.w*s.h*3:s.last=Image.frombytes('RGB',(s.w,s.h),b)
+        if len(b)==s.w*s.h*3:s.last=grade(Image.frombytes('RGB',(s.w,s.h),b))
         return s.last
 clips={}
 NOW=[0];got={}
@@ -209,15 +218,20 @@ def zblur(c,s):
 # start, end, last moment of the outgoing scene, first moment of the incoming one, kind
 TR=[(1.67,2.53,1.79,1.81,'blurdissolve'),(8.53,9.07,8.79,8.81,'zoomblur'),(11.73,12.53,11.92,11.94,'blurdissolve'),
     (22.20,22.60,22.36,22.38,'dissolve'),(38.73,39.40,39.06,39.08,'dissolve')]
+def alive(c,t,sel):
+    starts=[0,1.8,8.8,11.93,17.37,19.93,22.37,24.87,32.53,34.77,39.07,43.27]
+    a=max(s for s in starts if s<=sel+0.001)
+    return zoomed(c,1+0.007*max(0,t-a))
+def shot(t,sel): return alive(frame(t,sel),t,sel)
 def compose(t):
     for a,z,o,i,kind in TR:
         if a<=t<z:
-            p=(t-a)/(z-a);x=frame(t,o);y=frame(t,i)
+            p=(t-a)/(z-a);x=shot(t,o);y=shot(t,i)
             if kind=='dissolve':return Image.blend(x,y,p)
             s=math.sin(math.pi*p)
             if kind=='blurdissolve':return Image.blend(blur(x,28*s),blur(y,28*s),ease(p) if p>0.5 else p)
             return zblur(x if p<0.5 else y,s)
-    return frame(t,t)
+    return shot(t,t)
 out=sys.argv[1]
 enc=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(F),'-i','-','-c:v','libx264','-preset','medium','-crf','22','-pix_fmt','yuv420p',out],stdin=subprocess.PIPE)
 for n in range(int(END*F)):

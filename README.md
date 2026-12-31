@@ -6,6 +6,8 @@ A repo for a video agent. The agent watches a video, understands the story it te
 
 Get the editing rules of a reference video and apply them to our own video, so that an audience that watches the reference video and then ours gets the same feeling.
 
+Every video must also meet the [minimum standard for picture and sound](docs/standard.md).
+
 ## Number one rule
 
 **An example is never a definition, and never a fallback.**
