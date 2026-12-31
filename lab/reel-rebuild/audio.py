@@ -41,6 +41,8 @@ sfx(AT,1.9,.3,offset=0.15)
 a=load('Typing Fast.wav',0,2.9);put(fx,fade(a*(.18/np.abs(a).max()),0.1,0.9),25.2)
 sfx('Tape extend.wav',22.1,.35)
 sfx(ICON,33.35,.45);sfx(WH,33.35,.3)
+# title dissolve and spring
+sfx(WH,21.13,.22,offset=0.1);sfx(CL,43.64,.4,offset=0.12)
 # relief (39.07-43.27): one soft lift, then nothing
 sfx(WH,39.07,.28)
 sfx(TAP,44.1,.4,0.6);sfx(ICON,46.3,.4)
