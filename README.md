@@ -2,6 +2,10 @@
 
 A repo for a video agent. The agent watches a video, understands the story it tells, and then tells the same story with different clips.
 
+## Outcome
+
+Get the editing rules of a reference video and apply them to our own video, so that an audience that watches the reference video and then ours gets the same feeling.
+
 ## Number one rule
 
 **An example is never a definition, and never a fallback.**
