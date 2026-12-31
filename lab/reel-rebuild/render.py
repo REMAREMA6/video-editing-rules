@@ -24,9 +24,11 @@ class Clip:
         if len(b)==s.w*s.h*3:s.last=Image.frombytes('RGB',(s.w,s.h),b)
         return s.last
 clips={}
+NOW=[0];got={}
 def clip(key,*a,**k):
     if key not in clips:clips[key]=Clip(*a,**k)
-    return clips[key].next()
+    if got.get(key,(None,None))[0]!=NOW[0]:got[key]=(NOW[0],clips[key].next())
+    return got[key][1]
 # ---- speaker: source times follow the speech edit
 A=[(0,1.8,'Raw footage.mov',0),(1.8,5.47,'Raw footage.mov',1.87),(5.47,8.8,'Raw footage.mov',5.67),(8.8,9.4,'Raw footage.mov',9.13),(9.4,11.93,'Raw footage.mov',9.93),(11.93,17.37,'Raw footage.mov',12.6),(17.37,19.93,'Raw footage.mov',18.2),
  (19.93,22.37,'Raw footage.mov',20.98),(22.37,24.87,'Raw footage.mov',23.57),(24.87,32.53,'Raw footage.mov',26.27),(32.53,34.77,'Raw footage.mov',33.93),(34.77,38.23,'Raw footage.mov',36.3),(38.23,43.27,'Raw footage.mov',40.07),(43.27,47.4,'Raw footage.mov',45.43)]
@@ -115,34 +117,39 @@ burst=Image.open(D+'20240117_190827_0000.png').convert('RGBA')
 man=Image.open(D+'078af1c0510258d828f2cd57a87e522b.png').convert('RGBA')
 man=man.crop(man.getbbox());man=man.resize((520,int(man.height*520/man.width)),Image.LANCZOS)
 def p_(t,a,d=0.35):return max(0,min(1,(t-a)/d))
-def frame(t):
-    if t<1.8:
+def frame(t,sel):
+    if sel<1.8:
         c=speaker(t,1.04+0.10*ease(t/0.35)+0.02*t)
         c.paste(shade,(0,0),shade)
         text(c,(W/2,1270),"Your clients don't want a",f(72,'SemiBold'),WHITE,ease(t/0.2))
         p=p_(t,0.9,0.25);text(c,(W/2,1420),'BOOKKEEPER',f(128,'Black'),GOLD,p,scale=1.18-0.18*ease(p))
-    elif t<8.8:
+    elif sel<8.8:
         c=page()
         im=clip('recv','businesswoman-sorts-receipts-uses-calculator-balan-2026-01-22-22-34-55-utc.mp4',4.6,960,760,cx=0.45)
-        card(c,(60,170,960,760),im,p_(t,1.8,0.45))
+        q=ease(p_(t,2.0,1.0))
+        if q>=1:card(c,(60,170,960,760),im,1)
+        elif q>0:
+            full=c.copy();card(full,(60,170,960,760),im,1)
+            m=Image.new('L',(W,H),0);ImageDraw.Draw(m).pieslice((-460,-530,1540,1630),-90,-90+360*q,fill=255)
+            c.paste(full,(0,0),m.filter(ImageFilter.GaussianBlur(6)))
         chip(c,(W/2,1020),'One firm. Everything.',p_(t,2.4),INK,WHITE,size=64)
         for k,(a,lab) in enumerate([(4.3,'Bookkeeping'),(6.5,'In-depth tax planning'),(7.7,'Like the Big Four')]):
             chip(c,(W/2,1170+k*140),lab,p_(t,a),RED if k==2 else WHITE,WHITE if k==2 else INK,w=760)
         captions(c,t,1620,dark=True)
-    elif t<11.93:
+    elif sel<11.93:
         c=speaker(t,1.12 if t<9.4 else 1.0+0.05*(t-9.4)/2.5)
         c.paste(shade,(0,0),shade)
         chip(c,(290,330),'You: the books',p_(t,9.55),WHITE,INK)
         chip(c,(770,470),'Someone else: T2',p_(t,11.0),RED,WHITE)
         captions(c,t)
-    elif t<17.37:
+    elif sel<17.37:
         c=page()
         s=1500;b=burst.resize((s*1080//1500,int(s*1920/1500)),Image.LANCZOS).rotate((t-11.93)*9,Image.BILINEAR)
         b.putalpha(b.getchannel('A').point(lambda v:v))
         bb=b.copy();bb=Image.composite(bb,Image.new('RGBA',bb.size,(0,0,0,0)),Image.eval(bb.convert('L'),lambda v:255 if v>20 else 0))
         bb.putalpha(Image.eval(b.convert('RGB').getchannel('R'),lambda v:int(v*0.35)))
         c.paste(bb,((W-bb.width)//2,760-bb.height//2),bb)
-        pm=p_(t,11.93,0.5);c.paste(man,((W-man.width)//2,int(760-man.height/2+(1-back(pm))*500)),man)
+        pm=p_(t,11.73,0.6);c.paste(man,((W-man.width)//2,int(760-man.height/2+(1-back(pm))*500)),man)
         d=ImageDraw.Draw(c)
         chip(c,(W/2,190),'Your client',p_(t,12.1),INK,WHITE,size=70)
         items=[(12.2,'Bookkeeper',(230,400),(360,600)),(13.2,'Someone else: tax strategy',(660,1270),(640,1010)),(14.83,'3 relationships',(350,1430),(400,1040))]
@@ -151,17 +158,20 @@ def frame(t):
         for a,lab,pos,tip in items:
             chip(c,pos,lab,p_(t,a),RED if lab[0]=='3' else WHITE,WHITE if lab[0]=='3' else INK)
         captions(c,t,1620,dark=True)
-    elif t<19.93:
+    elif sel<19.93:
         c=speaker(t,1.02+0.12*ease((t-17.37)/0.3));c.paste(shade,(0,0),shade);captions(c,t)
-    elif t<22.37:
+    elif sel<22.37:
         c=speaker(t,1.0+0.04*(t-19.93));c.paste(shade,(0,0),shade)
-        chip(c,(W/2,320),'Cheapest',p_(t,21.9,0.2),WHITE,INK,size=76)
+        a=ease((t-21.13)/0.2)
+        one=c.copy();chip(one,(W/2,320),'The firms that win',p_(t,20.2,0.3),INK,WHITE,size=70)
+        two=c.copy();chip(two,(W/2,320),'Cheapest',1 if t>=21.13 else 0,WHITE,INK,size=76)
+        c=Image.blend(one,two,a)
         q=ease(p_(t,22.1,0.2))
         if q>0:ImageDraw.Draw(c).line((330,335,330+420*q,300),fill=RED,width=16)
         captions(c,t)
-    elif t<24.87:
+    elif sel<24.87:
         c=speaker(t,1.14-0.08*ease((t-22.37)/2.5));c.paste(shade,(0,0),shade);captions(c,t)
-    elif t<32.53:
+    elif sel<32.53:
         c=page()
         im=clip('team','team-of-young-it-programers-working-on-desktop-com-2026-01-22-14-34-28-utc.mp4',0,960,700,cx=0.35)
         card(c,(60,160,960,700),im,p_(t,24.87,0.45))
@@ -169,42 +179,47 @@ def frame(t):
         for k,(a,lab) in enumerate([(26.4,'Partner with a licensed CPA'),(29.0,'Offer full T2 tax services'),(30.9,'Tax planning'),(31.8,'Under your brand')]):
             chip(c,(W/2,1090+k*130),lab,p_(t,a),RED if k==3 else WHITE,WHITE if k==3 else INK,w=860,size=52)
         captions(c,t,1670,dark=True)
-    elif t<34.77:
+    elif sel<34.77:
         c=speaker(t,1.02+0.14*ease((t-33.4)/0.25));c.paste(shade,(0,0),shade)
         p=p_(t,33.35,0.25);text(c,(W/2,330),'YOUR PROFIT',f(130,'Black'),GOLD,p,scale=1.4-0.4*ease(p))
         captions(c,t)
-    elif t<39.07:
+    elif sel<39.07:
         c=speaker(t,1.04);c.paste(shade,(0,0),shade);captions(c,t)
-    elif t<43.27:
+    elif sel<43.27:
         c=clip('man','smiling-caucasian-man-entrepreneur-client-in-offic-2025-12-17-05-33-41-utc.mov',2.6,W,H,cx=0.52).copy()
-        z=1+0.03*(t-39.07);c=c.resize((W,H),Image.BILINEAR,box=((W-W/z)/2,(H-H/z)/2,(W+W/z)/2,(H+H/z)/2))
+        z=1+0.03*max(0,t-39.07);c=c.resize((W,H),Image.BILINEAR,box=((W-W/z)/2,(H-H/z)/2,(W+W/z)/2,(H+H/z)/2))
         c.paste(shade,(0,0),shade);captions(c,t,1400)
     else:
         c=speaker(t,1.03+0.08*ease((t-43.27)/0.3));c.paste(shade,(0,0),shade)
         captions(c,t,1250)
-        chip(c,(W/2,1600),'FREE VIDEO BELOW',p_(t,44.1),RED,WHITE,w=800,size=70)
+        d_=t-43.64
+        if d_>0:
+            k=1-math.exp(-9*d_)*math.cos(19*d_)
+            chip(c,(W/2,1600+(1-k)*330),'FREE VIDEO BELOW',1,RED,WHITE,w=800,size=70)
         if t>46.3:
             y=1730+18*math.sin((t-46.3)*9);d=ImageDraw.Draw(c)
             d.polygon([(470,y),(610,y),(540,y+80)],fill=WHITE)
     return c
-CUTS=[1.8,8.8,11.93,17.37,19.93,22.37,24.87,32.53,39.07,43.27]
-def finish(c,t):
-    # zoom-blur across each change of scene (none into or inside the calm stretch)
-    for k in CUTS:
-        d=t-k
-        if -0.1<=d<0.17 and k not in (39.07,):
-            s=1-abs(d)/(0.1 if d<0 else 0.17)
-            a=np.asarray(c,np.float32)
-            for j in (1,2,3):
-                z=1+0.05*s*j
-                a+=np.asarray(c.resize((W,H),Image.BILINEAR,box=((W-W/z)/2,(H-H/z)/2,(W+W/z)/2,(H+H/z)/2)),np.float32)
-            c=Image.fromarray((a/4).astype(np.uint8))
-    if 39.07<=t<39.45:
-        a=ease((t-39.07)/0.38)
-        c=Image.blend(Image.new('RGB',(W,H),(255,248,235)),c,a)
-    return c
+def blur(c,r): return c.filter(ImageFilter.GaussianBlur(r)) if r>0.5 else c
+def zoomed(c,z): return c.resize((W,H),Image.BILINEAR,box=((W-W/z)/2,(H-H/z)/2,(W+W/z)/2,(H+H/z)/2))
+def zblur(c,s):
+    a=np.asarray(c,np.float32).copy()
+    for j in range(1,6):a+=np.asarray(zoomed(c,1+0.07*s*j),np.float32)
+    return Image.fromarray((a/6).astype(np.uint8))
+# start, end, last moment of the outgoing scene, first moment of the incoming one, kind
+TR=[(1.67,2.53,1.79,1.81,'blurdissolve'),(8.53,9.07,8.79,8.81,'zoomblur'),(11.73,12.53,11.92,11.94,'blurdissolve'),
+    (22.20,22.60,22.36,22.38,'dissolve'),(38.73,39.40,39.06,39.08,'dissolve')]
+def compose(t):
+    for a,z,o,i,kind in TR:
+        if a<=t<z:
+            p=(t-a)/(z-a);x=frame(t,o);y=frame(t,i)
+            if kind=='dissolve':return Image.blend(x,y,p)
+            s=math.sin(math.pi*p)
+            if kind=='blurdissolve':return Image.blend(blur(x,28*s),blur(y,28*s),ease(p) if p>0.5 else p)
+            return zblur(x if p<0.5 else y,s)
+    return frame(t,t)
 out=sys.argv[1]
 enc=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(F),'-i','-','-c:v','libx264','-preset','medium','-crf','22','-pix_fmt','yuv420p',out],stdin=subprocess.PIPE)
 for n in range(int(END*F)):
-    t=n/F;enc.stdin.write(finish(frame(t),t).tobytes())
+    t=n/F;NOW[0]=n;enc.stdin.write(compose(t).tobytes())
 enc.stdin.close();enc.wait();print('done',enc.returncode)
